@@ -6,252 +6,392 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>بومودورو · مكرونة سي فود في وسط البلد</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;600&family=Reem+Kufi:wght@500;600&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;600&family=Reem+Kufi:wght@500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg:#f7f4ee; --card:#fdfbf7; --raised:#efe9df;
-    --ink:#1f1b16; --ink-2:#5e554a; --ink-3:#7b7266; --line:rgba(31,27,22,.09);
-    --sauce:#b3152b; --sauce-ink:#9a1024; --basil:#2f6b3a;
+    --red:#b3152b; --red-2:#8f0f22; --deep:#1a0f0d; --deep-2:#2a1a16;
+    --cream:#f6efe3; --paper:#fbf7f0; --raised:#efe6d6;
+    --ink:#1f1714; --ink-2:#5e5048; --ink-3:#7b6d64; --line:rgba(31,23,20,.1);
+    --basil:#2f6b3a;
     --ease:cubic-bezier(.22,1,.36,1);
+    --display:"Reem Kufi", "Readex Pro", sans-serif;
   }
+  html[lang="en"] { --display:"Fraunces", serif; }
   * { box-sizing:border-box; margin:0; padding:0; }
   html { scroll-behavior:smooth; }
-  body { font-family:"Readex Pro", system-ui, sans-serif; color:var(--ink); background:var(--bg); line-height:1.7; font-size:16px; }
+  body { font-family:"Readex Pro", system-ui, sans-serif; color:var(--ink); background:var(--paper); line-height:1.7; font-size:16px; }
   html[lang="en"] body { line-height:1.6; }
   a { color:inherit; text-decoration:none; }
+  img { display:block; max-width:100%; }
   svg.i { width:18px; height:18px; stroke:currentColor; fill:none; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; flex:none; }
-  :focus-visible { outline:2px solid var(--sauce); outline-offset:3px; border-radius:6px; }
+  :focus-visible { outline:2px solid var(--red); outline-offset:3px; border-radius:6px; }
   bdi { unicode-bidi:isolate; }
+  .wrap { max-width:1240px; margin:auto; padding-inline:24px; }
 
-  .note { background:var(--ink); color:#efe9de; font-size:13px; text-align:center; padding:8px 16px; }
+  .note { background:#000; color:#d9cfc0; font-size:13px; text-align:center; padding:7px 16px; }
 
-  header { position:sticky; top:0; z-index:10; background:rgba(247,244,238,.92); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
-  .nav { max-width:1160px; margin:auto; height:64px; display:flex; align-items:center; gap:24px; padding-inline:24px; }
-  .logo { display:flex; align-items:center; gap:2px; font-family:Fraunces, serif; font-weight:600; font-size:24px; color:var(--sauce); direction:ltr; }
-  .logo .tom { width:19px; height:19px; display:inline-block; margin:4px -1px 0; }
-  .links { display:flex; gap:24px; margin-inline-start:auto; font-size:15px; color:var(--ink-2); }
-  .links a:hover { color:var(--ink); }
-  .lang { display:flex; align-items:center; gap:6px; height:36px; padding-inline:12px; border:1px solid var(--line); border-radius:8px; background:var(--card); font:500 14px "Readex Pro"; color:var(--ink); cursor:pointer; transition:background-color .15s var(--ease); }
-  .lang:hover { background:var(--raised); }
-  .btn { display:inline-flex; align-items:center; gap:8px; height:48px; padding-inline:20px; border-radius:10px; font:500 15px "Readex Pro"; cursor:pointer; border:0; transition:background-color .15s var(--ease), transform .12s var(--ease); }
+  header { position:sticky; top:0; z-index:20; background:var(--deep); color:var(--cream); }
+  .nav { height:64px; display:flex; align-items:center; gap:28px; }
+  .logo { display:flex; align-items:center; font-family:Fraunces, serif; font-weight:700; font-size:26px; direction:ltr; color:var(--cream); }
+  .logo .tom { width:20px; height:20px; margin:5px 0 0; }
+  .links { display:flex; gap:28px; margin-inline-start:auto; font-size:15px; color:#cdbfae; }
+  .links a { transition:color .15s var(--ease); } .links a:hover { color:var(--cream); }
+  .lang { display:flex; align-items:center; gap:6px; height:36px; padding-inline:12px; border-radius:8px; background:rgba(246,239,227,.08); border:1px solid rgba(246,239,227,.14); color:var(--cream); font:500 14px "Readex Pro"; cursor:pointer; transition:background-color .15s var(--ease); }
+  .lang:hover { background:rgba(246,239,227,.16); }
+
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; height:52px; padding-inline:24px; border-radius:999px; font:500 16px "Readex Pro"; cursor:pointer; border:0; transition:background-color .15s var(--ease), transform .12s var(--ease), color .15s var(--ease); }
   .btn:active { transform:scale(.98); }
-  .btn-red { background:var(--sauce); color:#fff; } .btn-red:hover { background:var(--sauce-ink); }
-  .btn-quiet { background:var(--card); color:var(--ink); box-shadow:inset 0 0 0 1px var(--line); } .btn-quiet:hover { background:var(--raised); }
-  .nav .btn { height:40px; font-size:14px; }
+  .btn-cream { background:var(--cream); color:var(--deep); } .btn-cream:hover { background:#fff; }
+  .btn-line { color:var(--cream); box-shadow:inset 0 0 0 1.5px rgba(246,239,227,.5); } .btn-line:hover { background:rgba(246,239,227,.1); }
+  .btn-red { background:var(--red); color:#fff; } .btn-red:hover { background:var(--red-2); }
 
-  /* hero: split, the storefront is the visual */
-  .hero { max-width:1160px; margin:auto; padding:64px 24px 80px; display:grid; grid-template-columns:1fr 1.05fr; gap:48px; align-items:center; }
-  .kicker { display:flex; align-items:center; gap:8px; color:var(--ink-3); font-size:14px; }
-  .dot { width:8px; height:8px; border-radius:50%; background:var(--sauce); }
-  h1 { font-family:"Reem Kufi", "Readex Pro", sans-serif; font-weight:600; font-size:clamp(40px,5.4vw,64px); line-height:1.3; margin:16px 0 20px; }
-  html[lang="en"] h1 { font-family:Fraunces, serif; font-weight:500; line-height:1.06; letter-spacing:-.02em; }
-  h1 em { font-style:normal; color:var(--sauce); }
-  .lede { font-size:18px; color:var(--ink-2); max-width:34rem; margin-bottom:32px; }
-  .actions { display:flex; gap:12px; flex-wrap:wrap; }
-  .proof { display:flex; gap:32px; margin-top:40px; padding-top:24px; border-top:1px solid var(--line); }
-  .proof b { display:block; font-size:28px; font-weight:500; font-variant-numeric:tabular-nums; }
-  .proof span { color:var(--ink-3); font-size:14px; }
-  .shot { position:relative; }
-  .shot img { width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:16px; display:block; box-shadow:0 8px 24px rgba(0,0,0,.08); }
-  .shot .plate { position:absolute; aspect-ratio:1; inset-block-end:-28px; inset-inline-start:-28px; width:38%; aspect-ratio:1; border-radius:50%; object-fit:cover; border:6px solid var(--bg); box-shadow:0 8px 24px rgba(0,0,0,.12); }
+  .hero { display:grid; grid-template-columns:1fr 1fr; height:clamp(640px, calc(100svh - 96px), 820px); background:var(--red); color:var(--cream); position:relative; }
+  .hero-text { padding:72px clamp(24px,5vw,80px) 56px; display:flex; flex-direction:column; justify-content:space-between; gap:40px; }
+  .kicker { display:flex; align-items:center; gap:10px; font-size:15px; color:#f3d6d0; }
+  .kicker .dot { width:8px; height:8px; border-radius:50%; background:#7be08a; box-shadow:0 0 0 4px rgba(123,224,138,.18); }
+  h1 { font-family:var(--display); font-weight:700; font-size:clamp(52px,5.6vw,96px); line-height:1.15; }
+  html[lang="en"] h1 { line-height:1; letter-spacing:-.03em; font-weight:600; }
+  h1 .l2 { display:block; color:var(--deep); }
+  .lede { font-size:19px; line-height:1.8; max-width:30rem; color:#fbe3de; margin-top:24px; }
+  .hero .ctas { display:flex; gap:12px; flex-wrap:wrap; margin-top:32px; }
+  .facts { display:flex; gap:40px; flex-wrap:wrap; border-top:1px solid rgba(246,239,227,.22); padding-top:24px; }
+  .facts b { display:block; font:600 30px/1.1 "Readex Pro"; font-variant-numeric:tabular-nums; color:#fff; }
+  .facts span { font-size:14px; color:#f0c9c2; }
+  .hero-photo { position:relative; background:var(--deep); }
+  .hero-photo img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .sticker { position:absolute; inset-inline-start:-58px; top:50%; translate:0 -50%; width:116px; height:116px; border-radius:50%; background:var(--cream); color:var(--red); display:grid; place-content:center; text-align:center; box-shadow:0 10px 30px rgba(0,0,0,.25); z-index:2; }
+  .sticker b { font:700 30px/1 "Readex Pro"; font-variant-numeric:tabular-nums; }
+  .sticker span { font-size:12px; color:var(--ink-2); line-height:1.4; margin-top:4px; }
+  .credit { position:absolute; inset-block-end:12px; inset-inline-end:12px; font-size:11px; color:rgba(255,255,255,.85); background:rgba(0,0,0,.4); padding:2px 8px; border-radius:4px; z-index:2; }
 
-  section { max-width:1160px; margin:auto; padding:80px 24px; }
-  h2 { font-family:"Reem Kufi", "Readex Pro", sans-serif; font-weight:500; font-size:clamp(30px,3.6vw,40px); line-height:1.35; }
-  html[lang="en"] h2 { font-family:Fraunces, serif; line-height:1.15; letter-spacing:-.01em; }
-  .sec-head { display:flex; justify-content:space-between; align-items:end; gap:24px; margin-bottom:32px; flex-wrap:wrap; }
-  .sec-head p { color:var(--ink-2); max-width:30rem; }
+  .strip { background:var(--deep); color:var(--cream); overflow:hidden; padding-block:22px; }
+  .track { display:flex; width:max-content; animation:run 38s linear infinite; }
+  .track span { display:flex; align-items:center; gap:28px; padding-inline-end:28px; font-family:var(--display); font-size:30px; white-space:nowrap; }
+  .track svg { width:22px; height:22px; }
+  @keyframes run { to { transform:translateX(50%); } }
+  html[dir="ltr"] .track { animation-name:run-ltr; }
+  @keyframes run-ltr { to { transform:translateX(-50%); } }
 
-  /* menu: the moment */
-  .menu { display:grid; grid-template-columns:1.25fr .75fr; gap:24px; align-items:start; }
-  .list { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:8px 24px; }
-  .group { padding:20px 0; border-bottom:1px solid var(--line); }
-  .group:last-child { border-bottom:0; }
-  .group h3 { font-size:14px; font-weight:500; color:var(--ink-3); margin-bottom:8px; }
-  .item { display:grid; grid-template-columns:1fr auto; gap:4px 16px; padding:12px 0; }
-  .item + .item { border-top:1px dashed var(--line); }
-  .item .n { font-weight:500; font-size:17px; }
-  .item .d { grid-column:1; color:var(--ink-2); font-size:14px; }
-  .item .p { grid-row:1; grid-column:2; color:var(--ink-3); font-size:14px; font-variant-numeric:tabular-nums; }
-  .tag { display:inline-block; font-size:12px; color:var(--sauce-ink); background:#f6e3e1; border-radius:4px; padding:0 6px; margin-inline-start:8px; vertical-align:2px; }
+  section { padding-block:112px; }
+  .head { display:flex; align-items:end; justify-content:space-between; gap:32px; margin-bottom:48px; flex-wrap:wrap; }
+  .eyebrow { font-size:15px; color:var(--red); font-weight:500; margin-bottom:8px; }
+  h2 { font-family:var(--display); font-weight:600; font-size:clamp(40px,5vw,68px); line-height:1.25; }
+  html[lang="en"] h2 { line-height:1.05; letter-spacing:-.02em; }
+  .head p { color:var(--ink-2); max-width:28rem; font-size:17px; }
 
-  .builder { position:sticky; top:88px; background:var(--ink); color:#efe9de; border-radius:16px; padding:24px; }
-  .builder h3 { font-size:18px; font-weight:500; margin-bottom:4px; }
-  .builder .sub { color:#aaa398; font-size:14px; margin-bottom:20px; }
-  .opt { margin-bottom:16px; }
-  .opt label { display:block; font-size:13px; color:#aaa398; margin-bottom:8px; }
-  .chips { display:flex; flex-wrap:wrap; gap:8px; }
-  .chip { height:36px; padding-inline:14px; border-radius:8px; border:1px solid rgba(239,233,222,.14); background:transparent; color:#efe9de; font:400 14px "Readex Pro"; cursor:pointer; transition:background-color .15s var(--ease), border-color .15s var(--ease); }
-  .chip:hover { background:rgba(239,233,222,.06); }
-  .chip[aria-pressed="true"] { background:#efe9de; color:var(--ink); border-color:#efe9de; }
-  .order { margin-top:20px; padding-top:20px; border-top:1px solid rgba(239,233,222,.12); }
-  .order .line { font-size:17px; font-weight:500; margin-bottom:16px; min-height:56px; }
-  .builder .btn { width:100%; justify-content:center; }
+  .best { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+  .dish { display:flex; flex-direction:column; gap:18px; }
+  .dish .ph { position:relative; aspect-ratio:4/5; overflow:hidden; border-radius:20px; background:var(--raised); }
+  .dish .ph img { width:100%; height:100%; object-fit:cover; transition:transform .5s var(--ease); }
+  .dish:hover .ph img { transform:scale(1.04); }
+  .dish .no { position:absolute; top:16px; inset-inline-start:16px; z-index:1; background:var(--cream); color:var(--red); font:600 14px "Readex Pro"; padding:4px 12px; border-radius:999px; font-variant-numeric:tabular-nums; }
+  .dish h3 { font-family:var(--display); font-weight:600; font-size:26px; line-height:1.4; }
+  html[lang="en"] .dish h3 { line-height:1.2; }
+  .dish p { color:var(--ink-2); font-size:15px; margin-top:4px; }
+  .dish .meta { display:flex; justify-content:space-between; align-items:start; gap:16px; }
+  .size-tag { flex:none; font-size:13px; color:var(--ink-2); background:var(--raised); border-radius:999px; padding:4px 12px; margin-top:6px; }
 
-  /* visit */
-  .visit { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
-  .info { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:32px; }
-  .row { display:flex; gap:12px; padding:14px 0; border-bottom:1px solid var(--line); }
-  .row:last-child { border-bottom:0; }
-  .row svg { color:var(--ink-3); margin-top:4px; }
-  .row small { display:block; color:var(--ink-3); font-size:13px; }
-  .map { border-radius:16px; overflow:hidden; border:1px solid var(--line); min-height:320px; background:var(--raised); }
-  .map iframe { width:100%; height:100%; min-height:320px; border:0; display:block; }
+  .menu-sec { background:var(--cream); }
+  .menu { display:grid; grid-template-columns:1.1fr .9fr; gap:64px; align-items:start; }
+  .group + .group { margin-top:48px; }
+  .group h4 { font-size:14px; font-weight:500; color:var(--red); padding-bottom:12px; border-bottom:2px solid var(--deep); margin-bottom:4px; }
+  .row { display:grid; grid-template-columns:auto 1fr auto; gap:16px; align-items:center; padding:18px 0; border-bottom:1px solid var(--line); outline-offset:-2px; }
+  .row .thumb { width:56px; height:56px; border-radius:50%; object-fit:cover; display:none; }
+  .row h5 { font-size:19px; font-weight:500; line-height:1.5; transition:color .15s var(--ease); }
+  .row p { font-size:14px; color:var(--ink-3); }
+  .row .p { font-size:13px; color:var(--ink-2); white-space:nowrap; }
+  .row:hover h5, .row.on h5 { color:var(--red); }
+  .row .bar { width:3px; height:40px; background:transparent; border-radius:2px; transition:background-color .15s var(--ease); }
+  .row.on .bar { background:var(--red); }
+  .stage { position:sticky; top:96px; }
+  .stage .frame { position:relative; aspect-ratio:4/5; border-radius:24px; overflow:hidden; background:var(--deep); }
+  .stage img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0; transition:opacity .35s var(--ease); }
+  .stage img.on { opacity:1; }
+  .stage .cap { margin-top:16px; display:flex; justify-content:space-between; gap:16px; font-size:15px; color:var(--ink-2); }
+  .stage .cap b { color:var(--ink); font-weight:500; }
 
-  footer { max-width:1160px; margin:auto; padding:32px 24px 96px; display:flex; justify-content:space-between; color:var(--ink-3); font-size:14px; border-top:1px solid var(--line); flex-wrap:wrap; gap:8px; }
-  .fab { position:fixed; inset-block-end:20px; inset-inline-end:20px; display:flex; align-items:center; gap:8px; height:48px; padding-inline:18px; border-radius:10px; background:var(--basil); color:#fff; font-weight:500; box-shadow:0 8px 24px rgba(0,0,0,.16); z-index:20; }
+  .build { background:var(--red); color:var(--cream); }
+  .build h2 { color:#fff; }
+  .build .eyebrow { color:#f7c9c1; }
+  .build .head p { color:#f6d3cc; }
+  .bgrid { display:grid; grid-template-columns:1.2fr .8fr; gap:48px; align-items:start; }
+  .opt + .opt { margin-top:36px; }
+  .opt > label { display:block; font-size:15px; color:#f7c9c1; margin-bottom:14px; }
+  .picks { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+  .pick { background:rgba(0,0,0,.14); border:1.5px solid rgba(246,239,227,.18); border-radius:16px; padding:8px 8px 12px; color:var(--cream); cursor:pointer; font:500 15px "Readex Pro"; text-align:center; transition:background-color .15s var(--ease), border-color .15s var(--ease), transform .12s var(--ease); }
+  .pick img { width:100%; aspect-ratio:1; object-fit:cover; border-radius:10px; margin-bottom:10px; }
+  .pick:hover { background:rgba(0,0,0,.22); }
+  .pick:active { transform:scale(.98); }
+  .pick[aria-pressed="true"] { background:var(--cream); color:var(--deep); border-color:var(--cream); }
+  .sauces { display:flex; gap:12px; }
+  .sauce { display:flex; align-items:center; gap:10px; height:52px; padding-inline:20px; border-radius:999px; border:1.5px solid rgba(246,239,227,.3); background:transparent; color:var(--cream); font:500 15px "Readex Pro"; cursor:pointer; transition:background-color .15s var(--ease); }
+  .sauce i { width:18px; height:18px; border-radius:50%; box-shadow:inset 0 0 0 2px rgba(0,0,0,.15); }
+  .sauce[aria-pressed="true"] { background:var(--cream); color:var(--deep); border-color:var(--cream); }
+  .sizes { display:flex; align-items:end; gap:20px; flex-wrap:wrap; }
+  .size { display:flex; flex-direction:column; align-items:center; gap:10px; background:none; border:0; color:var(--cream); font:500 14px "Readex Pro"; cursor:pointer; }
+  .size .c { border-radius:50%; border:1.5px solid rgba(246,239,227,.45); display:block; transition:background-color .15s var(--ease), border-color .15s var(--ease); }
+  .size:hover .c { border-color:var(--cream); }
+  .size[aria-pressed="true"] .c { background:var(--cream); border-color:var(--cream); }
+  .size[data-v="s"] .c { width:44px; height:44px; } .size[data-v="m"] .c { width:58px; height:58px; }
+  .size[data-v="l"] .c { width:72px; height:72px; } .size[data-v="xl"] .c { width:88px; height:88px; }
 
-  @media (max-width:900px) {
-    .links { display:none; } .nav .btn { display:none; } .lang { margin-inline-start:auto; }
-    .hero, .menu, .visit { grid-template-columns:1fr; }
-    .hero { padding-top:40px; } .shot { order:2; } .builder { position:static; }
-    .shot .plate { width:30%; inset-inline-start:-8px; }
+  .ticket { background:var(--paper); color:var(--ink); border-radius:18px; padding:28px; position:sticky; top:96px; box-shadow:0 24px 48px rgba(0,0,0,.25); }
+  .ticket .t-head { display:flex; justify-content:space-between; align-items:center; font-size:13px; color:var(--ink-3); padding-bottom:18px; border-bottom:2px dashed var(--line); }
+  .ticket .t-head .logo { color:var(--red); font-size:22px; }
+  .ticket dl { padding-block:20px; display:grid; gap:12px; border-bottom:2px dashed var(--line); }
+  .ticket dl div { display:flex; justify-content:space-between; gap:16px; font-size:15px; }
+  .ticket dt { color:var(--ink-3); } .ticket dd { font-weight:500; }
+  .ticket .line { font-family:var(--display); font-size:24px; line-height:1.5; padding-block:20px; min-height:112px; }
+  .ticket .btn { width:100%; }
+  .ticket small { display:block; text-align:center; color:var(--ink-3); font-size:13px; margin-top:12px; }
+
+  .visit { display:grid; grid-template-columns:1.25fr .75fr; border-radius:28px; overflow:hidden; background:var(--deep); color:var(--cream); }
+  .visit .shop { position:relative; min-height:480px; }
+  .visit .shop img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .visit .shop .tag { position:absolute; top:20px; inset-inline-start:20px; background:var(--cream); color:var(--deep); font-size:13px; padding:4px 12px; border-radius:999px; }
+  .visit .info { padding:48px 40px; display:flex; flex-direction:column; gap:28px; }
+  .visit h2 { color:#fff; font-size:clamp(36px,4vw,52px); }
+  .vrow { display:flex; gap:14px; align-items:start; }
+  .vrow svg { margin-top:4px; color:#e98a7d; }
+  .vrow small { display:block; font-size:13px; color:#b8a898; }
+  .vrow span, .vrow a { font-size:17px; }
+  .visit .btn { align-self:start; }
+
+  footer { background:var(--deep); color:#b8a898; padding:96px 0 32px; }
+  .big { font-family:Fraunces, serif; font-weight:700; font-size:clamp(80px,17vw,250px); line-height:.9; color:var(--red); direction:ltr; letter-spacing:-.04em; display:flex; justify-content:center; align-items:center; }
+  .big svg { width:.78em; height:.78em; margin-top:.08em; }
+  .fine { display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; font-size:13px; margin-top:56px; border-top:1px solid rgba(246,239,227,.12); padding-top:24px; }
+
+  .fab { position:fixed; inset-block-end:20px; inset-inline-start:20px; z-index:30; display:none; }
+
+  @media (max-width:1000px) {
+    .menu, .bgrid { grid-template-columns:1fr; }
+    .stage, .row .bar { display:none; }
+    .row .thumb { display:block; }
+    .ticket { position:static; }
+    .visit { grid-template-columns:1fr; }
+    .visit .shop { min-height:300px; }
   }
-  @media (max-width:640px) { .hero { padding-bottom:40px; } section, .book-in { padding-block:56px; } }
-  @media (prefers-reduced-motion:reduce) { * { transition:none !important; scroll-behavior:auto !important; } }
+  @media (max-width:860px) {
+    .links { display:none; } .lang { margin-inline-start:auto; }
+    .hero { grid-template-columns:1fr; height:auto; }
+    .hero-photo { order:-1; height:min(52vh, 440px); min-height:320px; } .credit { inset-block-end:auto; inset-block-start:12px; }
+    .sticker { inset-inline-start:auto; inset-inline-end:20px; top:auto; bottom:-44px; translate:none; width:96px; height:96px; }
+    .sticker b { font-size:26px; }
+    .hero-text { padding-top:56px; }
+    .best { grid-template-columns:1fr; gap:40px; }
+    .picks { grid-template-columns:repeat(2,1fr); }
+    .fab { display:inline-flex; box-shadow:0 8px 24px rgba(0,0,0,.25); }
+    section { padding-block:72px; }
+    .head { margin-bottom:32px; }
+    .track span { font-size:24px; }
+    .visit .info { padding:32px 24px; }
+  }
+  @media (prefers-reduced-motion:reduce) {
+    * { transition:none !important; scroll-behavior:auto !important; }
+    .track { animation:none; }
+  }
 </style>
 </head>
 <body>
-<div class="note" data-i18n="note"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="tomato" viewBox="0 0 24 24"><circle cx="12" cy="13.5" r="8.5" fill="#d7263d"/><path d="M12 5.2c-.6-1.6-1.9-2.4-3.4-2.4M12 5.2l-3 1.6 3 .5 3-.5-3-1.6Zm0 0 2.2-2.1" stroke="#2f6b3a" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="9" cy="11" rx="1.6" ry="1" fill="#fff" opacity=".35"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+</svg>
 
-<header><nav class="nav">
-  <a class="logo" href="#" aria-label="Pomodoro">Pom<svg class="tom" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="14" r="9" fill="#b3152b"/><path d="M12 5c-1-2-3-3-5-2 2 0 3 1 3 2-2-1-4 0-5 1 2 0 4 0 5 1M12 5c1-2 3-3 5-2-2 0-3 1-3 2 2-1 4 0 5 1-2 0-4 0-5 1" stroke="#2f6b3a" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>doro</a>
-  <div class="links"><a href="#menu" data-i18n="nav_menu"></a><a href="#visit" data-i18n="nav_visit"></a></div>
-  <button class="lang" type="button" id="lang" aria-label="Switch language"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg><span data-i18n="lang_btn"></span></button>
-  <a class="btn btn-red" href="tel:0227931689"><svg class="i" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span data-i18n="cta_call_short"></span></a>
-</nav></header>
+<div class="note" data-i18n="note"></div>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#" aria-label="Pomodoro">Pom<svg class="tom" aria-hidden="true"><use href="#tomato"/></svg>doro</a>
+    <nav class="links"><a href="#best" data-i18n="nav_best"></a><a href="#menu" data-i18n="nav_menu"></a><a href="#build" data-i18n="nav_build"></a><a href="#visit" data-i18n="nav_visit"></a></nav>
+    <button class="lang" id="lang" type="button"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg><span data-i18n="lang_btn"></span></button>
+  </div>
+</header>
 
 <div class="hero">
-  <div>
-    <div class="kicker"><span class="dot"></span><span data-i18n="kicker"></span></div>
-    <h1 data-i18n-html="h1"></h1>
-    <p class="lede" data-i18n="lede"></p>
-    <div class="actions">
-      <a class="btn btn-red" href="#menu" data-i18n="cta_menu"></a>
-      <a class="btn btn-quiet" href="tel:0227931689"><svg class="i" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><bdi dir="ltr">02 2793 1689</bdi></a>
+  <div class="hero-text">
+    <div>
+      <p class="kicker"><span class="dot"></span><span data-i18n="kicker"></span></p>
+      <h1 style="margin-top:28px"><span data-i18n="h1a"></span><span class="l2" data-i18n="h1b"></span></h1>
+      <p class="lede" data-i18n="lede"></p>
+      <div class="ctas">
+        <a class="btn btn-cream" href="#menu" data-i18n="cta_menu"></a>
+        <a class="btn btn-line" href="tel:0227931689"><svg class="i" viewBox="0 0 24 24"><use href="#phone"/></svg><bdi dir="ltr">02 2793 1689</bdi></a>
+      </div>
     </div>
-    <div class="proof">
-      <div><b>4.3</b><span data-i18n="proof_rating"></span></div>
-      <div><b>3,845</b><span data-i18n="proof_reviews"></span></div>
-      <div><b data-i18n="proof_open_v"></b><span data-i18n="proof_open"></span></div>
+    <div class="facts">
+      <div><b><bdi dir="ltr">3,845</bdi></b><span data-i18n="f_reviews"></span></div>
+      <div><b data-i18n="f_sizes_v"></b><span data-i18n="f_sizes"></span></div>
+      <div><b data-i18n="f_open_v"></b><span data-i18n="f_open"></span></div>
     </div>
   </div>
-  <div class="shot">
-    <img src="storefront.jpg" alt="" data-i18n-alt="alt_store">
-    <img class="plate" src="photo-1.jpg" alt="" data-i18n-alt="alt_plate">
+  <div class="hero-photo">
+    <div class="sticker"><b>4.3</b><span data-i18n="st_rating"></span></div>
+    <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?auto=format&fit=crop&w=1400&q=75" data-i18n-alt="alt_hero" alt="">
+    <span class="credit" data-i18n="illus"></span>
   </div>
 </div>
 
-<section id="menu">
-  <div class="sec-head">
-    <h2 data-i18n="menu_title"></h2>
-    <p data-i18n="menu_sub"></p>
+<div class="strip" aria-hidden="true"><div class="track" id="track"></div></div>
+
+<section id="best">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="eyebrow" data-i18n="best_eye"></p><h2 data-i18n="best_title"></h2></div>
+      <p data-i18n="best_sub"></p>
+    </div>
+    <div class="best">
+      <article class="dish"><div class="ph"><span class="no">01</span><img loading="lazy" src="https://images.unsplash.com/photo-1788462612954-8ef63f894493?auto=format&fit=crop&w=800&h=1000&q=75" data-i18n-alt="i1" alt=""></div><div class="meta"><div><h3 data-i18n="i1"></h3><p data-i18n="i1d"></p></div><span class="size-tag" data-i18n="price"></span></div></article>
+      <article class="dish"><div class="ph"><span class="no">02</span><img loading="lazy" src="https://images.unsplash.com/photo-1677681483419-e18aa1376db7?auto=format&fit=crop&w=800&h=1000&q=75" data-i18n-alt="i2" alt=""></div><div class="meta"><div><h3 data-i18n="i2"></h3><p data-i18n="i2d"></p></div><span class="size-tag" data-i18n="price"></span></div></article>
+      <article class="dish"><div class="ph"><span class="no">03</span><img loading="lazy" src="https://images.unsplash.com/photo-1635475556713-8d3ff880d9ba?auto=format&fit=crop&w=800&h=1000&q=75" data-i18n-alt="i3" alt=""></div><div class="meta"><div><h3 data-i18n="i3"></h3><p data-i18n="i3d"></p></div><span class="size-tag" data-i18n="price"></span></div></article>
+    </div>
   </div>
-  <div class="menu">
-    <div class="list">
-      <div class="group">
-        <h3 data-i18n="g_best"></h3>
-        <div class="item"><span class="n" data-i18n="i1"></span><span class="d" data-i18n="i1d"></span><span class="p" data-i18n="price"></span></div>
-        <div class="item"><span class="n" data-i18n="i2"></span><span class="d" data-i18n="i2d"></span><span class="p" data-i18n="price"></span></div>
-        <div class="item"><span class="n" data-i18n="i3"></span><span class="d" data-i18n="i3d"></span><span class="p" data-i18n="price"></span></div>
-      </div>
-      <div class="group">
-        <h3 data-i18n="g_seafood"></h3>
-        <div class="item"><span class="n" data-i18n="i4"></span><span class="d" data-i18n="i4d"></span><span class="p" data-i18n="price"></span></div>
-        <div class="item"><span class="n" data-i18n="i5"></span><span class="d" data-i18n="i5d"></span><span class="p" data-i18n="price"></span></div>
-        <div class="item"><span class="n" data-i18n="i6"></span><span class="d" data-i18n="i6d"></span><span class="p" data-i18n="price"></span></div>
-      </div>
-      <div class="group">
-        <h3 data-i18n="g_plain"></h3>
-        <div class="item"><span class="n" data-i18n="i7"></span><span class="d" data-i18n="i7d"></span><span class="p" data-i18n="price"></span></div>
+</section>
+
+<section id="menu" class="menu-sec">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="eyebrow" data-i18n="menu_eye"></p><h2 data-i18n="menu_title"></h2></div>
+      <p data-i18n="menu_sub"></p>
+    </div>
+    <div class="menu">
+      <div id="rows"></div>
+      <div class="stage" aria-hidden="true">
+        <div class="frame" id="frame"></div>
+        <div class="cap"><b id="capname"></b><span data-i18n="price"></span></div>
       </div>
     </div>
+  </div>
+</section>
 
-    <aside class="builder" aria-labelledby="b-title">
-      <h3 id="b-title" data-i18n="b_title"></h3>
-      <p class="sub" data-i18n="b_sub"></p>
-      <div class="opt"><label data-i18n="b_sea"></label><div class="chips" data-group="sea">
-        <button class="chip" data-v="shrimp" aria-pressed="true" data-i18n="o_shrimp"></button>
-        <button class="chip" data-v="mix" aria-pressed="false" data-i18n="o_mix"></button>
-        <button class="chip" data-v="crab" aria-pressed="false" data-i18n="o_crab"></button>
-        <button class="chip" data-v="calamari" aria-pressed="false" data-i18n="o_calamari"></button>
-      </div></div>
-      <div class="opt"><label data-i18n="b_sauce"></label><div class="chips" data-group="sauce">
-        <button class="chip" data-v="red" aria-pressed="true" data-i18n="o_red"></button>
-        <button class="chip" data-v="white" aria-pressed="false" data-i18n="o_white"></button>
-      </div></div>
-      <div class="opt"><label data-i18n="b_size"></label><div class="chips" data-group="size">
-        <button class="chip" data-v="s" aria-pressed="false" data-i18n="o_s"></button>
-        <button class="chip" data-v="m" aria-pressed="true" data-i18n="o_m"></button>
-        <button class="chip" data-v="l" aria-pressed="false" data-i18n="o_l"></button>
-        <button class="chip" data-v="xl" aria-pressed="false" data-i18n="o_xl"></button>
-      </div></div>
-      <div class="order">
+<section id="build" class="build">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="eyebrow" data-i18n="b_eye"></p><h2 data-i18n="b_title"></h2></div>
+      <p data-i18n="b_sub"></p>
+    </div>
+    <div class="bgrid">
+      <div>
+        <div class="opt"><label data-i18n="b_sea"></label>
+          <div class="picks" data-group="sea">
+            <button class="pick" type="button" data-v="shrimp" aria-pressed="true"><img alt="" src="https://images.unsplash.com/photo-1788462612954-8ef63f894493?auto=format&fit=crop&w=300&h=300&q=70"><span data-i18n="o_shrimp"></span></button>
+            <button class="pick" type="button" data-v="mix" aria-pressed="false"><img alt="" src="https://images.unsplash.com/photo-1569494315581-abddb8d41cfe?auto=format&fit=crop&w=300&h=300&q=70"><span data-i18n="o_mix"></span></button>
+            <button class="pick" type="button" data-v="crab" aria-pressed="false"><img alt="" src="https://images.unsplash.com/photo-1539586345401-51d5bfba7ac0?auto=format&fit=crop&w=300&h=300&q=70"><span data-i18n="o_crab"></span></button>
+            <button class="pick" type="button" data-v="calamari" aria-pressed="false"><img alt="" src="https://images.unsplash.com/photo-1578935149228-66b184c83e69?auto=format&fit=crop&w=300&h=300&q=70"><span data-i18n="o_calamari"></span></button>
+          </div>
+        </div>
+        <div class="opt"><label data-i18n="b_sauce"></label>
+          <div class="sauces" data-group="sauce">
+            <button class="sauce" type="button" data-v="red" aria-pressed="true"><i style="background:#c8332b"></i><span data-i18n="o_red"></span></button>
+            <button class="sauce" type="button" data-v="white" aria-pressed="false"><i style="background:#f3ead8"></i><span data-i18n="o_white"></span></button>
+          </div>
+        </div>
+        <div class="opt"><label data-i18n="b_size"></label>
+          <div class="sizes" data-group="size">
+            <button class="size" type="button" data-v="s" aria-pressed="false"><span class="c"></span><span data-i18n="o_s"></span></button>
+            <button class="size" type="button" data-v="m" aria-pressed="true"><span class="c"></span><span data-i18n="o_m"></span></button>
+            <button class="size" type="button" data-v="l" aria-pressed="false"><span class="c"></span><span data-i18n="o_l"></span></button>
+            <button class="size" type="button" data-v="xl" aria-pressed="false"><span class="c"></span><span data-i18n="o_xl"></span></button>
+          </div>
+        </div>
+      </div>
+      <aside class="ticket">
+        <div class="t-head"><span class="logo">Pom<svg class="tom" aria-hidden="true"><use href="#tomato"/></svg>doro</span><span data-i18n="t_order"></span></div>
+        <dl>
+          <div><dt data-i18n="b_sea"></dt><dd id="d-sea"></dd></div>
+          <div><dt data-i18n="b_sauce"></dt><dd id="d-sauce"></dd></div>
+          <div><dt data-i18n="b_size"></dt><dd id="d-size"></dd></div>
+        </dl>
         <p class="line" id="line" aria-live="polite"></p>
         <a class="btn btn-red" id="wa" href="#"><svg class="i" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span data-i18n="b_send"></span></a>
-      </div>
-    </aside>
+        <small data-i18n="t_note"></small>
+      </aside>
+    </div>
   </div>
 </section>
 
 <section id="visit">
-  <div class="sec-head"><h2 data-i18n="visit_title"></h2></div>
-  <div class="visit">
-    <div class="info">
-      <div class="row"><svg class="i" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><div><small data-i18n="r_addr"></small><span data-i18n="r_addr_v"></span></div></div>
-      <div class="row"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><div><small data-i18n="r_hours"></small><span data-i18n="r_hours_v"></span></div></div>
-      <div class="row"><svg class="i" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><div><small data-i18n="r_phone"></small><a href="tel:0227931689"><bdi dir="ltr">02 2793 1689</bdi></a></div></div>
+  <div class="wrap">
+    <div class="visit">
+      <div class="shop"><img loading="lazy" src="storefront.jpg" data-i18n-alt="alt_store" alt=""><span class="tag" data-i18n="shop_tag"></span></div>
+      <div class="info">
+        <div><p class="eyebrow" style="color:#e98a7d" data-i18n="visit_eye"></p><h2 data-i18n="visit_title"></h2></div>
+        <div class="vrow"><svg class="i" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><div><small data-i18n="r_addr"></small><span data-i18n="r_addr_v"></span></div></div>
+        <div class="vrow"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><div><small data-i18n="r_hours"></small><span data-i18n="r_hours_v"></span></div></div>
+        <div class="vrow"><svg class="i" viewBox="0 0 24 24"><use href="#phone"/></svg><div><small data-i18n="r_phone"></small><a href="tel:0227931689"><bdi dir="ltr">02 2793 1689</bdi></a></div></div>
+        <a class="btn btn-cream" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Pomodoro&query_place_id=ChIJ5fH2qLlAWBQRTjDEvZH52_s"><svg class="i" viewBox="0 0 24 24"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/></svg><span data-i18n="maps"></span></a>
+      </div>
     </div>
-    <div class="map"><iframe title="Map" loading="lazy" src="https://maps.google.com/maps?q=30.0440625,31.2419375&z=17&output=embed"></iframe></div>
   </div>
 </section>
 
-<footer><span data-i18n="foot"></span><span>O2S Labs · otwoslabs.com</span></footer>
-<a class="fab" href="tel:0227931689"><svg class="i" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span data-i18n="fab"></span></a>
+<footer>
+  <div class="wrap">
+    <div class="big" aria-hidden="true">Pom<svg><use href="#tomato"/></svg>doro</div>
+    <div class="fine"><span data-i18n="foot"></span><span data-i18n="photos"></span><span>O2S Labs · otwoslabs.com</span></div>
+  </div>
+</footer>
+<a class="btn btn-red fab" href="tel:0227931689"><svg class="i" viewBox="0 0 24 24"><use href="#phone"/></svg><span data-i18n="fab"></span></a>
 
 <script>
+const U = (id, w = 900, h = 1100) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&h=${h}&q=75`;
+const MENU = [
+  { g:"g_best", items:[["i1","1788462612954-8ef63f894493"],["i2","1677681483419-e18aa1376db7"],["i3","1635475556713-8d3ff880d9ba"]] },
+  { g:"g_seafood", items:[["i4","1539586345401-51d5bfba7ac0"],["i5","1578935149228-66b184c83e69"],["i6","1569494315581-abddb8d41cfe"]] },
+  { g:"g_plain", items:[["i7","1556761223-4c4282c73f77"]] }
+];
 const T = {
   ar: {
     title:"بومودورو · مكرونة سي فود في وسط البلد",
-    note:"تصور لموقع بومودورو من O2S Labs · الأسعار يضيفها المطعم",
-    nav_menu:"المنيو", nav_visit:"العنوان", lang_btn:"English", cta_call_short:"اتصل بينا",
-    kicker:"باب اللوق، وسط البلد",
-    h1:"مكرونة سي فود <em>بالصلصة الحمرا</em> زي ما بتحبها",
-    lede:"جمبري، كابوريا، كاليماري وجندوفلي على مكرونة طازة، بأربع أحجام من الفرد للعزومة.",
-    cta_menu:"شوف المنيو", proof_rating:"تقييم جوجل", proof_reviews:"تقييم من الزباين", proof_open_v:"12 ظهرًا", proof_open:"بنفتح يوميًا",
-    alt_store:"واجهة مطعم بومودورو في وسط البلد", alt_plate:"طبق مكرونة سي فود بالجمبري والكابوريا",
-    menu_title:"المنيو", menu_sub:"كل طبق بأربع أحجام: صغير، وسط، كبير وعائلي. الأسعار بتتحدث من المطعم.",
+    note:"تصور لموقع بومودورو من O2S Labs · صور الأطباق توضيحية والأسعار يضيفها المطعم",
+    nav_best:"الأكتر طلبًا", nav_menu:"المنيو", nav_build:"ركّب طبقك", nav_visit:"العنوان", lang_btn:"English",
+    kicker:"مفتوح يوميًا من 12 ظهرًا · باب اللوق",
+    h1a:"مكرونة سي فود", h1b:"بالصلصة الحمرا",
+    lede:"جمبري، كابوريا، كاليماري وجندوفلي على مكرونة طازة. أربع أحجام، من طبق الفرد لحد العزومة.",
+    cta_menu:"شوف المنيو",
+    f_reviews:"تقييم على جوجل", f_sizes_v:"4", f_sizes:"أحجام لكل طبق", f_open_v:"12 ظهرًا", f_open:"بنفتح يوميًا",
+    st_rating:"تقييم<br>جوجل", illus:"صورة توضيحية",
+    alt_hero:"طاسة مكرونة سباجيتي بالجمبري والطماطم",
+    strip:["جمبري","كابوريا","كاليماري","جندوفلي","صوص أحمر","صوص أبيض","مكرونة طازة","وسط البلد"],
+    best_eye:"الأطباق اللي الناس بترجعلها", best_title:"الأكتر طلبًا", best_sub:"التلات أطباق دول هما أكتر حاجة بتتطلب من بومودورو.",
+    menu_eye:"كل الأطباق", menu_title:"المنيو", menu_sub:"كل طبق بأربع أحجام: صغير، وسط، كبير وعائلي. المطعم بيحدّث الأسعار بنفسه.",
     g_best:"الأكتر طلبًا", g_seafood:"مكرونة سي فود", g_plain:"من غير سي فود",
-    tag_top:"الأكتر طلبًا",
     i1:"مكرونة جمبري مقشر صوص أحمر", i1d:"جمبري مقشر في صلصة طماطم بالتوم والبقدونس",
     i2:"مكرونة سي فود مشكل صوص أبيض", i2d:"جمبري وكاليماري وجندوفلي في صوص كريمي",
     i3:"جمبري بصوص أحمر زيادة", i3d:"للي بيحب الصلصة كتير",
-    i4:"مكرونة كابوريا", i4d:"كابوريا بالصلصة الحمرا",
+    i4:"مكرونة كابوريا", i4d:"كابوريا في الصلصة الحمرا",
     i5:"مكرونة كاليماري", i5d:"حلقات كاليماري بالصلصة",
     i6:"مكرونة سي فود مشكل صوص أحمر", i6d:"جمبري وكابوريا وكاليماري وجندوفلي، لو مش قادر تختار",
     i7:"مكرونة بومودورو", i7d:"صلصة طماطم بس، بالحجم اللي تحبه",
     price:"حسب الحجم",
-    b_title:"ركّب طبقك", b_sub:"اختار السي فود والصوص والحجم، وابعت الطلب على واتساب",
+    b_eye:"اطلب في تلات خطوات", b_title:"ركّب طبقك", b_sub:"اختار السي فود والصوص والحجم، والطلب يوصل المطعم على واتساب جاهز.",
     b_sea:"السي فود", b_sauce:"الصوص", b_size:"الحجم",
     o_shrimp:"جمبري", o_mix:"مشكل", o_crab:"كابوريا", o_calamari:"كاليماري", o_red:"أحمر", o_white:"أبيض",
     o_s:"صغير", o_m:"وسط", o_l:"كبير", o_xl:"عائلي",
-    line:(s,c,z)=>`مكرونة ${s} صوص ${c}، حجم ${z}`, b_send:"اطلب على واتساب",
-    visit_title:"تعالى لنا",
+    line:(s,c,z)=>`مكرونة ${s} صوص ${c}، حجم ${z}`,
+    t_order:"طلبك", b_send:"ابعت الطلب على واتساب", t_note:"الدفع عند الاستلام",
+    visit_eye:"تعالى لنا", visit_title:"في قلب وسط البلد", shop_tag:"المحل في شارع نوبار",
     r_addr:"العنوان", r_addr_v:"عمارة أسترند، شارع نوبار، عابدين، القاهرة",
-    r_hours:"المواعيد", r_hours_v:"يوميًا من 12 ظهرًا", r_phone:"التليفون",
-    foot:"© بومودورو، وسط البلد", fab:"اتصل للطلب"
+    r_hours:"المواعيد", r_hours_v:"يوميًا من 12 ظهرًا", r_phone:"التليفون", maps:"افتح في خرائط جوجل",
+    alt_store:"واجهة مطعم بومودورو في شارع نوبار",
+    foot:"© بومودورو، وسط البلد", photos:"صور الأطباق توضيحية من Unsplash", fab:"اتصل للطلب"
   },
   en: {
     title:"Pomodoro · Seafood pasta in Downtown Cairo",
-    note:"Concept site for Pomodoro by O2S Labs · prices added by the restaurant",
-    nav_menu:"Menu", nav_visit:"Visit", lang_btn:"العربية", cta_call_short:"Call us",
-    kicker:"Bab El Louk, Downtown Cairo",
-    h1:"Seafood pasta in <em>red sauce</em>, the way Downtown likes it",
-    lede:"Shrimp, crab, calamari and clams on fresh pasta, in four sizes from one person to the whole table.",
-    cta_menu:"See the menu", proof_rating:"Google rating", proof_reviews:"reviews", proof_open_v:"12 pm", proof_open:"open daily from",
-    alt_store:"Pomodoro's shopfront in Downtown Cairo", alt_plate:"Seafood pasta with shrimp and crab",
-    menu_title:"Menu", menu_sub:"Every plate comes in four sizes: small, medium, large and family. Prices are kept up to date by the restaurant.",
+    note:"Concept site for Pomodoro by O2S Labs · dish photos are illustrative, prices added by the restaurant",
+    nav_best:"Most ordered", nav_menu:"Menu", nav_build:"Build a plate", nav_visit:"Visit", lang_btn:"العربية",
+    kicker:"Open daily from 12 pm · Bab El Louk",
+    h1a:"Seafood pasta,", h1b:"red sauce.",
+    lede:"Shrimp, crab, calamari and clams on fresh pasta. Four sizes, from a plate for one to the whole table.",
+    cta_menu:"See the menu",
+    f_reviews:"Google reviews", f_sizes_v:"4", f_sizes:"sizes per plate", f_open_v:"12 pm", f_open:"open daily from",
+    st_rating:"Google<br>rating", illus:"Illustrative photo",
+    alt_hero:"A pan of shrimp spaghetti with tomatoes",
+    strip:["Shrimp","Crab","Calamari","Clams","Red sauce","White sauce","Fresh pasta","Downtown"],
+    best_eye:"The plates people come back for", best_title:"Most ordered", best_sub:"These three are what Pomodoro sells the most.",
+    menu_eye:"Everything we cook", menu_title:"Menu", menu_sub:"Every plate comes in four sizes: small, medium, large and family. The restaurant keeps prices up to date.",
     g_best:"Most ordered", g_seafood:"Seafood pasta", g_plain:"No seafood",
-    tag_top:"Most ordered",
     i1:"Peeled shrimp pasta, red sauce", i1d:"Peeled shrimp in tomato sauce with garlic and parsley",
     i2:"Mixed seafood pasta, white sauce", i2d:"Shrimp, calamari and clams in a creamy sauce",
     i3:"Shrimp with extra red sauce", i3d:"For people who want more sauce",
@@ -260,35 +400,61 @@ const T = {
     i6:"Mixed seafood pasta, red sauce", i6d:"Shrimp, crab, calamari and clams, for when you can't choose",
     i7:"Pasta pomodoro", i7d:"Just the tomato sauce, in any size",
     price:"by size",
-    b_title:"Build your plate", b_sub:"Pick the seafood, sauce and size, then send the order on WhatsApp",
+    b_eye:"Order in three taps", b_title:"Build your plate", b_sub:"Pick the seafood, sauce and size, and the order reaches the restaurant on WhatsApp.",
     b_sea:"Seafood", b_sauce:"Sauce", b_size:"Size",
     o_shrimp:"Shrimp", o_mix:"Mixed", o_crab:"Crab", o_calamari:"Calamari", o_red:"Red", o_white:"White",
     o_s:"Small", o_m:"Medium", o_l:"Large", o_xl:"Family",
-    line:(s,c,z)=>`${z} ${s.toLowerCase()} pasta, ${c.toLowerCase()} sauce`, b_send:"Order on WhatsApp",
-    visit_title:"Find us",
+    line:(s,c,z)=>`${z} ${s.toLowerCase()} pasta, ${c.toLowerCase()} sauce`,
+    t_order:"Your order", b_send:"Send order on WhatsApp", t_note:"Pay on delivery",
+    visit_eye:"Visit", visit_title:"Right in Downtown", shop_tag:"Our shop on Noubar St",
     r_addr:"Address", r_addr_v:"Astrand Building, Noubar St, Abdeen, Cairo",
-    r_hours:"Hours", r_hours_v:"Daily from 12 pm", r_phone:"Phone",
-    foot:"© Pomodoro, Downtown Cairo", fab:"Call to order"
+    r_hours:"Hours", r_hours_v:"Daily from 12 pm", r_phone:"Phone", maps:"Open in Google Maps",
+    alt_store:"Pomodoro's shopfront on Noubar Street",
+    foot:"© Pomodoro, Downtown Cairo", photos:"Dish photos are illustrative, from Unsplash", fab:"Call to order"
   }
 };
 let lang = localStorage.getItem("pom-lang") || "ar";
 const sel = { sea:"shrimp", sauce:"red", size:"m" };
+const rows = document.getElementById("rows"), frame = document.getElementById("frame");
+
+MENU.forEach(g => {
+  const box = document.createElement("div"); box.className = "group";
+  box.innerHTML = `<h4 data-i18n="${g.g}"></h4>` + g.items.map(([k, id]) =>
+    `<div class="row" data-k="${k}" tabindex="0"><span class="bar"></span><img class="thumb" loading="lazy" alt="" src="${U(id,160,160)}"><div><h5 data-i18n="${k}"></h5><p data-i18n="${k}d"></p></div><span class="p" data-i18n="price"></span></div>`).join("");
+  rows.appendChild(box);
+  g.items.forEach(([k, id]) => { const im = new Image(); im.alt = ""; im.src = U(id); im.dataset.k = k; frame.appendChild(im); });
+});
+function show(k) {
+  frame.querySelectorAll("img").forEach(i => i.classList.toggle("on", i.dataset.k === k));
+  rows.querySelectorAll(".row").forEach(r => r.classList.toggle("on", r.dataset.k === k));
+  document.getElementById("capname").textContent = T[lang][k];
+  show.cur = k;
+}
+rows.addEventListener("mouseover", e => { const r = e.target.closest(".row"); if (r) show(r.dataset.k); });
+rows.addEventListener("focusin", e => { const r = e.target.closest(".row"); if (r) show(r.dataset.k); });
+
 function apply() {
   const t = T[lang];
   document.documentElement.lang = lang; document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
   document.title = t.title;
-  document.querySelectorAll("[data-i18n]").forEach(e => { const v = t[e.dataset.i18n]; if (typeof v === "string") e.textContent = v; });
-  document.querySelectorAll("[data-i18n-html]").forEach(e => e.innerHTML = t[e.dataset.i18nHtml]);
+  document.querySelectorAll("[data-i18n]").forEach(e => { const v = t[e.dataset.i18n]; if (typeof v === "string") { if (v.includes("<br>")) e.innerHTML = v; else e.textContent = v; } });
   document.querySelectorAll("[data-i18n-alt]").forEach(e => e.alt = t[e.dataset.i18nAlt]);
-  const name = k => t["o_" + k];
-  const line = t.line(name(sel.sea), name(sel.sauce), name(sel.size));
+  const tom = '<svg aria-hidden="true"><use href="#tomato"/></svg>';
+  const run = t.strip.map(w => `${w}${tom}`).join("");
+  document.getElementById("track").innerHTML = `<span>${run}</span><span>${run}</span>`;
+  const n = k => t["o_" + k];
+  document.getElementById("d-sea").textContent = n(sel.sea);
+  document.getElementById("d-sauce").textContent = n(sel.sauce);
+  document.getElementById("d-size").textContent = n(sel.size);
+  const line = t.line(n(sel.sea), n(sel.sauce), n(sel.size));
   document.getElementById("line").textContent = line;
   document.getElementById("wa").href = "https://wa.me/?text=" + encodeURIComponent(line);
+  show(show.cur || "i1");
 }
 document.getElementById("lang").onclick = () => { lang = lang === "ar" ? "en" : "ar"; localStorage.setItem("pom-lang", lang); apply(); };
-document.querySelectorAll(".chips").forEach(g => g.addEventListener("click", e => {
-  const b = e.target.closest(".chip"); if (!b) return;
-  g.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", c === b));
+document.querySelectorAll("[data-group]").forEach(g => g.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  g.querySelectorAll("button").forEach(c => c.setAttribute("aria-pressed", c === b));
   sel[g.dataset.group] = b.dataset.v; apply();
 }));
 apply();
