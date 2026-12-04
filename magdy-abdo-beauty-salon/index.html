@@ -1,120 +1,329 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Magdy Abdo Beauty Salon · Zamalek</title>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&family=Cairo:wght@500;700&display=swap" rel="stylesheet">
+<title>مجدي عبده بيوتي صالون · الزمالك</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600&family=Noto+Kufi+Arabic:wght@500;600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Instrument+Serif&display=swap" rel="stylesheet">
 <style>
-  :root { --plum:#3d2240; --blush:#f3e4e1; --gold:#b98d4b; --ink:#1e1720; --muted:#77697a; --line:#eadad6; }
+  :root {
+    --bg:#f8f6f5; --card:#ffffff; --raised:#f1eeed;
+    --ink:#1c1719; --ink-2:#564d51; --ink-3:#766c70; --line:rgba(28,23,25,.09);
+    --plum:#6b2d5c; --plum-ink:#57234a; --plum-soft:#f3e8f0;
+    --ok:#16a34a; --warn:#a16207;
+    --ease:cubic-bezier(.22,1,.36,1);
+  }
   * { box-sizing:border-box; margin:0; padding:0; }
-  body { font-family:Inter, system-ui, sans-serif; color:var(--ink); background:#fffaf8; line-height:1.55; }
-  .demo-bar { background:var(--ink); color:#fff; font-size:13px; text-align:center; padding:8px 16px; }
-  .demo-bar b { color:#f0c98a; }
-  .tabs { display:flex; justify-content:center; gap:6px; padding:14px; background:#fff; border-bottom:1px solid var(--line); position:sticky; top:0; z-index:5; }
-  .tabs button { font:600 14px Inter; padding:10px 18px; border-radius:999px; border:1px solid var(--line); background:#fff; cursor:pointer; }
-  .tabs button.on { background:var(--plum); color:#fff; border-color:var(--plum); }
-  .view { display:none; } .view.on { display:block; }
+  body { font-family:"Noto Sans Arabic", system-ui, sans-serif; color:var(--ink); background:var(--bg); line-height:1.75; font-size:16px; }
+  html[lang="en"] body { font-family:"DM Sans", system-ui, sans-serif; line-height:1.6; }
+  a { color:inherit; text-decoration:none; }
+  svg.i { width:18px; height:18px; stroke:currentColor; fill:none; stroke-width:1.5; stroke-linecap:round; stroke-linejoin:round; flex:none; }
+  :focus-visible { outline:2px solid var(--plum); outline-offset:3px; border-radius:6px; }
+  bdi { unicode-bidi:isolate; }
+  .num { font-variant-numeric:tabular-nums; }
+  .note { background:var(--ink); color:#efeaec; font-size:13px; text-align:center; padding:8px 16px; }
+
+  header { position:sticky; top:0; z-index:10; background:rgba(248,246,245,.92); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+  .nav { max-width:1200px; margin:auto; height:64px; display:flex; align-items:center; gap:16px; padding-inline:24px; }
+  .logo { font-family:"Noto Kufi Arabic", sans-serif; font-weight:600; font-size:17px; }
+  html[lang="en"] .logo { font-family:"DM Sans"; }
+  .seg { display:flex; gap:4px; padding:4px; background:var(--raised); border-radius:10px; margin-inline-start:auto; }
+  .seg button { height:32px; padding-inline:14px; border-radius:6px; border:0; background:transparent; font:inherit; font-size:14px; color:var(--ink-2); cursor:pointer; transition:background-color .15s var(--ease), color .15s var(--ease); }
+  .seg button[aria-selected="true"] { background:var(--card); color:var(--ink); box-shadow:0 1px 2px rgba(0,0,0,.06); }
+  .lang { display:flex; align-items:center; gap:6px; height:40px; padding-inline:12px; border:1px solid var(--line); border-radius:8px; background:var(--card); font:inherit; font-size:14px; font-weight:500; color:var(--ink); cursor:pointer; }
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; height:48px; padding-inline:22px; border-radius:10px; font:inherit; font-weight:500; font-size:15px; cursor:pointer; border:0; transition:background-color .15s var(--ease), transform .12s var(--ease); }
+  .btn:active { transform:scale(.98); }
+  .btn-plum { background:var(--plum); color:#fff; } .btn-plum:hover { background:var(--plum-ink); }
+  .btn-quiet { background:var(--card); color:var(--ink); box-shadow:inset 0 0 0 1px var(--line); } .btn-quiet:hover { background:var(--raised); }
+  .view[hidden] { display:none; }
+
   /* website */
-  .hero { background:radial-gradient(1200px 500px at 80% -10%, #f6d8cf, transparent), var(--blush); padding:90px 24px 100px; text-align:center; }
-  .hero .ar { font-family:Cairo, sans-serif; font-size:22px; color:var(--plum); }
-  .hero h1 { font-family:"DM Serif Display", serif; font-weight:400; font-size:clamp(42px,7vw,80px); line-height:1.05; color:var(--plum); margin:10px auto 18px; max-width:860px; }
-  .hero p { color:var(--muted); font-size:18px; max-width:560px; margin:0 auto 30px; }
-  .btn { display:inline-block; padding:14px 26px; border-radius:999px; font-weight:600; font-size:15px; border:0; cursor:pointer; text-decoration:none; }
-  .btn-plum { background:var(--plum); color:#fff; }
-  .btn-line { border:1.5px solid var(--plum); color:var(--plum); }
-  .proof { display:flex; justify-content:center; gap:40px; margin-top:44px; flex-wrap:wrap; }
-  .proof div { font-size:14px; color:var(--muted); } .proof b { display:block; font-family:"DM Serif Display", serif; font-size:36px; color:var(--plum); font-weight:400; }
-  section { max-width:1100px; margin:auto; padding:80px 24px; }
-  h2 { font-family:"DM Serif Display", serif; font-weight:400; font-size:clamp(30px,4vw,46px); color:var(--plum); margin-bottom:26px; }
-  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:18px; }
-  .card { background:#fff; border:1px solid var(--line); border-radius:20px; padding:26px; }
-  .card h3 { font-size:18px; color:var(--plum); } .card p { color:var(--muted); font-size:14px; margin-top:6px; }
-  .card .from { color:var(--gold); font-weight:600; font-size:14px; margin-top:12px; }
+  .hero { max-width:1200px; margin:auto; padding:72px 24px 88px; display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:center; }
+  .kicker { color:var(--ink-3); font-size:14px; }
+  h1 { font-family:"Noto Kufi Arabic", sans-serif; font-weight:600; font-size:clamp(36px,4.6vw,56px); line-height:1.4; margin:12px 0 20px; }
+  html[lang="en"] h1 { font-family:"Instrument Serif", serif; font-weight:400; font-size:clamp(44px,5.6vw,72px); line-height:1.04; letter-spacing:-.02em; }
+  h1 em { font-style:normal; color:var(--plum); }
+  .lede { font-size:18px; color:var(--ink-2); max-width:32rem; margin-bottom:32px; }
+  .actions { display:flex; gap:12px; flex-wrap:wrap; }
+  .proof { display:flex; gap:32px; margin-top:40px; padding-top:24px; border-top:1px solid var(--line); }
+  .proof b { display:block; font-size:28px; font-weight:500; line-height:1.2; }
+  .proof span { color:var(--ink-3); font-size:14px; }
+
+  /* the moment: a real-looking booking sheet */
+  .sheet { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:24px; box-shadow:0 8px 24px rgba(0,0,0,.06); }
+  .sheet-h { display:flex; justify-content:space-between; align-items:center; margin-bottom:16px; }
+  .sheet-h b { font-weight:500; }
+  .sheet-h span { color:var(--ink-3); font-size:13px; }
+  .days { display:grid; grid-template-columns:repeat(7,1fr); gap:6px; margin-bottom:16px; }
+  .day { border:1px solid var(--line); border-radius:10px; padding:8px 0; text-align:center; font-size:13px; color:var(--ink-2); cursor:pointer; background:var(--card); font-family:inherit; }
+  .day b { display:block; font-size:17px; color:var(--ink); font-weight:500; }
+  .day[aria-pressed="true"] { background:var(--plum); border-color:var(--plum); color:#f3e8f0; }
+  .day[aria-pressed="true"] b { color:#fff; }
+  .lbl { font-size:13px; color:var(--ink-3); margin:4px 0 8px; }
+  .svc-list { display:grid; gap:8px; margin-bottom:16px; }
+  .svc { display:flex; align-items:center; gap:12px; padding:12px 14px; border:1px solid var(--line); border-radius:12px; cursor:pointer; background:var(--card); font:inherit; color:inherit; text-align:start; width:100%; }
+  .svc .ic { width:36px; height:36px; border-radius:8px; background:var(--plum-soft); color:var(--plum); display:grid; place-items:center; flex:none; }
+  .svc .t { flex:1; } .svc .t small { display:block; color:var(--ink-3); font-size:13px; }
+  .svc .ck { width:20px; height:20px; border-radius:50%; border:1.5px solid var(--line); flex:none; display:grid; place-items:center; }
+  .svc[aria-pressed="true"] { border-color:var(--plum); }
+  .svc[aria-pressed="true"] .ck { background:var(--plum); border-color:var(--plum); }
+  .svc[aria-pressed="true"] .ck::after { content:""; width:6px; height:6px; border-radius:50%; background:#fff; }
+  .times { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:20px; }
+  .tm { height:36px; padding-inline:12px; border-radius:8px; border:1px solid var(--line); background:var(--card); font:inherit; font-size:14px; cursor:pointer; }
+  .tm[aria-pressed="true"] { background:var(--ink); color:#fff; border-color:var(--ink); }
+  .tm:disabled { color:var(--ink-3); text-decoration:line-through; cursor:not-allowed; background:var(--raised); }
+  .sheet .btn { width:100%; }
+  .sheet-note { text-align:center; color:var(--ink-3); font-size:13px; margin-top:10px; min-height:20px; }
+
+  section { max-width:1200px; margin:auto; padding:80px 24px; }
+  h2 { font-family:"Noto Kufi Arabic", sans-serif; font-weight:500; font-size:clamp(28px,3.4vw,38px); line-height:1.45; margin-bottom:28px; }
+  html[lang="en"] h2 { font-family:"Instrument Serif", serif; font-weight:400; line-height:1.1; }
+  .grid { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:24px; }
+  .card .ic { width:44px; height:44px; border-radius:10px; background:var(--plum-soft); color:var(--plum); display:grid; place-items:center; margin-bottom:16px; }
+  .card h3 { font-size:17px; font-weight:600; } html[lang="en"] .card h3 { font-weight:500; }
+  .card p { color:var(--ink-2); font-size:14px; margin-top:4px; }
+
   /* dashboard */
-  .dash { max-width:1180px; margin:auto; padding:32px 24px 80px; }
-  .dash h2 { font-size:32px; margin-bottom:6px; } .sub { color:var(--muted); margin-bottom:26px; }
-  .kpis { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin-bottom:20px; }
-  .kpi { background:#fff; border:1px solid var(--line); border-radius:16px; padding:18px; }
-  .kpi small { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
-  .kpi b { display:block; font-size:28px; color:var(--plum); margin-top:4px; }
-  .two { display:grid; grid-template-columns:1.6fr 1fr; gap:16px; }
-  .panel { background:#fff; border:1px solid var(--line); border-radius:16px; padding:20px; }
-  .panel h4 { font-size:15px; margin-bottom:14px; }
+  .dash { max-width:1320px; margin:auto; padding:32px 24px 80px; }
+  .dash-h { display:flex; justify-content:space-between; align-items:end; gap:16px; margin-bottom:24px; flex-wrap:wrap; }
+  .dash-h h2 { margin:0; }
+  .dash-h p { color:var(--ink-3); font-size:14px; }
+  .kpis { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-bottom:16px; }
+  .kpi { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:20px; }
+  .kpi small { color:var(--ink-3); font-size:13px; }
+  .kpi b { display:block; font-size:30px; font-weight:500; line-height:1.3; margin:4px 0; }
+  .kpi span { font-size:13px; color:var(--ink-3); }
+  .kpi .up { color:var(--ok); }
+  .main { display:grid; grid-template-columns:2fr 1fr; gap:16px; margin-bottom:16px; }
+  .panel { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:20px; }
+  .panel h4 { font-size:15px; font-weight:500; margin-bottom:4px; }
+  .panel .sub { color:var(--ink-3); font-size:13px; margin-bottom:16px; }
+  .chart svg { width:100%; height:260px; display:block; }
+  .lg { display:inline-flex; align-items:center; gap:6px; margin-inline-start:8px; }
+  .sw { width:14px; height:0; border-top:2.5px solid var(--plum); display:inline-block; }
+  .sw.sw-last { border-top:2px dashed #c9c1c4; }
+  .rank { list-style:none; display:grid; gap:14px; }
+  .rank li { display:grid; grid-template-columns:1fr auto; gap:6px 12px; font-size:14px; }
+  .rank .bar { grid-column:1 / -1; height:6px; border-radius:3px; background:var(--raised); overflow:hidden; }
+  .rank .bar i { display:block; height:100%; background:var(--ink-3); border-radius:3px; }
+  .rank li:first-child .bar i { background:var(--plum); }
   table { width:100%; border-collapse:collapse; font-size:14px; }
-  td, th { text-align:left; padding:10px 8px; border-bottom:1px solid #f2e9e6; } th { color:var(--muted); font-weight:500; font-size:12px; text-transform:uppercase; letter-spacing:.06em; }
-  .pill { font-size:12px; padding:3px 10px; border-radius:999px; font-weight:600; }
-  .ok { background:#e5f4ea; color:#23794a; } .wait { background:#fdf1dc; color:#98620f; } .new { background:#efe6f6; color:var(--plum); }
-  .bar { display:flex; align-items:center; gap:10px; margin:10px 0; font-size:14px; }
-  .bar span:first-child { width:96px; color:var(--muted); }
-  .bar i { display:block; height:10px; border-radius:6px; background:linear-gradient(90deg,var(--plum),#8f5a93); }
-  .tag { display:inline-block; font-size:11px; font-weight:700; letter-spacing:.1em; color:#98620f; background:#fdf1dc; padding:3px 8px; border-radius:6px; margin-left:8px; vertical-align:middle; }
-  footer { text-align:center; padding:30px; color:var(--muted); font-size:14px; }
-  @media (max-width:860px){ .kpis{grid-template-columns:1fr 1fr} .two{grid-template-columns:1fr} }
+  th { text-align:start; color:var(--ink-3); font-weight:400; font-size:13px; padding:10px 12px; border-bottom:1px solid var(--line); }
+  td { padding:12px; border-bottom:1px solid var(--line); }
+  tr:last-child td { border-bottom:0; }
+  tbody tr:hover { background:var(--bg); }
+  .st { display:inline-flex; align-items:center; gap:6px; font-size:13px; color:var(--ink-2); }
+  .st::before { content:""; width:7px; height:7px; border-radius:50%; background:var(--ok); }
+  .st.wait::before { background:var(--warn); } .st.new::before { background:var(--plum); }
+  .wa { color:var(--ink-3); font-size:13px; }
+
+  footer { max-width:1200px; margin:auto; padding:32px 24px 48px; display:flex; justify-content:space-between; color:var(--ink-3); font-size:14px; border-top:1px solid var(--line); flex-wrap:wrap; gap:8px; }
+  @media (max-width:960px) {
+    .hero, .main { grid-template-columns:1fr; } .grid, .kpis { grid-template-columns:1fr 1fr; }
+    .logo { display:none; } .seg { margin-inline-start:0; }
+    .hide-sm { display:none; }
+  }
+  @media (max-width:640px) { .hero { padding-bottom:40px; } section, .book-in { padding-block:56px; } }
+  @media (prefers-reduced-motion:reduce) { * { transition:none !important; } }
 </style>
 </head>
 <body>
-<div class="demo-bar">Concept made for Magdy Abdo Beauty Salon by <b>O2S Labs</b> · a website plus a booking system, shown with demo data</div>
-<div class="tabs"><button class="on" data-v="site">Website your clients see</button><button data-v="sys">System your team runs on</button></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></symbol>
+  <symbol id="wind" viewBox="0 0 24 24"><path d="M17.7 7.7a2.5 2.5 0 1 1 1.8 4.3H2"/><path d="M9.6 4.6A2 2 0 1 1 11 8H2"/><path d="M12.6 19.4A2 2 0 1 0 14 16H2"/></symbol>
+  <symbol id="drop" viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></symbol>
+  <symbol id="leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></symbol>
+  <symbol id="crown" viewBox="0 0 24 24"><path d="M11.56 3.27a.5.5 0 0 1 .88 0l2.95 5.6a1 1 0 0 0 1.52.29l4.27-3.66a.5.5 0 0 1 .82.5l-2.83 10.25a1 1 0 0 1-.96.75H5.8a1 1 0 0 1-.96-.75L2.02 6a.5.5 0 0 1 .82-.5l4.27 3.66a1 1 0 0 0 1.52-.29z"/><path d="M5 21h14"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="cal" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+</svg>
 
-<div class="view on" id="site">
+<div class="note" data-i18n="note"></div>
+<header><nav class="nav">
+  <span class="logo" data-i18n="brand"></span>
+  <div class="seg" role="tablist">
+    <button role="tab" aria-selected="true" data-v="site" data-i18n="tab_site"></button>
+    <button role="tab" aria-selected="false" data-v="sys" data-i18n="tab_sys"></button>
+  </div>
+  <button class="lang" id="lang" type="button" aria-label="Switch language"><svg class="i"><use href="#globe"/></svg><span data-i18n="lang_btn"></span></button>
+</nav></header>
+
+<main class="view" id="site">
   <div class="hero">
-    <div class="ar">مجدي عبده بيوتي صالون</div>
-    <h1>Magdy Abdo Beauty Salon</h1>
-    <p>Hair styling, colour and beauty in Zamalek, just off 26th of July Corridor.</p>
-    <a class="btn btn-plum" href="#" onclick="show('sys');return false">Book online</a>
-    <a class="btn btn-line" href="tel:01224638508">Call 012 2463 8508</a>
-    <div class="proof"><div><b>4.8★</b>Google rating</div><div><b>340+</b>reviews</div><div><b>Zamalek</b>Cairo</div></div>
+    <div>
+      <div class="kicker" data-i18n="kicker"></div>
+      <h1 data-i18n-html="h1"></h1>
+      <p class="lede" data-i18n="lede"></p>
+      <div class="actions">
+        <a class="btn btn-plum" href="#sheet" data-i18n="cta_book"></a>
+        <a class="btn btn-quiet" href="tel:01224638508"><svg class="i"><use href="#phone"/></svg><bdi dir="ltr">012 2463 8508</bdi></a>
+      </div>
+      <div class="proof">
+        <div><b class="num">4.8</b><span data-i18n="p_rating"></span></div>
+        <div><b class="num">345</b><span data-i18n="p_reviews"></span></div>
+        <div><b data-i18n="p_area_v"></b><span data-i18n="p_area"></span></div>
+      </div>
+    </div>
+
+    <div class="sheet" id="sheet">
+      <div class="sheet-h"><b data-i18n="sh_title"></b><span data-i18n="sh_month"></span></div>
+      <div class="days" id="days"></div>
+      <div class="lbl" data-i18n="sh_service"></div>
+      <div class="svc-list" id="svcs">
+        <button class="svc" aria-pressed="true"><span class="ic"><svg class="i"><use href="#wind"/></svg></span><span class="t"><span data-i18n="sv1"></span><small data-i18n="sv1m"></small></span><span class="ck"></span></button>
+        <button class="svc" aria-pressed="false"><span class="ic"><svg class="i"><use href="#drop"/></svg></span><span class="t"><span data-i18n="sv2"></span><small data-i18n="sv2m"></small></span><span class="ck"></span></button>
+        <button class="svc" aria-pressed="false"><span class="ic"><svg class="i"><use href="#leaf"/></svg></span><span class="t"><span data-i18n="sv3"></span><small data-i18n="sv3m"></small></span><span class="ck"></span></button>
+      </div>
+      <div class="lbl" data-i18n="sh_time"></div>
+      <div class="times" id="times">
+        <button class="tm num" aria-pressed="false">11:00</button><button class="tm num" disabled>12:30</button><button class="tm num" aria-pressed="true">14:00</button><button class="tm num" aria-pressed="false">16:00</button><button class="tm num" disabled>17:30</button><button class="tm num" aria-pressed="false">19:00</button>
+      </div>
+      <button class="btn btn-plum" id="confirm" data-i18n="sh_btn"></button>
+      <p class="sheet-note" id="snote" aria-live="polite"></p>
+    </div>
   </div>
+
   <section>
-    <h2>Services</h2>
+    <h2 data-i18n="s_title"></h2>
     <div class="grid">
-      <div class="card"><h3>Cut & blow-dry</h3><p>Precision cuts and finishing.</p><div class="from">From EGP —</div></div>
-      <div class="card"><h3>Colour & highlights</h3><p>Balayage, highlights and full colour.</p><div class="from">From EGP —</div></div>
-      <div class="card"><h3>Treatments</h3><p>Keratin, protein and repair treatments.</p><div class="from">From EGP —</div></div>
-      <div class="card"><h3>Occasions</h3><p>Styling for weddings and evenings.</p><div class="from">From EGP —</div></div>
+      <div class="card"><div class="ic"><svg class="i"><use href="#wind"/></svg></div><h3 data-i18n="sv1"></h3><p data-i18n="c1"></p></div>
+      <div class="card"><div class="ic"><svg class="i"><use href="#drop"/></svg></div><h3 data-i18n="sv2"></h3><p data-i18n="c2"></p></div>
+      <div class="card"><div class="ic"><svg class="i"><use href="#leaf"/></svg></div><h3 data-i18n="sv3"></h3><p data-i18n="c3"></p></div>
+      <div class="card"><div class="ic"><svg class="i"><use href="#crown"/></svg></div><h3 data-i18n="sv4"></h3><p data-i18n="c4"></p></div>
     </div>
-    <p style="color:var(--muted);margin-top:18px;font-size:14px">Sample services. Your real list and prices go here, and you can edit them yourself.</p>
   </section>
-</div>
+</main>
 
-<div class="view" id="sys">
+<main class="view" id="sys" hidden>
   <div class="dash">
-    <h2>Salon dashboard <span class="tag">DEMO DATA</span></h2>
-    <p class="sub">Bookings from the website and WhatsApp in one place, with clients, stylists and income for the day.</p>
+    <div class="dash-h"><div><h2 data-i18n="d_title"></h2><p data-i18n="d_sub"></p></div></div>
     <div class="kpis">
-      <div class="kpi"><small>Today's bookings</small><b>18</b></div>
-      <div class="kpi"><small>New online requests</small><b>5</b></div>
-      <div class="kpi"><small>Expected income</small><b>EGP 14,200</b></div>
-      <div class="kpi"><small>Returning clients</small><b>72%</b></div>
+      <div class="kpi"><small data-i18n="k1"></small><b class="num">18</b><span data-i18n="k1c"></span></div>
+      <div class="kpi"><small data-i18n="k2"></small><b class="num">5</b><span data-i18n="k2c"></span></div>
+      <div class="kpi"><small data-i18n="k3"></small><b class="num" data-i18n="k3v"></b><span><bdi dir="ltr" class="up">+9%</bdi> <span data-i18n="k3c"></span></span></div>
+      <div class="kpi"><small data-i18n="k4"></small><b class="num">2</b><span data-i18n="k4c"></span></div>
     </div>
-    <div class="two">
-      <div class="panel"><h4>Today's appointments</h4>
-        <table><tr><th>Time</th><th>Client</th><th>Service</th><th>Stylist</th><th>Status</th></tr>
-          <tr><td>11:00</td><td>Client A.</td><td>Cut & blow-dry</td><td>Stylist 1</td><td><span class="pill ok">Confirmed</span></td></tr>
-          <tr><td>12:30</td><td>Client M.</td><td>Colour</td><td>Stylist 2</td><td><span class="pill ok">Confirmed</span></td></tr>
-          <tr><td>14:00</td><td>Client S.</td><td>Keratin</td><td>Stylist 1</td><td><span class="pill wait">Deposit due</span></td></tr>
-          <tr><td>16:00</td><td>Client N.</td><td>Occasion styling</td><td>Stylist 3</td><td><span class="pill new">New request</span></td></tr>
-          <tr><td>18:30</td><td>Client H.</td><td>Blow-dry</td><td>Stylist 2</td><td><span class="pill ok">Confirmed</span></td></tr>
-        </table>
+    <div class="main">
+      <div class="panel chart">
+        <h4 data-i18n="ch_title"></h4><p class="sub"><span data-i18n="ch_sub"></span> · <span class="lg"><i class="sw"></i><span data-i18n="lg1"></span></span> <span class="lg"><i class="sw sw-last"></i><span data-i18n="lg2"></span></span></p>
+        <svg id="chart" viewBox="0 0 640 260" role="img"></svg>
       </div>
-      <div class="panel"><h4>This week by service</h4>
-        <div class="bar"><span>Blow-dry</span><i style="width:80%"></i></div>
-        <div class="bar"><span>Colour</span><i style="width:58%"></i></div>
-        <div class="bar"><span>Treatments</span><i style="width:41%"></i></div>
-        <div class="bar"><span>Cuts</span><i style="width:36%"></i></div>
-        <div class="bar"><span>Occasions</span><i style="width:22%"></i></div>
-        <p style="color:var(--muted);font-size:13px;margin-top:14px">Automatic WhatsApp reminders the day before cut no-shows.</p>
+      <div class="panel">
+        <h4 data-i18n="r_title"></h4><p class="sub" data-i18n="r_sub"></p>
+        <ul class="rank" id="rank"></ul>
       </div>
+    </div>
+    <div class="panel">
+      <h4 data-i18n="t_title"></h4><p class="sub" data-i18n="t_sub"></p>
+      <table><thead><tr><th data-i18n="th1"></th><th data-i18n="th2"></th><th data-i18n="th3"></th><th class="hide-sm" data-i18n="th4"></th><th data-i18n="th5"></th><th class="hide-sm" data-i18n="th6"></th></tr></thead><tbody id="rows"></tbody></table>
     </div>
   </div>
-</div>
+</main>
 
-<footer>Magdy Abdo Beauty Salon · Zamalek, Cairo · Concept by O2S Labs, otwoslabs.com</footer>
+<footer><span data-i18n="foot"></span><span>O2S Labs · otwoslabs.com</span></footer>
+
 <script>
-function show(v){document.querySelectorAll('.view').forEach(e=>e.classList.toggle('on',e.id===v));document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.v===v));scrollTo(0,0)}
-document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>show(b.dataset.v));
+const T = {
+  ar: {
+    title:"مجدي عبده بيوتي صالون · الزمالك", note:"تصور من O2S Labs لموقع ونظام حجز للصالون · الأرقام تجريبية",
+    brand:"مجدي عبده بيوتي صالون", tab_site:"الموقع", tab_sys:"لوحة الصالون", lang_btn:"English",
+    kicker:"الزمالك، جنب محور 26 يوليو",
+    h1:"احجزي ميعادك في <em>مجدي عبده</em> من موبايلك",
+    lede:"تصفيف وصبغة وعلاجات للشعر في الزمالك. اختاري الخدمة والساعة، والصالون يأكد على واتساب.",
+    cta_book:"احجزي ميعاد", p_rating:"تقييم جوجل", p_reviews:"تقييم", p_area_v:"الزمالك", p_area:"القاهرة",
+    sh_title:"حجز ميعاد", sh_month:"ديسمبر 2026", sh_service:"الخدمة", sh_time:"الساعات المتاحة", sh_btn:"تأكيد الحجز",
+    sh_done:"تصور فقط: الحجز بيظهر فورًا في لوحة الصالون",
+    sv1:"سشوار وتصفيف", sv1m:"45 دقيقة", sv2:"صبغة وهايلايت", sv2m:"ساعتين", sv3:"علاج وكيراتين", sv3m:"ساعة ونص", sv4:"مناسبات",
+    c1:"قص وسشوار وتصفيف", c2:"صبغة كاملة، هايلايت وبالياج", c3:"كيراتين وبروتين وعلاج للشعر", c4:"تسريحات للفرح والسهرات",
+    s_title:"الخدمات",
+    d_title:"لوحة الصالون", d_sub:"الخميس 3 ديسمبر · كل الحجوزات من الموقع وواتساب في مكان واحد",
+    k1:"حجوزات النهارده", k1c:"4 منهم من الموقع", k2:"طلبات جديدة", k2c:"مستنية تأكيد", k3:"الدخل المتوقع", k3v:"14,200 ج.م", k3c:"عن الخميس اللي فات", k4:"عدم حضور الأسبوع ده", k4c:"بعد تذكير واتساب",
+    ch_title:"الحجوزات في الأسبوع", ch_sub:"عدد الحجوزات في اليوم",
+    r_title:"الأكتر طلبًا", r_sub:"الشهر ده",
+    t_title:"مواعيد النهارده", t_sub:"18 ميعاد مع 3 استايليست",
+    th1:"الساعة", th2:"العميلة", th3:"الخدمة", th4:"الاستايليست", th5:"الحالة", th6:"التذكير",
+    days:["سبت","أحد","اتنين","تلات","أربع","خميس","جمعة"],
+    rank:[["سشوار وتصفيف",142],["صبغة وهايلايت",86],["علاج وكيراتين",54],["مناسبات",23]],
+    rows:[["11:00","نادين س.","سشوار وتصفيف","منى","ok","مؤكد"],["12:30","هبة ع.","صبغة وهايلايت","سارة","ok","مؤكد"],["14:00","مريم ف.","كيراتين","منى","wait","مستني عربون"],["16:00","ياسمين ك.","مناسبات","دينا","new","طلب جديد"],["17:30","رنا م.","سشوار وتصفيف","سارة","ok","مؤكد"]],
+    sent:"اتبعت", pending:"بكرة 10 ص",
+    lg1:"الأسبوع ده", lg2:"اللي فات",
+    foot:"© مجدي عبده بيوتي صالون، الزمالك"
+  },
+  en: {
+    title:"Magdy Abdo Beauty Salon · Zamalek", note:"Concept website and booking system by O2S Labs · demo figures",
+    brand:"Magdy Abdo Beauty Salon", tab_site:"Website", tab_sys:"Salon dashboard", lang_btn:"العربية",
+    kicker:"Zamalek, off the 26th of July Corridor",
+    h1:"Book your time at <em>Magdy Abdo</em> from your phone",
+    lede:"Styling, colour and hair treatments in Zamalek. Pick the service and the hour, and the salon confirms on WhatsApp.",
+    cta_book:"Book a visit", p_rating:"Google rating", p_reviews:"reviews", p_area_v:"Zamalek", p_area:"Cairo",
+    sh_title:"Book a visit", sh_month:"December 2026", sh_service:"Service", sh_time:"Available times", sh_btn:"Confirm booking",
+    sh_done:"Concept only: the booking appears in the salon dashboard right away",
+    sv1:"Blow-dry & styling", sv1m:"45 min", sv2:"Colour & highlights", sv2m:"2 hours", sv3:"Treatment & keratin", sv3m:"1.5 hours", sv4:"Occasions",
+    c1:"Cut, blow-dry and styling", c2:"Full colour, highlights and balayage", c3:"Keratin, protein and repair", c4:"Styling for weddings and evenings",
+    s_title:"Services",
+    d_title:"Salon dashboard", d_sub:"Thursday, 3 December · every booking from the site and WhatsApp in one place",
+    k1:"Bookings today", k1c:"4 came from the website", k2:"New requests", k2c:"waiting to confirm", k3:"Expected income", k3v:"EGP 14,200", k3c:"vs last Thursday", k4:"No-shows this week", k4c:"after WhatsApp reminders",
+    ch_title:"Bookings this week", ch_sub:"Bookings per day",
+    r_title:"Most booked", r_sub:"This month",
+    t_title:"Today's appointments", t_sub:"18 appointments across 3 stylists",
+    th1:"Time", th2:"Client", th3:"Service", th4:"Stylist", th5:"Status", th6:"Reminder",
+    days:["Sat","Sun","Mon","Tue","Wed","Thu","Fri"],
+    rank:[["Blow-dry & styling",142],["Colour & highlights",86],["Treatment & keratin",54],["Occasions",23]],
+    rows:[["11:00","Nadine S.","Blow-dry & styling","Mona","ok","Confirmed"],["12:30","Heba A.","Colour & highlights","Sara","ok","Confirmed"],["14:00","Mariam F.","Keratin","Mona","wait","Deposit due"],["16:00","Yasmine K.","Occasions","Dina","new","New request"],["17:30","Rana M.","Blow-dry & styling","Sara","ok","Confirmed"]],
+    sent:"Sent", pending:"Tomorrow 10 am",
+    lg1:"This week", lg2:"Last week",
+    foot:"© Magdy Abdo Beauty Salon, Zamalek"
+  }
+};
+const thisWeek = [14, 11, 9, 12, 15, 18, 6], lastWeek = [12, 10, 10, 9, 13, 15, 5];
+let lang = localStorage.getItem("magdy-lang") || "ar";
+let view = "site", day = 5;
+
+function chart(t) {
+  const W = 640, H = 260, AX = 36, PAD = 16, Tp = 20, B = 32, max = 20;
+  const rtl = lang === "ar";
+  const x0 = rtl ? PAD : AX, x1 = rtl ? W - AX : W - PAD;
+  const x = i => rtl ? x1 - i * (x1 - x0) / 6 : x0 + i * (x1 - x0) / 6;
+  const y = v => Tp + (H - Tp - B) * (1 - v / max);
+  const path = d => d.map((v, i) => (i ? "L" : "M") + x(i).toFixed(1) + " " + y(v).toFixed(1)).join(" ");
+  let g = "";
+  [0, 5, 10, 15, 20].forEach(v => g += `<line x1="${x0}" x2="${x1}" y1="${y(v)}" y2="${y(v)}" stroke="rgba(28,23,25,.07)"/><text x="${rtl ? W - 4 : 4}" y="${y(v) + 4}" font-size="11" fill="#766c70" text-anchor="${rtl ? "end" : "start"}">${v}</text>`);
+  t.days.forEach((d, i) => g += `<text x="${x(i)}" y="${H - 8}" font-size="12" fill="#766c70" text-anchor="middle">${d}</text>`);
+  g += `<path d="${path(lastWeek)}" fill="none" stroke="#c9c1c4" stroke-width="2" stroke-dasharray="4 4"/>`;
+  g += `<path d="${path(thisWeek)} L${x(6)} ${y(0)} L${x(0)} ${y(0)} Z" fill="rgba(107,45,92,.06)"/>`;
+  g += `<path d="${path(thisWeek)}" fill="none" stroke="#6b2d5c" stroke-width="2.5" stroke-linejoin="round"/>`;
+  g += `<circle cx="${x(5)}" cy="${y(18)}" r="5" fill="#6b2d5c" stroke="#fff" stroke-width="2"/>`;
+  g += `<text x="${x(5)}" y="${y(18) - 12}" font-size="12" fill="#1c1719" text-anchor="middle">18</text>`;
+  document.getElementById("chart").innerHTML = g;
+}
+function apply() {
+  const t = T[lang];
+  document.documentElement.lang = lang; document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+  document.title = t.title;
+  document.querySelectorAll("[data-i18n]").forEach(e => e.textContent = t[e.dataset.i18n]);
+  document.querySelectorAll("[data-i18n-html]").forEach(e => e.innerHTML = t[e.dataset.i18nHtml]);
+  document.getElementById("days").innerHTML = t.days.map((d, i) => `<button class="day" aria-pressed="${i === day}">${d}<b class="num">${i + 28 > 30 ? i - 2 : i + 28}</b></button>`).join("");
+  document.getElementById("rank").innerHTML = t.rank.map(([n, v]) => `<li><span>${n}</span><span class="num">${v}</span><span class="bar"><i style="width:${v / 142 * 100}%"></i></span></li>`).join("");
+  document.getElementById("rows").innerHTML = t.rows.map(r => `<tr><td class="num">${r[0]}</td><td><bdi>${r[1]}</bdi></td><td>${r[2]}</td><td class="hide-sm">${r[3]}</td><td><span class="st ${r[4]}">${r[5]}</span></td><td class="wa hide-sm">${r[4] === "ok" ? t.sent : t.pending}</td></tr>`).join("");
+  document.getElementById("snote").textContent = "";
+  chart(t);
+}
+document.getElementById("lang").onclick = () => { lang = lang === "ar" ? "en" : "ar"; localStorage.setItem("magdy-lang", lang); apply(); };
+document.querySelectorAll(".seg button").forEach(b => b.onclick = () => {
+  view = b.dataset.v;
+  document.querySelectorAll(".seg button").forEach(x => x.setAttribute("aria-selected", x === b));
+  document.getElementById("site").hidden = view !== "site"; document.getElementById("sys").hidden = view !== "sys";
+  scrollTo(0, 0);
+});
+document.getElementById("days").addEventListener("click", e => { const b = e.target.closest(".day"); if (!b) return; day = [...b.parentNode.children].indexOf(b); b.parentNode.querySelectorAll(".day").forEach(x => x.setAttribute("aria-pressed", x === b)); });
+function single(id) { const g = document.getElementById(id); g.addEventListener("click", e => { const b = e.target.closest("button:not([disabled])"); if (!b) return; g.querySelectorAll("button:not([disabled])").forEach(x => x.setAttribute("aria-pressed", x === b)); }); }
+single("svcs"); single("times");
+document.getElementById("confirm").onclick = () => document.getElementById("snote").textContent = T[lang].sh_done;
+if (location.hash === "#dashboard") document.querySelector('.seg [data-v="sys"]').click();
+apply();
 </script>
 </body>
 </html>

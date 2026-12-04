@@ -1,109 +1,261 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Coiffeur Rashad · Hair, Bridal & Makeup in Zamalek</title>
-<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&family=Cairo:wght@500;700&display=swap" rel="stylesheet">
+<title>كوافير رشاد · الزمالك</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Aref+Ruqaa:wght@400;700&family=Pinyon+Script&family=Cormorant+Garamond:wght@500;600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root { --ink:#121212; --cream:#f7f3ee; --rose:#c79a8b; --muted:#6f6760; }
+  :root {
+    --bg:#f7f5f2; --card:#fffefc; --raised:#efebe6;
+    --ink:#161514; --ink-2:#55504b; --ink-3:#77716a; --line:rgba(22,21,20,.09);
+    --rose:#9e5b4f; --rose-soft:#f1e4e0;
+    --ease:cubic-bezier(.22,1,.36,1);
+  }
   * { box-sizing:border-box; margin:0; padding:0; }
-  body { font-family:Inter, system-ui, sans-serif; color:var(--ink); background:var(--cream); line-height:1.6; }
+  html { scroll-behavior:smooth; }
+  body { font-family:"IBM Plex Sans Arabic", system-ui, sans-serif; color:var(--ink); background:var(--bg); line-height:1.75; font-size:16px; }
+  html[lang="en"] body { font-family:"Instrument Sans", system-ui, sans-serif; line-height:1.6; }
   a { color:inherit; text-decoration:none; }
-  .demo-bar { background:var(--ink); color:#fff; font-size:13px; text-align:center; padding:8px 16px; }
-  .demo-bar b { color:var(--rose); }
-  nav { max-width:1120px; margin:auto; display:flex; justify-content:space-between; align-items:center; padding:20px 24px; }
-  .logo { font-family:"Pinyon Script", cursive; font-size:36px; line-height:1; }
-  .btn { display:inline-block; padding:13px 26px; border-radius:2px; font-weight:600; font-size:14px; letter-spacing:.06em; text-transform:uppercase; }
-  .btn-dark { background:var(--ink); color:#fff; }
-  .btn-line { border:1px solid var(--ink); }
-  .hero { max-width:1120px; margin:auto; padding:40px 24px 90px; display:grid; grid-template-columns:1.1fr .9fr; gap:56px; align-items:center; }
-  .hero h1 { font-family:"Cormorant Garamond", serif; font-weight:500; font-size:clamp(44px,6.5vw,82px); line-height:1.02; }
-  .hero h1 em { font-family:"Pinyon Script", cursive; font-style:normal; font-weight:400; color:var(--rose); }
-  .ar { font-family:Cairo, sans-serif; color:var(--muted); font-size:20px; margin:14px 0 26px; }
-  .hero p { color:var(--muted); font-size:17px; max-width:470px; margin-bottom:30px; }
-  .row { display:flex; gap:12px; flex-wrap:wrap; }
-  .rating { margin-top:30px; display:flex; gap:14px; align-items:center; font-size:14px; color:var(--muted); }
-  .rating b { font-family:"Cormorant Garamond", serif; font-size:44px; color:var(--ink); line-height:1; }
+  svg.i { width:18px; height:18px; stroke:currentColor; fill:none; stroke-width:1.5; stroke-linecap:round; stroke-linejoin:round; flex:none; }
+  :focus-visible { outline:2px solid var(--rose); outline-offset:3px; border-radius:6px; }
+  bdi { unicode-bidi:isolate; }
+  .note { background:var(--ink); color:#efebe6; font-size:13px; text-align:center; padding:8px 16px; }
+
+  header { position:sticky; top:0; z-index:10; background:rgba(247,245,242,.92); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+  .nav { max-width:1160px; margin:auto; height:64px; display:flex; align-items:center; gap:24px; padding-inline:24px; }
+  .logo { font-family:"Pinyon Script", cursive; font-size:32px; line-height:1; direction:ltr; }
+  .links { display:flex; gap:24px; margin-inline-start:auto; font-size:15px; color:var(--ink-2); }
+  .links a:hover { color:var(--ink); }
+  .lang { display:flex; align-items:center; gap:6px; height:36px; padding-inline:12px; border:1px solid var(--line); border-radius:8px; background:var(--card); font:inherit; font-size:14px; font-weight:500; color:var(--ink); cursor:pointer; transition:background-color .15s var(--ease); }
+  .lang:hover { background:var(--raised); }
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; height:48px; padding-inline:22px; border-radius:10px; font:inherit; font-weight:500; font-size:15px; cursor:pointer; border:0; transition:background-color .15s var(--ease), transform .12s var(--ease); }
+  .btn:active { transform:scale(.98); }
+  .btn-ink { background:var(--ink); color:#fff; } .btn-ink:hover { background:#2b2927; }
+  .btn-quiet { background:var(--card); color:var(--ink); box-shadow:inset 0 0 0 1px var(--line); } .btn-quiet:hover { background:var(--raised); }
+  .nav .btn { height:40px; font-size:14px; }
+
+  .hero { max-width:1160px; margin:auto; padding:72px 24px 88px; display:grid; grid-template-columns:1.1fr .9fr; gap:64px; align-items:center; }
+  .kicker { color:var(--ink-3); font-size:14px; }
+  h1 { font-family:"Aref Ruqaa", serif; font-weight:700; font-size:clamp(44px,6vw,76px); line-height:1.35; margin:12px 0 20px; }
+  h1 em { font-style:normal; color:var(--rose); }
+  html[lang="en"] h1 { font-family:"Cormorant Garamond", serif; font-weight:500; line-height:1.04; letter-spacing:-.02em; }
+  .lede { font-size:18px; color:var(--ink-2); max-width:32rem; margin-bottom:32px; }
+  .actions { display:flex; gap:12px; flex-wrap:wrap; }
+  .rating { display:flex; align-items:center; gap:16px; margin-top:40px; padding-top:24px; border-top:1px solid var(--line); }
+  .rating b { font-family:"Cormorant Garamond", serif; font-size:48px; font-weight:500; line-height:1; }
+  .stars { display:flex; gap:2px; color:var(--rose); }
+  .stars svg { width:16px; height:16px; fill:currentColor; stroke:none; }
+  .rating span { color:var(--ink-3); font-size:14px; }
   .frame { position:relative; }
-  .frame img { width:100%; aspect-ratio:3/4; object-fit:cover; object-position:50% 30%; border-radius:200px 200px 4px 4px; }
-  .frame::before { content:""; position:absolute; inset:-14px 14px 14px -14px; border:1px solid var(--rose); border-radius:200px 200px 4px 4px; z-index:-1; }
-  section { max-width:1120px; margin:auto; padding:80px 24px; }
-  .eyebrow { font-size:12px; letter-spacing:.2em; text-transform:uppercase; color:var(--rose); font-weight:600; }
-  h2 { font-family:"Cormorant Garamond", serif; font-weight:500; font-size:clamp(34px,4.5vw,52px); margin:6px 0 34px; }
-  .services { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); border-top:1px solid #ddd3c8; }
-  .svc { padding:30px 26px 30px 0; border-bottom:1px solid #ddd3c8; }
-  .svc .n { font-family:"Cormorant Garamond", serif; color:var(--rose); font-size:20px; }
-  .svc h3 { font-family:"Cormorant Garamond", serif; font-size:28px; font-weight:600; }
-  .svc p { color:var(--muted); font-size:15px; }
-  .book { background:var(--ink); color:#eee; }
-  .book-in { max-width:1120px; margin:auto; padding:80px 24px; display:grid; grid-template-columns:1fr 1fr; gap:56px; }
+  .frame img { width:100%; aspect-ratio:4/5; object-fit:cover; object-position:50% 25%; border-radius:240px 240px 16px 16px; display:block; }
+  .frame figcaption { position:absolute; inset-inline:16px; inset-block-end:16px; background:rgba(255,254,252,.94); border-radius:12px; padding:12px 16px; font-size:14px; color:var(--ink-2); display:flex; gap:10px; align-items:center; }
+  .frame figcaption svg { color:var(--rose); }
+
+  section { max-width:1160px; margin:auto; padding:88px 24px; }
+  h2 { font-family:"Aref Ruqaa", serif; font-weight:700; font-size:clamp(32px,4vw,46px); line-height:1.4; margin-bottom:12px; }
+  html[lang="en"] h2 { font-family:"Cormorant Garamond", serif; font-weight:500; line-height:1.1; }
+  .sec-p { color:var(--ink-2); max-width:34rem; margin-bottom:40px; }
+
+  .services { display:grid; grid-template-columns:repeat(5,1fr); gap:16px; }
+  .svc { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:24px 20px; transition:border-color .15s var(--ease), background-color .15s var(--ease); }
+  .svc:hover { border-color:rgba(158,91,79,.35); }
+  .ic { width:52px; height:52px; border-radius:12px; background:var(--rose-soft); color:var(--rose); display:grid; place-items:center; margin-bottom:20px; }
+  .ic svg { width:24px; height:24px; stroke-width:1.5; }
+  .svc h3 { font-size:18px; font-weight:600; margin-bottom:4px; }
+  html[lang="en"] .svc h3 { font-weight:500; }
+  .svc p { color:var(--ink-2); font-size:14px; }
+
+  .book { background:var(--ink); color:#efebe6; }
+  .book-in { max-width:1160px; margin:auto; padding:88px 24px; display:grid; grid-template-columns:.9fr 1.1fr; gap:64px; align-items:start; }
   .book h2 { color:#fff; }
-  form { display:grid; gap:14px; }
-  label { font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:#aaa; }
-  input, select { width:100%; padding:14px; background:#1d1d1d; border:1px solid #333; color:#fff; font:inherit; margin-top:6px; }
-  .slots { display:flex; flex-wrap:wrap; gap:8px; margin-top:6px; }
-  .slot { padding:9px 14px; border:1px solid #444; font-size:14px; cursor:pointer; }
-  .slot.on { background:var(--rose); border-color:var(--rose); color:#121212; }
-  .note { font-size:13px; color:#999; }
-  footer { text-align:center; padding:40px 24px; color:var(--muted); font-size:14px; }
-  @media (max-width:820px){ .hero,.book-in{grid-template-columns:1fr} }
+  .book .sec-p { color:#aaa49c; }
+  .steps { list-style:none; display:grid; gap:16px; margin-top:8px; }
+  .steps li { display:flex; gap:12px; color:#cfc9c1; font-size:15px; }
+  .steps .n { width:28px; height:28px; border-radius:8px; background:#262421; color:#efebe6; display:grid; place-items:center; font-size:13px; flex:none; font-variant-numeric:tabular-nums; }
+  form { background:#1d1c1a; border:1px solid rgba(239,235,230,.08); border-radius:16px; padding:28px; display:grid; gap:20px; }
+  .fl { display:block; font-size:13px; color:#aaa49c; margin-bottom:8px; }
+  .choices { display:grid; grid-template-columns:repeat(auto-fit,minmax(110px,1fr)); gap:8px; }
+  .choice { display:flex; align-items:center; gap:8px; height:44px; padding-inline:12px; border-radius:10px; border:1px solid rgba(239,235,230,.12); background:transparent; color:#efebe6; font:inherit; font-size:14px; cursor:pointer; transition:background-color .15s var(--ease), border-color .15s var(--ease); }
+  .choice svg { width:16px; height:16px; color:#aaa49c; }
+  .choice[aria-pressed="true"] { background:#efebe6; color:var(--ink); border-color:#efebe6; }
+  .choice[aria-pressed="true"] svg { color:var(--rose); }
+  input { width:100%; height:44px; padding-inline:14px; background:#262421; border:1px solid rgba(239,235,230,.1); border-radius:10px; color:#fff; font:inherit; font-size:15px; }
+  input[type="tel"] { direction:ltr; text-align:end; }
+  .two { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  .slots { display:flex; flex-wrap:wrap; gap:8px; }
+  .slot { height:40px; padding-inline:14px; border-radius:8px; border:1px solid rgba(239,235,230,.12); background:transparent; color:#efebe6; font:inherit; font-size:14px; font-variant-numeric:tabular-nums; cursor:pointer; }
+  .slot[aria-pressed="true"] { background:var(--rose); border-color:var(--rose); color:#fff; }
+  .form-note { font-size:13px; color:#aaa49c; min-height:20px; }
+  form .btn { background:#efebe6; color:var(--ink); }
+
+  .visit { display:flex; gap:32px; flex-wrap:wrap; justify-content:space-between; align-items:center; }
+  .visit .row { display:flex; gap:10px; align-items:center; color:var(--ink-2); }
+  footer { max-width:1160px; margin:auto; padding:32px 24px 48px; display:flex; justify-content:space-between; color:var(--ink-3); font-size:14px; border-top:1px solid var(--line); flex-wrap:wrap; gap:8px; }
+
+  @media (max-width:980px) { .services { grid-template-columns:repeat(2,1fr); } }
+  @media (max-width:860px) {
+    .links, .nav .btn { display:none; } .lang { margin-inline-start:auto; }
+    .hero, .book-in { grid-template-columns:1fr; gap:40px; } .hero { padding-top:40px; }
+    .frame img { aspect-ratio:1; }
+  }
+  @media (max-width:640px) { .hero { padding-bottom:40px; } section, .book-in { padding-block:56px; } }
+  @media (prefers-reduced-motion:reduce) { * { transition:none !important; scroll-behavior:auto !important; } }
 </style>
 </head>
 <body>
-<div class="demo-bar">Concept website made for Coiffeur Rashad by <b>O2S Labs</b> · the booking form is a demo</div>
-<nav>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><path d="M8.12 8.12 12 12"/><path d="M20 4 8.12 15.88"/><circle cx="6" cy="18" r="3"/><path d="M14.8 14.8 20 20"/></symbol>
+  <symbol id="crown" viewBox="0 0 24 24"><path d="M11.56 3.27a.5.5 0 0 1 .88 0l2.95 5.6a1 1 0 0 0 1.52.29l4.27-3.66a.5.5 0 0 1 .82.5l-2.83 10.25a1 1 0 0 1-.96.75H5.8a1 1 0 0 1-.96-.75L2.02 6a.5.5 0 0 1 .82-.5l4.27 3.66a1 1 0 0 0 1.52-.29z"/><path d="M5 21h14"/></symbol>
+  <symbol id="brush" viewBox="0 0 24 24"><path d="m9.06 11.9 8.07-8.06a2.85 2.85 0 1 1 4.03 4.03l-8.06 8.08"/><path d="M7.07 14.94c-1.66 0-3 1.35-3 3.02 0 1.33-2.5 1.52-2 2.02 1.08 1.1 2.49 2.02 4 2.02 2.2 0 4-1.8 4-4.04a3.01 3.01 0 0 0-3-3.02z"/></symbol>
+  <symbol id="hand" viewBox="0 0 24 24"><path d="M18 11V6a2 2 0 0 0-4 0"/><path d="M14 10V4a2 2 0 0 0-4 0v2"/><path d="M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></symbol>
+  <symbol id="foot" viewBox="0 0 24 24"><path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z"/><path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z"/><path d="M16 17h4M4 13h4"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></symbol>
+  <symbol id="msg" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+</svg>
+
+<div class="note" data-i18n="note"></div>
+<header><nav class="nav">
   <a class="logo" href="#">Rashad Salon</a>
-  <a class="btn btn-dark" href="#book">Book now</a>
-</nav>
+  <div class="links"><a href="#services" data-i18n="nav_services"></a><a href="#book" data-i18n="nav_book"></a><a href="#visit" data-i18n="nav_visit"></a></div>
+  <button class="lang" id="lang" type="button" aria-label="Switch language"><svg class="i"><use href="#globe"/></svg><span data-i18n="lang_btn"></span></button>
+  <a class="btn btn-ink" href="#book" data-i18n="cta_book"></a>
+</nav></header>
 
 <div class="hero">
   <div>
-    <div class="eyebrow">Zamalek · Hair · Bridal · Makeup</div>
-    <h1>Hair that feels like <em>you</em>, on your best day</h1>
-    <div class="ar">كوافير رشاد · شعر، عرائس، ميك أب</div>
-    <p>Hairdressing, wedding styling, makeup and manicure on Ismail Mohamed Street in Zamalek.</p>
-    <div class="row">
-      <a class="btn btn-dark" href="#book">Book an appointment</a>
-      <a class="btn btn-line" href="tel:01227057494">012 2705 7494</a>
+    <div class="kicker" data-i18n="kicker"></div>
+    <h1 data-i18n-html="h1"></h1>
+    <p class="lede" data-i18n="lede"></p>
+    <div class="actions">
+      <a class="btn btn-ink" href="#book" data-i18n="cta_book"></a>
+      <a class="btn btn-quiet" href="tel:01227057494"><svg class="i"><use href="#phone"/></svg><bdi dir="ltr">012 2705 7494</bdi></a>
     </div>
-    <div class="rating"><b>4.9</b><span>★★★★★<br>from 700+ Google reviews</span></div>
+    <div class="rating">
+      <b>4.9</b>
+      <div><div class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div><span data-i18n="reviews"></span></div>
+    </div>
   </div>
-  <div class="frame"><img src="photo-1.jpg" alt="Coiffeur Rashad salon sign"></div>
+  <figure class="frame">
+    <img src="photo-1.jpg" alt="" data-i18n-alt="alt_sign">
+    <figcaption><svg class="i"><use href="#pin"/></svg><span data-i18n="caption"></span></figcaption>
+  </figure>
 </div>
 
-<section>
-  <div class="eyebrow">Services</div>
-  <h2>Everything for hair, beauty and the big day</h2>
+<section id="services">
+  <h2 data-i18n="s_title"></h2>
+  <p class="sec-p" data-i18n="s_sub"></p>
   <div class="services">
-    <div class="svc"><div class="n">01</div><h3>Hairdressing</h3><p>Cuts, blow-dry, colour and treatments.</p></div>
-    <div class="svc"><div class="n">02</div><h3>Wedding</h3><p>Bridal hair and trials, and styling for the bridal party.</p></div>
-    <div class="svc"><div class="n">03</div><h3>Makeup</h3><p>Makeup for evenings, engagements and weddings.</p></div>
-    <div class="svc"><div class="n">04</div><h3>Manicure</h3><p>Manicure and pedicure.</p></div>
+    <div class="svc"><div class="ic"><svg class="i"><use href="#scissors"/></svg></div><h3 data-i18n="s1"></h3><p data-i18n="s1d"></p></div>
+    <div class="svc"><div class="ic"><svg class="i"><use href="#crown"/></svg></div><h3 data-i18n="s2"></h3><p data-i18n="s2d"></p></div>
+    <div class="svc"><div class="ic"><svg class="i"><use href="#brush"/></svg></div><h3 data-i18n="s3"></h3><p data-i18n="s3d"></p></div>
+    <div class="svc"><div class="ic"><svg class="i"><use href="#hand"/></svg></div><h3 data-i18n="s4"></h3><p data-i18n="s4d"></p></div>
+    <div class="svc"><div class="ic"><svg class="i"><use href="#foot"/></svg></div><h3 data-i18n="s5"></h3><p data-i18n="s5d"></p></div>
   </div>
 </section>
 
 <div class="book" id="book"><div class="book-in">
   <div>
-    <div class="eyebrow">Online booking</div>
-    <h2>Pick a time. We confirm on WhatsApp.</h2>
-    <p>Clients book themselves at any hour, and you see every appointment in one place, with no missed calls.</p>
+    <h2 data-i18n="b_title"></h2>
+    <p class="sec-p" data-i18n="b_sub"></p>
+    <ol class="steps">
+      <li><span class="n">1</span><span data-i18n="st1"></span></li>
+      <li><span class="n">2</span><span data-i18n="st2"></span></li>
+      <li><span class="n">3</span><span data-i18n="st3"></span></li>
+    </ol>
   </div>
-  <form onsubmit="event.preventDefault(); this.querySelector('.note').textContent='Demo only: in the real site this request reaches the salon on WhatsApp.';">
-    <div><label>Service<select><option>Hairdressing</option><option>Wedding / bridal</option><option>Makeup</option><option>Manicure</option></select></label></div>
-    <div><label>Day<input type="date"></label></div>
-    <div><label>Time</label><div class="slots">
-      <span class="slot">11:00</span><span class="slot on">13:00</span><span class="slot">15:30</span><span class="slot">18:00</span><span class="slot">20:00</span>
+  <form id="form" novalidate>
+    <div><span class="fl" data-i18n="f_service"></span><div class="choices" id="svcs">
+      <button type="button" class="choice" data-k="s1" aria-pressed="true"><svg class="i"><use href="#scissors"/></svg><span data-i18n="s1"></span></button>
+      <button type="button" class="choice" data-k="s2" aria-pressed="false"><svg class="i"><use href="#crown"/></svg><span data-i18n="s2"></span></button>
+      <button type="button" class="choice" data-k="s3" aria-pressed="false"><svg class="i"><use href="#brush"/></svg><span data-i18n="s3"></span></button>
+      <button type="button" class="choice" data-k="s4" aria-pressed="false"><svg class="i"><use href="#hand"/></svg><span data-i18n="s4"></span></button>
+      <button type="button" class="choice" data-k="s5" aria-pressed="false"><svg class="i"><use href="#foot"/></svg><span data-i18n="s5"></span></button>
     </div></div>
-    <div><label>Your name<input placeholder="Name"></label></div>
-    <div><label>Mobile<input placeholder="01x xxxx xxxx"></label></div>
-    <button class="btn" style="background:var(--rose);border:0;cursor:pointer">Request booking</button>
-    <p class="note"></p>
+    <div><label class="fl" for="day" data-i18n="f_day"></label><input id="day" type="date"></div>
+    <div><span class="fl" data-i18n="f_time"></span><div class="slots" id="slots">
+      <button type="button" class="slot" aria-pressed="false">11:00</button><button type="button" class="slot" aria-pressed="true">13:00</button><button type="button" class="slot" aria-pressed="false">15:30</button><button type="button" class="slot" aria-pressed="false">18:00</button><button type="button" class="slot" aria-pressed="false">20:00</button>
+    </div></div>
+    <div class="two">
+      <div><label class="fl" for="nm" data-i18n="f_name"></label><input id="nm" autocomplete="name"></div>
+      <div><label class="fl" for="ph" data-i18n="f_phone"></label><input id="ph" type="tel" autocomplete="tel" placeholder="01x xxxx xxxx"></div>
+    </div>
+    <button class="btn" type="submit"><svg class="i"><use href="#msg"/></svg><span data-i18n="f_send"></span></button>
+    <p class="form-note" id="fnote" aria-live="polite"></p>
   </form>
 </div></div>
 
-<footer>Coiffeur Rashad · Ismail Mohamed St, Zamalek, Cairo · Concept by O2S Labs, otwoslabs.com</footer>
-<script>document.querySelectorAll('.slot').forEach(s=>s.onclick=()=>{document.querySelectorAll('.slot').forEach(x=>x.classList.remove('on'));s.classList.add('on')});</script>
+<section id="visit"><div class="visit">
+  <h2 data-i18n="v_title"></h2>
+  <div class="row"><svg class="i"><use href="#pin"/></svg><span data-i18n="v_addr"></span></div>
+  <div class="row"><svg class="i"><use href="#phone"/></svg><a href="tel:01227057494"><bdi dir="ltr">012 2705 7494</bdi></a></div>
+</div></section>
+
+<footer><span data-i18n="foot"></span><span>O2S Labs · otwoslabs.com</span></footer>
+
+<script>
+const T = {
+  ar: {
+    title:"كوافير رشاد · الزمالك", note:"تصور لموقع كوافير رشاد من O2S Labs · الحجز هنا تجريبي",
+    nav_services:"الخدمات", nav_book:"الحجز", nav_visit:"العنوان", lang_btn:"English", cta_book:"احجزي ميعاد",
+    kicker:"الزمالك · شعر، عرايس، ميك أب",
+    h1:"شعرك في <em>أيد أمينة</em> من أول قصة لحد يوم الفرح",
+    lede:"تصفيف وقص وصبغة، شعر وميك أب العرايس، ومانيكير وباديكير، في شارع إسماعيل محمد بالزمالك.",
+    reviews:"من أكتر من 700 تقييم على جوجل",
+    alt_sign:"لافتة كوافير رشاد بخدماته", caption:"32 شارع إسماعيل محمد، الزمالك",
+    s_title:"الخدمات", s_sub:"كل اللي محتاجاه لشعرك ويوم مناسبتك في مكان واحد",
+    s1:"الشعر", s1d:"قص، سشوار، صبغة وعلاجات",
+    s2:"العرايس", s2d:"شعر العروسة وبروفة قبل الفرح",
+    s3:"ميك أب", s3d:"للسهرات والخطوبة والفرح",
+    s4:"مانيكير", s4d:"عناية وتلوين للأظافر",
+    s5:"باديكير", s5d:"عناية كاملة بالقدمين",
+    b_title:"احجزي من غير مكالمة", b_sub:"اختاري الخدمة والميعاد، والصالون يأكد معاكي على واتساب",
+    st1:"اختاري الخدمة واليوم", st2:"اختاري الساعة المناسبة", st3:"يوصلك تأكيد على واتساب",
+    f_service:"الخدمة", f_day:"اليوم", f_time:"الساعة", f_name:"الاسم", f_phone:"رقم الموبايل", f_send:"ابعتي طلب الحجز",
+    f_done:"ده تصور فقط: في الموقع الحقيقي الطلب بيوصل للصالون على واتساب",
+    v_title:"العنوان", v_addr:"32 شارع إسماعيل محمد، الزمالك، القاهرة", foot:"© كوافير رشاد، الزمالك"
+  },
+  en: {
+    title:"Coiffeur Rashad · Zamalek", note:"Concept site for Coiffeur Rashad by O2S Labs · booking here is a demo",
+    nav_services:"Services", nav_book:"Booking", nav_visit:"Visit", lang_btn:"العربية", cta_book:"Book a visit",
+    kicker:"Zamalek · Hair, bridal, makeup",
+    h1:"Hair in <em>careful hands</em>, from a trim to the wedding day",
+    lede:"Cuts, blow-dry and colour, bridal hair and makeup, manicure and pedicure, on Ismail Mohamed Street in Zamalek.",
+    reviews:"from 700+ Google reviews",
+    alt_sign:"Coiffeur Rashad's sign listing its services", caption:"32 Ismail Mohamed St, Zamalek",
+    s_title:"Services", s_sub:"Everything for your hair and your big day, in one place",
+    s1:"Hair", s1d:"Cuts, blow-dry, colour and treatments",
+    s2:"Bridal", s2d:"Bridal hair, with a trial before the day",
+    s3:"Makeup", s3d:"For evenings, engagements and weddings",
+    s4:"Manicure", s4d:"Nail care and colour",
+    s5:"Pedicure", s5d:"Full foot care",
+    b_title:"Book without calling", b_sub:"Pick a service and a time, and the salon confirms on WhatsApp",
+    st1:"Choose the service and day", st2:"Pick a time that suits you", st3:"Get a confirmation on WhatsApp",
+    f_service:"Service", f_day:"Day", f_time:"Time", f_name:"Name", f_phone:"Mobile", f_send:"Send booking request",
+    f_done:"Concept only: on the real site this request reaches the salon on WhatsApp",
+    v_title:"Visit", v_addr:"32 Ismail Mohamed St, Zamalek, Cairo", foot:"© Coiffeur Rashad, Zamalek"
+  }
+};
+let lang = localStorage.getItem("rashad-lang") || "ar";
+function apply() {
+  const t = T[lang];
+  document.documentElement.lang = lang; document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+  document.title = t.title;
+  document.querySelectorAll("[data-i18n]").forEach(e => e.textContent = t[e.dataset.i18n]);
+  document.querySelectorAll("[data-i18n-html]").forEach(e => e.innerHTML = t[e.dataset.i18nHtml]);
+  document.querySelectorAll("[data-i18n-alt]").forEach(e => e.alt = t[e.dataset.i18nAlt]);
+  document.getElementById("fnote").textContent = "";
+}
+document.getElementById("lang").onclick = () => { lang = lang === "ar" ? "en" : "ar"; localStorage.setItem("rashad-lang", lang); apply(); };
+function single(id) { const g = document.getElementById(id); g.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; g.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); }); }
+single("svcs"); single("slots");
+document.getElementById("form").addEventListener("submit", e => { e.preventDefault(); document.getElementById("fnote").textContent = T[lang].f_done; });
+apply();
+</script>
 </body>
 </html>
