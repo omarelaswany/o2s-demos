@@ -9,7 +9,7 @@ body{font-family:"Instrument Sans",system-ui,sans-serif;background:#111113;color
 .k{color:#9b9ba3;font-size:14px}
 h1{font-size:clamp(30px,4.4vw,46px);font-weight:500;letter-spacing:-.02em;line-height:1.15;margin:6px 0 12px}
 .s{color:#a9a9b1;max-width:44rem}
-.ad{display:grid;grid-template-columns:400px 250px 1fr;gap:32px;align-items:start;padding:48px 0;border-top:1px solid rgba(255,255,255,.08);margin-top:48px}
+.ad{display:grid;grid-template-columns:596px 1fr;gap:48px;align-items:center;padding:48px 0;border-top:1px solid rgba(255,255,255,.08);margin-top:48px}
 .ad:first-of-type{margin-top:40px}
 .num{font-size:13px;color:var(--acc);font-weight:600;letter-spacing:.04em}
 h2{font-size:26px;font-weight:500;letter-spacing:-.01em;margin:4px 0 18px}
@@ -17,67 +17,108 @@ dl{display:grid;gap:14px}
 dt{font-size:12px;color:#8a8a92;text-transform:none;font-weight:600}
 dd{font-size:15px;color:#d6d6db}
 .dl{margin-top:22px;font-size:14px}.dl a{color:#ececee;margin-inline-end:16px}
-/* feed post */
-.post{background:#fff;color:#111;border-radius:14px;overflow:hidden;font-family:-apple-system,"Segoe UI",Roboto,sans-serif;box-shadow:0 20px 50px -20px rgba(0,0,0,.6)}
-.ph{display:flex;align-items:center;gap:10px;padding:10px 12px}
-.av{width:34px;height:34px;border-radius:50%;background:var(--avbg) center/70% no-repeat;border:1px solid #ddd;flex:none}
-.hn{font-size:14px;font-weight:600;line-height:1.2}.sp{font-size:12px;color:#737373;font-weight:400}
-.dots{margin-inline-start:auto;font-weight:700;letter-spacing:1px}
+/* phones, EUE-style bezel */
+.stage{position:relative;width:596px;height:720px;flex:none}
+.phone{position:absolute;width:300px;border-radius:34px;padding:6px;background:#0d0d0c;box-shadow:0 0 0 1px rgba(255,255,255,.13),0 30px 60px -20px rgba(0,0,0,.85)}
+.phone.f{left:0;top:18px;transform:rotate(-4deg);z-index:1}
+.phone.s{left:290px;top:64px;transform:rotate(3deg);z-index:2}
+.scr{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:9/19.5;display:flex;flex-direction:column;font-family:-apple-system,"Segoe UI",Roboto,sans-serif}
+.isl{position:absolute;top:8px;left:50%;transform:translateX(-50%);width:76px;height:20px;border-radius:999px;background:#000;z-index:5}
+.stat{display:flex;justify-content:space-between;align-items:center;height:36px;padding:4px 22px 0 26px;font-size:12px;font-weight:600;flex:none}
+.stat i{display:flex;gap:4px;align-items:center}.stat i b{display:block;width:16px;height:9px;border-radius:2px;border:1.5px solid currentColor;opacity:.9}
+.stat i u{display:block;width:12px;height:9px;background:linear-gradient(90deg,currentColor 0 2px,transparent 2px 4px,currentColor 4px 6px,transparent 6px 8px,currentColor 8px 10px,transparent 10px);opacity:.9}
+/* feed screen */
+.f .scr{background:#fff;color:#111}
+.app{display:flex;align-items:center;justify-content:space-between;padding:4px 12px 6px;flex:none}
+.app strong{font-size:17px;font-weight:700;letter-spacing:-.01em}.app span{display:flex;gap:14px}
+.ic{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+.ph{display:flex;align-items:center;gap:8px;padding:6px 10px;flex:none}
+.av{width:28px;height:28px;border-radius:50%;background:var(--avbg) center/70% no-repeat;border:1px solid #ddd;flex:none}
+.hn{font-size:12.5px;font-weight:600;line-height:1.2}.sp{font-size:11px;color:#737373;font-weight:400}
+.dots{margin-inline-start:auto;font-weight:700;letter-spacing:1px;font-size:12px}
 .post img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
-.ctab{display:flex;justify-content:space-between;align-items:center;padding:11px 14px;background:#f2f2f2;font-size:14px;font-weight:600;color:#0a66c2;border-bottom:1px solid #e6e6e6}
-.ctab svg{width:16px;height:16px}
-.acts{display:flex;gap:14px;padding:10px 14px 4px}.acts svg{width:24px;height:24px;fill:none;stroke:#111;stroke-width:1.8;stroke-linejoin:round}.acts span{flex:1}
-.cap{padding:2px 14px 14px;font-size:14px;line-height:1.45;unicode-bidi:plaintext}.cap b{font-weight:600;margin-inline-end:6px}
+.ctab{display:flex;justify-content:space-between;align-items:center;padding:8px 11px;background:#f2f2f2;font-size:12.5px;font-weight:600;color:#0a66c2;border-bottom:1px solid #e6e6e6;flex:none}
+.ctab svg{width:14px;height:14px}
+.acts{display:flex;gap:12px;padding:7px 11px 2px;flex:none}.acts svg{width:21px;height:21px;fill:none;stroke:#111;stroke-width:1.8;stroke-linejoin:round}.acts span{flex:1}
+.cap{padding:2px 11px 0;font-size:12px;line-height:1.4;unicode-bidi:plaintext;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.cap b{font-weight:600;margin-inline-end:5px}
 .cap.rtl{direction:rtl;text-align:right}
-/* story */
-.story{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:9/16;background:#000;box-shadow:0 20px 50px -20px rgba(0,0,0,.6);font-family:-apple-system,"Segoe UI",Roboto,sans-serif}
-.story img{width:100%;height:100%;object-fit:cover;display:block}
-.story:before{content:"";position:absolute;inset:0 0 auto 0;height:90px;background:linear-gradient(rgba(0,0,0,.45),transparent);z-index:1}
+.nav{margin-top:auto;display:flex;justify-content:space-around;align-items:center;padding:8px 6px 16px;border-top:1px solid #efefef;background:#fff;flex:none}
+.nav .ic{width:22px;height:22px}.nav .me{width:22px;height:22px;border-radius:50%;background:#d9d9d9}
+/* story screen */
+.s .scr{background:#000;color:#fff}
+.sbox{position:relative;margin:0 0;border-radius:12px;overflow:hidden;aspect-ratio:9/16;flex:none}
+.sbox img{width:100%;height:100%;object-fit:cover;display:block}
+.sbox:before{content:"";position:absolute;inset:0 0 auto 0;height:80px;background:linear-gradient(rgba(0,0,0,.45),transparent);z-index:1}
 .bar,.sh,.scta{z-index:2}
-.bar{position:absolute;top:8px;left:8px;right:8px;height:2px;background:rgba(255,255,255,.35);border-radius:2px}.bar i{display:block;width:40%;height:100%;background:#fff}
-.sh{position:absolute;top:18px;left:10px;display:flex;align-items:center;gap:8px;color:#fff;font-size:12px;font-weight:600;text-shadow:0 1px 4px rgba(0,0,0,.5)}
-.sh .av{width:26px;height:26px}.sh small{font-weight:400;opacity:.85}
-.scta{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;color:#fff;font-size:12px;font-weight:600}
-.scta svg{width:18px;height:18px}.scta span{background:#fff;color:#111;border-radius:999px;padding:7px 16px;margin-top:2px}
+.bar{position:absolute;top:7px;left:8px;right:8px;height:2px;background:rgba(255,255,255,.35);border-radius:2px}.bar i{display:block;width:40%;height:100%;background:#fff}
+.sh{position:absolute;top:16px;left:9px;display:flex;align-items:center;gap:7px;font-size:11.5px;font-weight:600;text-shadow:0 1px 4px rgba(0,0,0,.5)}
+.sh .av{width:24px;height:24px}.sh small{font-weight:400;opacity:.85}
+.scta{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;font-size:11.5px;font-weight:600}
+.scta svg{width:16px;height:16px}.scta span{background:#fff;color:#111;border-radius:999px;padding:6px 15px;margin-top:2px;white-space:nowrap}
+.reply{display:flex;align-items:center;gap:12px;padding:10px 12px 0}
+.reply span{flex:1;border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:7px 14px;font-size:12px;color:rgba(255,255,255,.8)}
+
+
 .foot{margin-top:56px;color:#8a8a92;font-size:14px;border-top:1px solid rgba(255,255,255,.08);padding-top:24px}.foot a{color:#ececee}
-@media(max-width:980px){.ad{grid-template-columns:1fr 1fr}.notes{grid-column:1/-1}}
-@media(max-width:620px){.ad{grid-template-columns:1fr}.story{max-width:260px}}
+@media(max-width:1000px){.ad{grid-template-columns:1fr;gap:28px}.stage{margin:auto}}
+@media(max-width:620px){.stage{width:300px;height:auto;display:flex;flex-direction:column;gap:44px;padding:10px 0}.phone{position:relative;left:auto!important;top:auto!important}.phone.f{transform:rotate(-2deg)}.phone.s{transform:rotate(2deg)}}
 .av{background-image:url(logo.png)}</style></head><body><div class="wrap">
 <p class="k">O2S Labs · sample ads</p><h1>Sample ads for Dahabiya Cairo</h1>
 <p class="s">Three ads made from your own gallery and reviews: the three nightly seatings, your food with a guest&#x27;s words, and private celebrations on the water. Feed and story sizes. These are samples for you to review: nothing has been published or run.</p>
 
 <section class="ad">
- <div class="post"><div class="ph"><div class="av"></div><div><div class="hn">dahabiya_cairo</div><div class="sp">Sponsored</div></div><div class="dots">···</div></div>
-  <img src="dahabiya-a-feed.jpg" alt="Feed ad 1: Three seatings" loading="lazy">
-  <div class="ctab">Book now<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></div><div class="acts"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-3.2-6.4L20 4l-1 4.2A8 8 0 0 1 20 12z"/></svg><svg viewBox="0 0 24 24"><path d="M21 4L10 14M21 4l-7 17-4-7-7-4z"/></svg><span></span><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></div>
-  <p class="cap"><b>dahabiya_cairo</b>Tonight, on the Nile. Choose your seating at 5:00, 8:00 or 11:00 PM and we&#x27;ll have your table ready. احجز ترابيزتك على النيل.</p></div>
- <div class="story"><img src="dahabiya-a-story.jpg" alt="Story ad 1: Three seatings" loading="lazy"><div class="bar"><i></i></div>
-  <div class="sh"><div class="av"></div>dahabiya_cairo <small>Sponsored</small></div><div class="scta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"/></svg><span>Book now</span></div></div>
+ <div class="stage">
+  <div class="phone f"><div class="scr"><div class="isl"></div><div class="stat"><span>9:41</span><i><u></u><b></b></i></div>
+   <div class="app"><strong>Home</strong><span><svg class="ic" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><svg class="ic" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-3.2-6.4L20 4l-1 4.2A8 8 0 0 1 20 12z"/></svg></span></div>
+   <div class="post"><div class="ph"><div class="av"></div><div><div class="hn">dahabiya_cairo</div><div class="sp">Sponsored</div></div><div class="dots">···</div></div>
+    <img src="dahabiya-a-feed.jpg" alt="Feed ad 1: Three seatings" loading="lazy">
+    <div class="ctab">Book now<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></div><div class="acts"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-3.2-6.4L20 4l-1 4.2A8 8 0 0 1 20 12z"/></svg><svg viewBox="0 0 24 24"><path d="M21 4L10 14M21 4l-7 17-4-7-7-4z"/></svg><span></span><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></div>
+    <p class="cap"><b>dahabiya_cairo</b>Tonight, on the Nile. Choose your seating at 5:00, 8:00 or 11:00 PM and we&#x27;ll have your table ready. احجز ترابيزتك على النيل.</p></div>
+   <div class="nav"><svg class="ic" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6h-6v6H4z"/></svg><svg class="ic" viewBox="0 0 24 24"><path d="M10.5 17a6.5 6.5 0 1 1 0-13 6.5 6.5 0 0 1 0 13zM15.5 15.5L20 20"/></svg><svg class="ic" viewBox="0 0 24 24"><path d="M5 5h14v14H5zM12 9v6M9 12h6"/></svg><svg class="ic" viewBox="0 0 24 24"><path d="M5 5h14v14H5zM5 9h14M10 12l4 2.5-4 2.5z"/></svg><span class="me"></span></div></div></div>
+  <div class="phone s"><div class="scr"><div class="isl"></div><div class="stat"><span>9:41</span><i><u></u><b></b></i></div>
+   <div class="sbox"><img src="dahabiya-a-story.jpg" alt="Story ad 1: Three seatings" loading="lazy"><div class="bar"><i></i></div>
+    <div class="sh"><div class="av"></div>dahabiya_cairo <small>Sponsored</small></div><div class="scta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"/></svg><span>Book now</span></div></div>
+   <div class="reply"><span>Send message</span><svg class="ic" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><svg class="ic" viewBox="0 0 24 24"><path d="M21 4L10 14M21 4l-7 17-4-7-7-4z"/></svg></div></div></div>
+ </div>
  <div class="notes"><div class="num">AD 1 OF 3</div><h2>Three seatings</h2>
   <dl><dt>Goal</dt><dd>Reservations for tonight and the weekend</dd><dt>Who would see it</dt><dd>Couples and groups aged 25 to 55 in Zamalek, Garden City, Dokki, Mohandessin and New Cairo, plus visitors staying near the Nile</dd><dt>What we'd track</dt><dd>Reservation requests from the ad, through to confirmed tables</dd></dl>
-  <p class="dl">Download: <a href="dahabiya-a-feed.jpg" download>feed 4:5</a><a href="dahabiya-a-story.jpg" download>story 9:16</a></p></div>
+  <p class="dl">Shown in the feed (left) and in stories (right). Download: <a href="dahabiya-a-feed.jpg" download>feed 4:5</a><a href="dahabiya-a-story.jpg" download>story 9:16</a></p></div>
 </section>
 <section class="ad">
- <div class="post"><div class="ph"><div class="av"></div><div><div class="hn">dahabiya_cairo</div><div class="sp">Sponsored</div></div><div class="dots">···</div></div>
-  <img src="dahabiya-b-feed.jpg" alt="Feed ad 2: Food and a guest review" loading="lazy">
-  <div class="ctab">View menu<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></div><div class="acts"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-3.2-6.4L20 4l-1 4.2A8 8 0 0 1 20 12z"/></svg><svg viewBox="0 0 24 24"><path d="M21 4L10 14M21 4l-7 17-4-7-7-4z"/></svg><span></span><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></div>
-  <p class="cap"><b>dahabiya_cairo</b>“Romantic atmosphere. Fine dining. Great food.” Rated 4.8 from 1,600+ Google reviews. Gourmet, served on the water in Dokki.</p></div>
- <div class="story"><img src="dahabiya-b-story.jpg" alt="Story ad 2: Food and a guest review" loading="lazy"><div class="bar"><i></i></div>
-  <div class="sh"><div class="av"></div>dahabiya_cairo <small>Sponsored</small></div><div class="scta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"/></svg><span>View menu</span></div></div>
+ <div class="stage">
+  <div class="phone f"><div class="scr"><div class="isl"></div><div class="stat"><span>9:41</span><i><u></u><b></b></i></div>
+   <div class="app"><strong>Home</strong><span><svg class="ic" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><svg class="ic" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-3.2-6.4L20 4l-1 4.2A8 8 0 0 1 20 12z"/></svg></span></div>
+   <div class="post"><div class="ph"><div class="av"></div><div><div class="hn">dahabiya_cairo</div><div class="sp">Sponsored</div></div><div class="dots">···</div></div>
+    <img src="dahabiya-b-feed.jpg" alt="Feed ad 2: Food and a guest review" loading="lazy">
+    <div class="ctab">View menu<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></div><div class="acts"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-3.2-6.4L20 4l-1 4.2A8 8 0 0 1 20 12z"/></svg><svg viewBox="0 0 24 24"><path d="M21 4L10 14M21 4l-7 17-4-7-7-4z"/></svg><span></span><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></div>
+    <p class="cap"><b>dahabiya_cairo</b>“Romantic atmosphere. Fine dining. Great food.” Rated 4.8 from 1,600+ Google reviews. Gourmet, served on the water in Dokki.</p></div>
+   <div class="nav"><svg class="ic" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6h-6v6H4z"/></svg><svg class="ic" viewBox="0 0 24 24"><path d="M10.5 17a6.5 6.5 0 1 1 0-13 6.5 6.5 0 0 1 0 13zM15.5 15.5L20 20"/></svg><svg class="ic" viewBox="0 0 24 24"><path d="M5 5h14v14H5zM12 9v6M9 12h6"/></svg><svg class="ic" viewBox="0 0 24 24"><path d="M5 5h14v14H5zM5 9h14M10 12l4 2.5-4 2.5z"/></svg><span class="me"></span></div></div></div>
+  <div class="phone s"><div class="scr"><div class="isl"></div><div class="stat"><span>9:41</span><i><u></u><b></b></i></div>
+   <div class="sbox"><img src="dahabiya-b-story.jpg" alt="Story ad 2: Food and a guest review" loading="lazy"><div class="bar"><i></i></div>
+    <div class="sh"><div class="av"></div>dahabiya_cairo <small>Sponsored</small></div><div class="scta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"/></svg><span>View menu</span></div></div>
+   <div class="reply"><span>Send message</span><svg class="ic" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><svg class="ic" viewBox="0 0 24 24"><path d="M21 4L10 14M21 4l-7 17-4-7-7-4z"/></svg></div></div></div>
+ </div>
  <div class="notes"><div class="num">AD 2 OF 3</div><h2>Food and a guest review</h2>
   <dl><dt>Goal</dt><dd>Turn interest into bookings with proof</dd><dt>Who would see it</dt><dd>People who watched your videos or visited the website and haven&#x27;t booked yet</dd><dt>What we'd track</dt><dd>Menu views and reservation requests</dd></dl>
-  <p class="dl">Download: <a href="dahabiya-b-feed.jpg" download>feed 4:5</a><a href="dahabiya-b-story.jpg" download>story 9:16</a></p></div>
+  <p class="dl">Shown in the feed (left) and in stories (right). Download: <a href="dahabiya-b-feed.jpg" download>feed 4:5</a><a href="dahabiya-b-story.jpg" download>story 9:16</a></p></div>
 </section>
 <section class="ad">
- <div class="post"><div class="ph"><div class="av"></div><div><div class="hn">dahabiya_cairo</div><div class="sp">Sponsored</div></div><div class="dots">···</div></div>
-  <img src="dahabiya-c-feed.jpg" alt="Feed ad 3: Celebrations" loading="lazy">
-  <div class="ctab">Send message<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></div><div class="acts"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-3.2-6.4L20 4l-1 4.2A8 8 0 0 1 20 12z"/></svg><svg viewBox="0 0 24 24"><path d="M21 4L10 14M21 4l-7 17-4-7-7-4z"/></svg><span></span><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></div>
-  <p class="cap"><b>dahabiya_cairo</b>Birthdays, engagements and private dinners on the Nile. Two floors on the water and the Cairo Tower across the river. احتفالك على النيل.</p></div>
- <div class="story"><img src="dahabiya-c-story.jpg" alt="Story ad 3: Celebrations" loading="lazy"><div class="bar"><i></i></div>
-  <div class="sh"><div class="av"></div>dahabiya_cairo <small>Sponsored</small></div><div class="scta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"/></svg><span>Send message</span></div></div>
+ <div class="stage">
+  <div class="phone f"><div class="scr"><div class="isl"></div><div class="stat"><span>9:41</span><i><u></u><b></b></i></div>
+   <div class="app"><strong>Home</strong><span><svg class="ic" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><svg class="ic" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-3.2-6.4L20 4l-1 4.2A8 8 0 0 1 20 12z"/></svg></span></div>
+   <div class="post"><div class="ph"><div class="av"></div><div><div class="hn">dahabiya_cairo</div><div class="sp">Sponsored</div></div><div class="dots">···</div></div>
+    <img src="dahabiya-c-feed.jpg" alt="Feed ad 3: Celebrations" loading="lazy">
+    <div class="ctab">Send message<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></div><div class="acts"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-3.2-6.4L20 4l-1 4.2A8 8 0 0 1 20 12z"/></svg><svg viewBox="0 0 24 24"><path d="M21 4L10 14M21 4l-7 17-4-7-7-4z"/></svg><span></span><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></div>
+    <p class="cap"><b>dahabiya_cairo</b>Birthdays, engagements and private dinners on the Nile. Two floors on the water and the Cairo Tower across the river. احتفالك على النيل.</p></div>
+   <div class="nav"><svg class="ic" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6h-6v6H4z"/></svg><svg class="ic" viewBox="0 0 24 24"><path d="M10.5 17a6.5 6.5 0 1 1 0-13 6.5 6.5 0 0 1 0 13zM15.5 15.5L20 20"/></svg><svg class="ic" viewBox="0 0 24 24"><path d="M5 5h14v14H5zM12 9v6M9 12h6"/></svg><svg class="ic" viewBox="0 0 24 24"><path d="M5 5h14v14H5zM5 9h14M10 12l4 2.5-4 2.5z"/></svg><span class="me"></span></div></div></div>
+  <div class="phone s"><div class="scr"><div class="isl"></div><div class="stat"><span>9:41</span><i><u></u><b></b></i></div>
+   <div class="sbox"><img src="dahabiya-c-story.jpg" alt="Story ad 3: Celebrations" loading="lazy"><div class="bar"><i></i></div>
+    <div class="sh"><div class="av"></div>dahabiya_cairo <small>Sponsored</small></div><div class="scta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"/></svg><span>Send message</span></div></div>
+   <div class="reply"><span>Send message</span><svg class="ic" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><svg class="ic" viewBox="0 0 24 24"><path d="M21 4L10 14M21 4l-7 17-4-7-7-4z"/></svg></div></div></div>
+ </div>
  <div class="notes"><div class="num">AD 3 OF 3</div><h2>Celebrations</h2>
   <dl><dt>Goal</dt><dd>Private gatherings and events</dd><dt>Who would see it</dt><dd>People in Cairo with an upcoming birthday or anniversary, and recently engaged couples</dd><dt>What we'd track</dt><dd>Event enquiries by WhatsApp and the website form</dd></dl>
-  <p class="dl">Download: <a href="dahabiya-c-feed.jpg" download>feed 4:5</a><a href="dahabiya-c-story.jpg" download>story 9:16</a></p></div>
+  <p class="dl">Shown in the feed (left) and in stories (right). Download: <a href="dahabiya-c-feed.jpg" download>feed 4:5</a><a href="dahabiya-c-story.jpg" download>story 9:16</a></p></div>
 </section>
 <p class="foot">Made by Omar · O2S Labs · <a href="https://otwoslabs.com">otwoslabs.com</a> · <a href="mailto:aswany@otwoslabs.com">aswany@otwoslabs.com</a></p>
 </div></body></html>
