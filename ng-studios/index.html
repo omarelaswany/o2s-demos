@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NG Fitness Studios · Ladies only · New Cairo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Alexandria:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#141012; --ink-2:#4E4448; --ink-3:#7A6F73; --paper:#FBF7F5; --blush:#F3E2DD; --blush-2:#E9CFC8;
+  --rose:#B23A58; --rose-ink:#93294A; --rose-soft:#F8E6EA; --card:#fff; --line:rgba(20,16,18,.1); --ok:#1F7A55; --ok-soft:#E3F3EB;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"DM Sans",system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+html[lang=ar] body{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;line-height:1.8}
+html[lang=ar] .en, html[lang=en] .ar{display:none !important}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--rose);outline-offset:3px;border-radius:8px}
+bdi{unicode-bidi:isolate}
+.num{font-variant-numeric:tabular-nums}
+svg.i{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{max-width:1180px;margin:auto;padding-inline:24px}
+.d{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;letter-spacing:-.035em}
+html[lang=ar] .d{font-family:"Alexandria",sans-serif;font-weight:700;letter-spacing:0}
+.note{background:var(--ink);color:#E8D9D5;font-size:13px;text-align:center;padding:8px 16px}
+header{position:sticky;top:0;z-index:20;background:rgba(251,247,245,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{height:70px;display:flex;align-items:center;gap:22px}
+.brand{display:flex;align-items:center;gap:10px}
+.mono{width:42px;height:42px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-family:"Bricolage Grotesque";font-weight:800;font-size:16px;letter-spacing:-.04em}
+.brand b{display:block;font-size:16px;line-height:1.2}
+.brand small{display:block;color:var(--ink-3);font-size:12.5px;line-height:1.3}
+.links{display:flex;gap:24px;font-size:15px;color:var(--ink-2)}
+.links a:hover{color:var(--ink)}
+.tools{margin-inline-start:auto;display:flex;align-items:center;gap:10px}
+.seg{display:flex;gap:4px;padding:4px;background:var(--blush);border-radius:999px}
+.seg button{height:36px;padding-inline:16px;border-radius:999px;border:0;background:transparent;font-size:14px;color:var(--ink-2);cursor:pointer;white-space:nowrap;transition:background-color .15s var(--ease)}
+.seg button[aria-selected=true]{background:var(--ink);color:#fff}
+.lang{height:44px;min-width:44px;padding-inline:12px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:14px;font-weight:600;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding-inline:24px;border-radius:999px;border:0;font-size:15.5px;font-weight:600;cursor:pointer;transition:background-color .15s var(--ease),transform .12s var(--ease)}
+.btn:active{transform:scale(.98)}
+.btn-ink{background:var(--ink);color:#fff}.btn-ink:hover{background:#2C2226}
+.btn-rose{background:var(--rose);color:#fff}.btn-rose:hover{background:var(--rose-ink)}
+.btn-line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}.btn-line:hover{background:var(--blush)}
+.view[hidden]{display:none}
+
+.hero{padding-block:64px 80px;overflow:hidden}
+.hero-in{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;letter-spacing:.02em;background:var(--rose-soft);color:var(--rose-ink);padding:6px 14px;border-radius:999px}
+.hero h1{font-size:clamp(52px,7.4vw,108px);line-height:.92;margin:22px 0 22px}
+html[lang=ar] .hero h1{font-size:clamp(44px,6vw,84px);line-height:1.2}
+.hero h1 .r{color:var(--rose)}
+.hero h1 .o{display:inline-block;-webkit-text-stroke:2px var(--ink);color:transparent}
+html[lang=ar] .hero h1 .o{-webkit-text-stroke:0;color:var(--rose)}
+.hero .lede{font-size:19px;color:var(--ink-2);max-width:32rem;margin-bottom:28px}
+.hero .actions{display:flex;gap:12px;flex-wrap:wrap}
+.strip{display:flex;flex-wrap:wrap;gap:10px;margin-top:36px}
+.strip > span{display:inline-flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;color:var(--ink-2)}
+.strip svg{width:16px;height:16px;color:var(--rose)}
+
+.book{background:var(--ink);color:#fff;border-radius:28px;padding:26px;position:relative}
+.book:before{content:"";position:absolute;inset:-14px -14px auto auto;width:120px;height:120px;border-radius:50%;background:var(--blush-2);z-index:-1}
+html[dir=rtl] .book:before{inset:-14px auto auto -14px}
+.book-h{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px}
+.book-h b{font-size:20px}
+.book-h span{font-size:13px;color:#BDAFB3}
+.lbl{display:block;font-size:12.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#BDAFB3;margin:16px 0 8px}
+html[lang=ar] .lbl{text-transform:none;letter-spacing:0;font-size:13px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{height:40px;padding-inline:14px;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:transparent;color:#fff;font-size:14px;cursor:pointer;transition:background-color .15s var(--ease)}
+.chip[aria-pressed=true]{background:#fff;color:var(--ink);border-color:#fff;font-weight:600}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.day{border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:6px 0;text-align:center;font-size:11.5px;color:#BDAFB3;cursor:pointer;background:transparent}
+.day b{display:block;font-size:17px;color:#fff;font-weight:600}
+.day[aria-pressed=true]{background:var(--rose);border-color:var(--rose);color:#FCE3E9}
+.day[disabled]{opacity:.35;cursor:not-allowed}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.slot{height:40px;border-radius:12px;border:1px solid rgba(255,255,255,.16);background:transparent;color:#fff;font-size:14px;cursor:pointer}
+.slot[disabled]{color:#6F6266;text-decoration:line-through;cursor:not-allowed}
+.slot[aria-pressed=true]{background:#fff;color:var(--ink);font-weight:600}
+.in{width:100%;height:46px;border:1px solid rgba(255,255,255,.18);border-radius:12px;padding-inline:14px;font:inherit;font-size:15px;background:rgba(255,255,255,.06);color:#fff;margin-top:16px}
+.in::placeholder{color:#9D8F94}
+.in:focus{outline:2px solid var(--rose);border-color:transparent}
+.book .btn{width:100%;margin-top:16px;background:#fff;color:var(--ink)}
+.book .btn:hover{background:var(--blush)}
+.err{color:#FFB4C4;font-size:13px;margin-top:8px;min-height:1em}
+.fine{font-size:12.5px;color:#BDAFB3;margin-top:8px;text-align:center}
+
+section.s{padding-block:88px}
+.kick{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--rose)}
+html[lang=ar] .kick{letter-spacing:0;text-transform:none;font-size:14px}
+.s h2{font-size:clamp(34px,4.2vw,56px);line-height:1;margin:10px 0 14px}
+html[lang=ar] .s h2{line-height:1.3}
+.s .sub{color:var(--ink-2);font-size:17.5px;max-width:36rem}
+.prog{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:10px;min-height:250px}
+.pc .n{font-family:"Bricolage Grotesque";font-weight:800;font-size:15px;color:var(--rose)}
+.pc h3{font-size:22px;line-height:1.15}
+html[lang=ar] .pc h3{line-height:1.5}
+.pc p{color:var(--ink-2);font-size:15px}
+.pc button{margin-top:auto;align-self:flex-start;background:none;border:0;border-bottom:1.5px solid var(--ink);padding:2px 0;font-weight:600;font-size:14px;cursor:pointer}
+.pc.feat{background:var(--rose);color:#fff;border-color:var(--rose)}
+.pc.feat .n{color:#FFD5DF}.pc.feat p{color:#FBE0E6}.pc.feat button{border-color:#fff}
+
+.mk{background:var(--ink);color:#fff;border-radius:36px;padding:56px;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.mk .kick{color:#FF9FB4}
+.mk h2{color:#fff}
+.mk .sub{color:#CDBFC3}
+.steps{list-style:none;margin-top:26px;display:grid;gap:14px;counter-reset:s}
+.steps li{display:flex;gap:14px;align-items:flex-start;color:#CDBFC3}
+.steps li:before{counter-increment:s;content:counter(s);flex:none;width:32px;height:32px;border-radius:50%;background:#fff;color:var(--ink);display:grid;place-items:center;font-weight:700;font-size:14px}
+.steps b{color:#fff;display:block}
+.track{background:#fff;color:var(--ink);border-radius:24px;padding:22px}
+.track-h{display:flex;align-items:center;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.av{width:44px;height:44px;border-radius:50%;background:var(--blush);display:grid;place-items:center;font-weight:700;color:var(--rose-ink)}
+.track-h b{display:block}
+.track-h span{font-size:13px;color:var(--ink-3)}
+.track-h .wk{margin-inline-start:auto;font-size:12.5px;font-weight:600;background:var(--rose-soft);color:var(--rose-ink);padding:4px 10px;border-radius:999px}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.metrics div{background:var(--paper);border-radius:14px;padding:12px}
+.metrics span{font-size:12.5px;color:var(--ink-3);display:block}
+.metrics b{font-size:20px}
+.metrics i{font-style:normal;font-size:12.5px;color:var(--ok)}
+.spark{margin-top:14px;display:flex;align-items:flex-end;gap:6px;height:80px}
+.spark i{flex:1;border-radius:6px 6px 3px 3px;background:var(--blush-2)}
+.spark i.on{background:var(--rose)}
+.track small{display:block;margin-top:8px;color:var(--ink-3);font-size:12.5px}
+
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:36px}
+.vbox{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px}
+.vbox h3{font-size:20px;margin-bottom:14px}
+.hours{width:100%;border-collapse:collapse;font-size:15px}
+.hours td{padding:9px 0;border-bottom:1px dashed var(--line)}
+.hours td:last-child{text-align:end}
+.hours tr.off td{color:var(--rose-ink);font-weight:600}
+.vbox .line{display:flex;gap:12px;align-items:flex-start;margin-bottom:14px;color:var(--ink-2)}
+.vbox .line svg{color:var(--rose);margin-top:3px}
+.vbox .line b{display:block;color:var(--ink)}
+.vbtns{display:grid;gap:8px;margin-top:18px}
+footer{border-top:1px solid var(--line);padding-block:28px;font-size:14px;color:var(--ink-3)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+.dash{padding-block:32px 72px}
+.dash-h{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+.dash-h h2{font-size:30px;line-height:1.1}
+.dash-h p{color:var(--ink-3);font-size:14px;margin-top:6px}
+.pill{font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;background:var(--blush);color:var(--ink-2)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px}
+.kpi span{font-size:13.5px;color:var(--ink-3)}
+.kpi b{display:block;font-size:32px;font-weight:700;line-height:1.25;font-family:"Bricolage Grotesque"}
+.kpi i{font-style:normal;font-size:13px;color:var(--ok)}
+.kpi.warn i{color:var(--rose-ink)}
+.g2{display:grid;grid-template-columns:1.35fr .65fr;gap:12px;margin-top:12px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;min-width:0}
+.panel h3{font-size:16px;margin-bottom:12px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.panel h3 small{font-size:12.5px;color:var(--ink-3);font-weight:500}
+table.t{width:100%;border-collapse:collapse;font-size:14.5px}
+.t th{font-size:12.5px;color:var(--ink-3);font-weight:600;text-align:start;padding:8px 6px;border-bottom:1px solid var(--line)}
+.t td{padding:11px 6px;border-bottom:1px solid var(--line)}
+.t tr:last-child td{border-bottom:0}
+.st{display:inline-flex;font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:999px}
+.st.ci{background:var(--ok-soft);color:var(--ok)}
+.st.up{background:#F1ECEE;color:var(--ink-2)}
+.st.tr{background:var(--rose-soft);color:var(--rose-ink)}
+.ren{list-style:none}
+.ren li{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+.ren li:last-child{border-bottom:0}
+.ren small{display:block;color:var(--ink-3);font-size:12.5px}
+.ren button{margin-inline-start:auto;height:34px;padding-inline:12px;border-radius:999px;border:0;background:var(--ink);color:#fff;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap}
+.ren button[disabled]{background:#EEE7E9;color:var(--ink-3);cursor:default}
+.bar{margin-bottom:12px}
+.bar div{display:flex;justify-content:space-between;font-size:13.5px;margin-bottom:5px}
+.bar span{color:var(--ink-3)}
+.bar i{display:block;height:8px;border-radius:99px;background:var(--blush);overflow:hidden}
+.bar i:after{content:"";display:block;height:100%;width:var(--w);background:var(--rose);border-radius:99px}
+.toast{position:fixed;inset-inline:0;bottom:24px;margin:auto;width:max-content;max-width:calc(100% - 32px);background:var(--ink);color:#fff;padding:12px 18px;border-radius:14px;font-size:14px;box-shadow:0 12px 30px rgba(0,0,0,.25);opacity:0;transform:translateY(10px);transition:all .25s var(--ease);pointer-events:none;z-index:50}
+.toast.on{opacity:1;transform:none}
+
+@media (max-width:1000px){
+  .links{display:none}
+  .hero-in,.mk,.visit,.g2{grid-template-columns:1fr}
+  .prog{grid-template-columns:1fr 1fr}
+  .kpis{grid-template-columns:1fr 1fr}
+  .mk{padding:36px 28px}
+}
+@media (max-width:640px){
+  .wrap{padding-inline:16px}
+  .nav{height:64px;gap:10px}
+  .seg button{padding-inline:11px;font-size:13px}
+  .hero{padding-block:40px 56px}
+  .prog{grid-template-columns:1fr}
+  .slots{grid-template-columns:repeat(3,1fr)}
+  section.s{padding-block:64px}
+  .mk{border-radius:28px;padding:28px 20px}
+  .metrics b{font-size:17px}
+  .hide-sm{display:none}
+}
+@media (max-width:440px){.brand > span:last-child{display:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none !important;scroll-behavior:auto !important}}
+</style>
+</head>
+<body>
+<div class="note"><span class="en">A concept by O2S Labs for NG Fitness Studios. Members, figures and charts are illustrative.</span><span class="ar">تصوّر مقترح من O2S Labs لـ NG Fitness Studios. الأسماء والأرقام توضيحية.</span></div>
+
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#top" aria-label="NG Fitness Studios"><span class="mono">NG</span><span><b>NG Fitness Studios</b><small><span class="en">Ladies only · New Cairo</span><span class="ar">للسيدات فقط · التجمع الأول</span></small></span></a>
+  <nav class="links" aria-label="sections">
+   <a href="#programs"><span class="en">Programs</span><span class="ar">البرامج</span></a>
+   <a href="#makeover"><span class="en">The Makeover</span><span class="ar">The Makeover</span></a>
+   <a href="#visit"><span class="en">Visit</span><span class="ar">العنوان</span></a>
+  </nav>
+  <div class="tools">
+   <div class="seg" role="tablist" aria-label="view">
+    <button role="tab" aria-selected="true" data-view="site"><span class="en">Website</span><span class="ar">الموقع</span></button>
+    <button role="tab" aria-selected="false" data-view="dash"><span class="en">Studio panel</span><span class="ar">لوحة الاستوديو</span></button>
+   </div>
+   <button class="lang" id="lang" aria-label="Switch language">ع</button>
+  </div>
+ </div>
+</header>
+
+<main class="view" id="site">
+ <section class="hero" id="top">
+  <div class="wrap hero-in">
+   <div>
+    <span class="tag"><span class="en">Ladies-only fitness studio · New Cairo</span><span class="ar">استوديو لياقة للسيدات فقط · التجمع الأول</span></span>
+    <h1 class="d"><span class="en">Stronger,<br>on <span class="o">your</span><br><span class="r">own terms.</span></span><span class="ar">أقوى،<br><span class="r">على طريقتك.</span></span></h1>
+    <p class="lede"><span class="en">Certified personal trainers, nutrition, posture analysis and transformation programs, in a studio built just for women. Book your first session in under a minute.</span><span class="ar">مدربين شخصيين معتمدين، تغذية، تحليل للقوام وبرامج تغيير كاملة، في استوديو معمول للسيدات بس. احجزي أول جلسة في أقل من دقيقة.</span></p>
+    <div class="actions">
+     <a class="btn btn-ink" href="#book"><span class="en">Book a session</span><span class="ar">احجزي جلسة</span><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+     <a class="btn btn-line" href="https://wa.me/201097419696" target="_blank" rel="noopener"><span class="en">WhatsApp us</span><span class="ar">كلّمينا واتساب</span></a>
+    </div>
+    <div class="strip">
+     <span><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M12 12v9M8 17h8"/></svg><span class="en">Women only</span><span class="ar">للسيدات فقط</span></span>
+     <span><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span class="en">Sat–Thu · 8am–10pm</span><span class="ar">السبت للخميس · ٨ص–١٠م</span></span>
+     <span><svg class="i" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span class="en">New Cairo 1</span><span class="ar">التجمع الأول</span></span>
+    </div>
+   </div>
+
+   <form class="book" id="book" novalidate>
+    <div class="book-h"><b><span class="en">Book a session</span><span class="ar">احجزي جلسة</span></b><span><span class="en">Confirmed on WhatsApp</span><span class="ar">بتتأكد على واتساب</span></span></div>
+    <span class="lbl"><span class="en">Session</span><span class="ar">نوع الجلسة</span></span>
+    <div class="chips" id="type">
+     <button type="button" class="chip" aria-pressed="true" data-en="Personal training" data-ar="تدريب شخصي"><span class="en">Personal training</span><span class="ar">تدريب شخصي</span></button>
+     <button type="button" class="chip" aria-pressed="false" data-en="The Makeover consultation" data-ar="استشارة The Makeover"><span class="en">The Makeover</span><span class="ar">The Makeover</span></button>
+     <button type="button" class="chip" aria-pressed="false" data-en="Nutrition consultation" data-ar="استشارة تغذية"><span class="en">Nutrition</span><span class="ar">تغذية</span></button>
+     <button type="button" class="chip" aria-pressed="false" data-en="Posture analysis" data-ar="تحليل قوام"><span class="en">Posture analysis</span><span class="ar">تحليل قوام</span></button>
+    </div>
+    <span class="lbl"><span class="en">You are</span><span class="ar">إنتِ</span></span>
+    <div class="chips" id="who">
+     <button type="button" class="chip" aria-pressed="true" data-en="new to NG" data-ar="جديدة"><span class="en">New to NG</span><span class="ar">أول مرة</span></button>
+     <button type="button" class="chip" aria-pressed="false" data-en="a member" data-ar="مشتركة"><span class="en">A member</span><span class="ar">مشتركة</span></button>
+    </div>
+    <span class="lbl"><span class="en">Day</span><span class="ar">اليوم</span></span>
+    <div class="days" id="days"></div>
+    <span class="lbl"><span class="en">Time</span><span class="ar">الساعة</span></span>
+    <div class="slots" id="slots"></div>
+    <input class="in" id="name" autocomplete="name" aria-label="Your name">
+    <div class="err" id="err" role="alert"></div>
+    <button class="btn" type="submit"><svg class="i" viewBox="0 0 24 24"><path d="M4 20l1.5-4.5A8 8 0 1 1 9 19z"/></svg><span class="en">Confirm on WhatsApp</span><span class="ar">أكّدي على واتساب</span></button>
+    <p class="fine"><span class="en">Fridays closed · we reply within working hours</span><span class="ar">الجمعة إجازة · بنرد في مواعيد العمل</span></p>
+   </form>
+  </div>
+ </section>
+
+ <section class="s" id="programs" style="background:#fff;border-block:1px solid var(--line)">
+  <div class="wrap">
+   <span class="kick"><span class="en">Programs</span><span class="ar">البرامج</span></span>
+   <h2 class="d"><span class="en">Pick where to start.</span><span class="ar">اختاري تبدأي منين.</span></h2>
+   <p class="sub"><span class="en">Every program starts with an assessment, so your plan fits your body, not a template.</span><span class="ar">كل برنامج بيبدأ بتقييم، عشان الخطة تبقى على مقاسك مش قالب جاهز.</span></p>
+   <div class="prog">
+    <div class="pc"><span class="n">01</span><h3 class="d"><span class="en">Personal training</span><span class="ar">تدريب شخصي</span></h3><p><span class="en">One-to-one sessions with a certified trainer, planned around your goals and schedule.</span><span class="ar">جلسات فردية مع مدرّب معتمد، على حسب هدفك ومواعيدك.</span></p><button data-t="0"><span class="en">Book PT</span><span class="ar">احجزي</span></button></div>
+    <div class="pc feat"><span class="n">02</span><h3 class="d">The Makeover</h3><p><span class="en">The transformation program: training, nutrition and weekly check-ins working together.</span><span class="ar">برنامج التغيير الكامل: تمرين وتغذية ومتابعة أسبوعية مع بعض.</span></p><button data-t="1"><span class="en">Book a consultation</span><span class="ar">احجزي استشارة</span></button></div>
+    <div class="pc"><span class="n">03</span><h3 class="d"><span class="en">Nutrition</span><span class="ar">التغذية</span></h3><p><span class="en">A food plan you can actually live with, adjusted as you progress.</span><span class="ar">نظام أكل تقدري تعيشي بيه، وبيتعدّل مع تقدّمك.</span></p><button data-t="2"><span class="en">Book nutrition</span><span class="ar">احجزي</span></button></div>
+    <div class="pc"><span class="n">04</span><h3 class="d"><span class="en">Posture analysis</span><span class="ar">تحليل القوام</span></h3><p><span class="en">Find what's pulling your posture off, and a plan to correct it safely.</span><span class="ar">نعرف إيه اللي مأثر على قوامك، وخطة نصلّحه بأمان.</span></p><button data-t="3"><span class="en">Book analysis</span><span class="ar">احجزي</span></button></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="s" id="makeover">
+  <div class="wrap">
+   <div class="mk">
+    <div>
+     <span class="kick">The Makeover</span>
+     <h2 class="d"><span class="en">See the change, week by week.</span><span class="ar">شوفي التغيير أسبوع بأسبوع.</span></h2>
+     <p class="sub"><span class="en">Every Makeover member gets a private progress page: measurements, sessions and check-ins in one place, shared with her trainer.</span><span class="ar">كل مشتركة في The Makeover ليها صفحة متابعة خاصة: القياسات والجلسات والمتابعة في مكان واحد مع المدرّب.</span></p>
+     <ol class="steps">
+      <li><span><b><span class="en">Assess</span><span class="ar">تقييم</span></b><span class="en">Posture and body analysis on day one.</span><span class="ar">تحليل القوام والجسم من أول يوم.</span></span></li>
+      <li><span><b><span class="en">Plan</span><span class="ar">خطة</span></b><span class="en">Training and nutrition built together.</span><span class="ar">تمرين وتغذية متخطّطين مع بعض.</span></span></li>
+      <li><span><b><span class="en">Check in</span><span class="ar">متابعة</span></b><span class="en">Weekly check-ins with a WhatsApp reminder.</span><span class="ar">متابعة أسبوعية بتذكير على واتساب.</span></span></li>
+     </ol>
+    </div>
+    <div class="track" aria-label="Example progress page">
+     <div class="track-h"><span class="av">S</span><div><b><span class="en">Sara's progress</span><span class="ar">متابعة سارة</span></b><span><span class="en">Illustrative member</span><span class="ar">مثال توضيحي</span></span></div><span class="wk"><span class="en">Week 6 of 12</span><span class="ar">أسبوع ٦ من ١٢</span></span></div>
+     <div class="metrics">
+      <div><span class="en">Sessions</span><span class="ar">جلسات</span><b class="num">17</b><i><span class="en">on track</span><span class="ar">ماشية صح</span></i></div>
+      <div><span class="en">Waist</span><span class="ar">الوسط</span><b class="num">−4 cm</b><i><span class="en">since week 1</span><span class="ar">من أول أسبوع</span></i></div>
+      <div><span class="en">Check-ins</span><span class="ar">متابعات</span><b class="num">6/6</b><i><span class="en">none missed</span><span class="ar">ولا واحدة فاتت</span></i></div>
+     </div>
+     <div class="spark" aria-hidden="true"><i style="height:30%"></i><i style="height:42%"></i><i style="height:38%"></i><i style="height:55%"></i><i style="height:63%"></i><i class="on" style="height:74%"></i><i style="height:0"></i><i style="height:0"></i></div>
+     <small><span class="en">Strength score by week</span><span class="ar">مؤشر القوة كل أسبوع</span></small>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section class="s" id="visit" style="padding-top:0">
+  <div class="wrap">
+   <span class="kick"><span class="en">Visit</span><span class="ar">زورينا</span></span>
+   <h2 class="d"><span class="en">Come see the studio.</span><span class="ar">تعالي شوفي الاستوديو.</span></h2>
+   <div class="visit">
+    <div class="vbox">
+     <h3 class="d"><span class="en">Hours</span><span class="ar">المواعيد</span></h3>
+     <table class="hours" id="hours"></table>
+    </div>
+    <div class="vbox">
+     <h3 class="d"><span class="en">Find us</span><span class="ar">العنوان</span></h3>
+     <div class="line"><svg class="i" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span><b><span class="en">Al Harith ibn Anas St.</span><span class="ar">شارع الحارث بن أنس</span></b><span class="en">New Cairo 1 (1st Settlement)</span><span class="ar">التجمع الأول، القاهرة الجديدة</span></span></div>
+     <div class="line"><svg class="i" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span><b><span class="en">Phone & WhatsApp</span><span class="ar">تليفون وواتساب</span></b><bdi dir="ltr" class="num">0109 741 9696</bdi></span></div>
+     <div class="vbtns">
+      <a class="btn btn-ink" href="https://www.google.com/maps/search/?api=1&query=NG+Studios+Ladies+Fitness+New+Cairo" target="_blank" rel="noopener"><span class="en">Get directions</span><span class="ar">افتحي الاتجاهات</span></a>
+      <a class="btn btn-line" href="https://www.instagram.com/ng.fitness.studios/" target="_blank" rel="noopener">@ng.fitness.studios</a>
+     </div>
+    </div>
+   </div>
+  </div>
+ </section>
+ <footer><div class="wrap"><span>NG Fitness Studios · <span class="en">Ladies only, New Cairo</span><span class="ar">للسيدات فقط، التجمع الأول</span></span><span><span class="en">Concept by</span><span class="ar">تصوّر من</span> <a href="https://otwoslabs.com" style="color:var(--ink);font-weight:600">O2S Labs</a></span></div></footer>
+</main>
+
+<main class="view" id="dash" hidden>
+ <div class="wrap dash">
+  <div class="dash-h">
+   <div><h2 class="d"><span class="en">Today at the studio</span><span class="ar">النهارده في الاستوديو</span></h2><p><span class="en">Illustrative panel with sample members and figures.</span><span class="ar">لوحة توضيحية بأسماء وأرقام تجريبية.</span></p></div>
+   <span class="pill num" id="today"></span>
+  </div>
+  <div class="kpis">
+   <div class="kpi"><span class="en">Sessions today</span><span class="ar">جلسات النهارده</span><b class="num">26</b><i><span class="en">3 first visits</span><span class="ar">٣ أول زيارة</span></i></div>
+   <div class="kpi"><span class="en">Active members</span><span class="ar">مشتركات حاليًا</span><b class="num">142</b><i><span class="en">+11 this month</span><span class="ar">+١١ الشهر ده</span></i></div>
+   <div class="kpi warn"><span class="en">Packages ending this week</span><span class="ar">باقات بتخلص الأسبوع ده</span><b class="num">9</b><i><span class="en">renewal reminders ready</span><span class="ar">تذكيرات التجديد جاهزة</span></i></div>
+   <div class="kpi"><span class="en">Trial → member</span><span class="ar">من تجربة لاشتراك</span><b class="num">38%</b><i><span class="en">last 30 days</span><span class="ar">آخر ٣٠ يوم</span></i></div>
+  </div>
+  <div class="g2">
+   <div class="panel">
+    <h3><span><span class="en">Today's sessions</span><span class="ar">جلسات النهارده</span></span><small><span class="en">sample</span><span class="ar">مثال</span></small></h3>
+    <div style="overflow-x:auto"><table class="t">
+     <thead><tr><th><span class="en">Time</span><span class="ar">الساعة</span></th><th><span class="en">Member</span><span class="ar">المشتركة</span></th><th class="hide-sm"><span class="en">Session</span><span class="ar">الجلسة</span></th><th><span class="en">Status</span><span class="ar">الحالة</span></th></tr></thead>
+     <tbody>
+      <tr><td class="num">08:00</td><td><span class="en">Nour A.</span><span class="ar">نور أ.</span></td><td class="hide-sm"><span class="en">Personal training</span><span class="ar">تدريب شخصي</span></td><td><span class="st ci"><span class="en">Checked in</span><span class="ar">وصلت</span></span></td></tr>
+      <tr><td class="num">09:00</td><td><span class="en">Salma K.</span><span class="ar">سلمى ك.</span></td><td class="hide-sm">The Makeover</td><td><span class="st ci"><span class="en">Checked in</span><span class="ar">وصلت</span></span></td></tr>
+      <tr><td class="num">11:00</td><td><span class="en">Mariam H.</span><span class="ar">مريم ح.</span></td><td class="hide-sm"><span class="en">Posture analysis</span><span class="ar">تحليل قوام</span></td><td><span class="st tr"><span class="en">First visit</span><span class="ar">أول زيارة</span></span></td></tr>
+      <tr><td class="num">17:00</td><td><span class="en">Farida S.</span><span class="ar">فريدة س.</span></td><td class="hide-sm"><span class="en">Nutrition</span><span class="ar">تغذية</span></td><td><span class="st up"><span class="en">Confirmed</span><span class="ar">متأكد</span></span></td></tr>
+      <tr><td class="num">19:00</td><td><span class="en">Hana M.</span><span class="ar">هنا م.</span></td><td class="hide-sm">The Makeover</td><td><span class="st up"><span class="en">Confirmed</span><span class="ar">متأكد</span></span></td></tr>
+      <tr><td class="num">20:00</td><td><span class="en">Yasmin R.</span><span class="ar">ياسمين ر.</span></td><td class="hide-sm"><span class="en">Personal training</span><span class="ar">تدريب شخصي</span></td><td><span class="st up"><span class="en">Confirmed</span><span class="ar">متأكد</span></span></td></tr>
+     </tbody>
+    </table></div>
+   </div>
+   <div class="panel">
+    <h3><span><span class="en">Renewals due</span><span class="ar">تجديدات مستحقة</span></span><small>WhatsApp</small></h3>
+    <ul class="ren" id="ren">
+     <li><div><b><span class="en">Dina F.</span><span class="ar">دينا ف.</span></b><small><span class="en">12 sessions · ends Sat</span><span class="ar">١٢ جلسة · بتخلص السبت</span></small></div><button type="button"><span class="en">Send renewal</span><span class="ar">ابعتي تجديد</span></button></li>
+     <li><div><b><span class="en">Laila T.</span><span class="ar">ليلى ت.</span></b><small><span class="en">Makeover · week 12</span><span class="ar">Makeover · أسبوع ١٢</span></small></div><button type="button"><span class="en">Send renewal</span><span class="ar">ابعتي تجديد</span></button></li>
+     <li><div><b><span class="en">Rana G.</span><span class="ar">رنا ج.</span></b><small><span class="en">8 sessions · ends Mon</span><span class="ar">٨ جلسات · بتخلص الاتنين</span></small></div><button type="button"><span class="en">Send renewal</span><span class="ar">ابعتي تجديد</span></button></li>
+    </ul>
+   </div>
+  </div>
+  <div class="g2" style="grid-template-columns:1fr 1fr">
+   <div class="panel">
+    <h3><span><span class="en">The Makeover · current group</span><span class="ar">The Makeover · المجموعة الحالية</span></span><small><span class="en">sessions done</span><span class="ar">جلسات خلصت</span></small></h3>
+    <div class="bar"><div><b><span class="en">Salma K.</span><span class="ar">سلمى ك.</span></b><span class="num">20/24</span></div><i style="--w:83%"></i></div>
+    <div class="bar"><div><b><span class="en">Hana M.</span><span class="ar">هنا م.</span></b><span class="num">15/24</span></div><i style="--w:62%"></i></div>
+    <div class="bar"><div><b><span class="en">Laila T.</span><span class="ar">ليلى ت.</span></b><span class="num">23/24</span></div><i style="--w:96%"></i></div>
+    <div class="bar"><div><b><span class="en">Omnia E.</span><span class="ar">أمنية إ.</span></b><span class="num">9/24</span></div><i style="--w:37%"></i></div>
+   </div>
+   <div class="panel">
+    <h3><span><span class="en">Busiest hours this week</span><span class="ar">أكتر ساعات زحمة الأسبوع ده</span></span></h3>
+    <div class="bar"><div><b class="num">08–10</b><span class="en">31 sessions</span><span class="ar">٣١ جلسة</span></div><i style="--w:78%"></i></div>
+    <div class="bar"><div><b class="num">10–13</b><span class="en">19 sessions</span><span class="ar">١٩ جلسة</span></div><i style="--w:48%"></i></div>
+    <div class="bar"><div><b class="num">16–19</b><span class="en">27 sessions</span><span class="ar">٢٧ جلسة</span></div><i style="--w:68%"></i></div>
+    <div class="bar"><div><b class="num">19–22</b><span class="en">40 sessions</span><span class="ar">٤٠ جلسة</span></div><i style="--w:100%"></i></div>
+   </div>
+  </div>
+ </div>
+</main>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const WA = "201097419696";
+const html = document.documentElement;
+const L = () => html.lang;
+const t = (en, ar) => L() === "en" ? en : ar;
+const D_EN = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"], D_AR = ["الأحد","الاتنين","التلات","الأربع","الخميس","الجمعة","السبت"];
+const FULL_EN = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+const SLOTS = [8,9,10,11,12,16,17,18,19,20,21];
+const ar = s => String(s).replace(/\d/g, d => "٠١٢٣٤٥٦٧٨٩"[d]);
+let day = -1, slot = -1, dates = [];
+function fmt(h){ const pm = h >= 12, hh = h > 12 ? h - 12 : h; return L()==="en" ? `${hh}${pm?"pm":"am"}` : `${ar(hh)} ${pm?"م":"ص"}`; }
+function renderDays(){
+  const g = document.getElementById("days"); g.innerHTML = ""; dates = [];
+  const now = new Date();
+  for (let i = 0; i < 7; i++){
+    const d = new Date(now); d.setDate(now.getDate() + i); dates.push(d);
+    const b = document.createElement("button"); b.type = "button"; b.className = "day";
+    const fri = d.getDay() === 5;
+    if (fri) b.disabled = true;
+    if (day < 0 && !fri) day = i;
+    b.setAttribute("aria-pressed", i === day);
+    const name = i === 0 ? t("Today","النهارده") : (L()==="en" ? D_EN[d.getDay()] : D_AR[d.getDay()]);
+    b.innerHTML = `${name}<b class="num">${L()==="en" ? d.getDate() : ar(d.getDate())}</b>`;
+    b.addEventListener("click", () => { day = i; slot = -1; renderDays(); renderSlots(); });
+    g.appendChild(b);
+  }
+}
+function renderSlots(){
+  const g = document.getElementById("slots"); g.innerHTML = "";
+  SLOTS.forEach((h, i) => {
+    const b = document.createElement("button"); b.type = "button"; b.className = "slot num";
+    if ((i * 5 + day * 2) % 6 === 0) b.disabled = true;
+    b.textContent = fmt(h); b.setAttribute("aria-pressed", i === slot);
+    b.addEventListener("click", () => { slot = i; renderSlots(); });
+    g.appendChild(b);
+  });
+}
+function single(id){ const g = document.getElementById(id); g.addEventListener("click", e => { const b = e.target.closest(".chip"); if (!b) return; g.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x === b)); }); }
+single("type"); single("who");
+document.querySelectorAll(".pc button[data-t]").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll("#type .chip").forEach((x, i) => x.setAttribute("aria-pressed", i === +b.dataset.t));
+  document.getElementById("book").scrollIntoView({behavior:"smooth", block:"center"});
+}));
+function renderHours(){
+  const rows = [6,0,1,2,3,4,5].map(i => {
+    const off = i === 5;
+    const name = L()==="en" ? FULL_EN[i] : D_AR[i];
+    const val = off ? t("Closed","إجازة") : (L()==="en" ? "8:00 am – 10:00 pm" : "٨:٠٠ ص – ١٠:٠٠ م");
+    return `<tr class="${off?"off":""}"><td>${name}</td><td class="num">${val}</td></tr>`;
+  });
+  document.getElementById("hours").innerHTML = rows.join("");
+}
+document.getElementById("book").addEventListener("submit", e => {
+  e.preventDefault();
+  const err = document.getElementById("err");
+  const ty = document.querySelector("#type .chip[aria-pressed=true]"), who = document.querySelector("#who .chip[aria-pressed=true]");
+  const nm = document.getElementById("name").value.trim();
+  if (slot < 0) { err.textContent = t("Pick a time first.","اختاري الساعة الأول."); return; }
+  if (!nm) { err.textContent = t("Add your name.","اكتبي اسمك."); return; }
+  err.textContent = "";
+  const d = dates[day], h = SLOTS[slot];
+  const dEn = `${FULL_EN[d.getDay()]} ${d.getDate()}/${d.getMonth()+1}`, dAr = `${D_AR[d.getDay()]} ${d.getDate()}/${d.getMonth()+1}`;
+  const hEn = (h > 12 ? h - 12 : h) + (h >= 12 ? "pm" : "am"), hAr = (h > 12 ? h - 12 : h) + (h >= 12 ? " م" : " ص");
+  const msg = L()==="en"
+    ? `Hi NG Studios, I'm ${nm} (${who.dataset.en}). I'd like to book ${ty.dataset.en} on ${dEn} at ${hEn}.`
+    : `أهلاً NG Studios، أنا ${nm} (${who.dataset.ar}). حابة أحجز ${ty.dataset.ar} يوم ${dAr} الساعة ${hAr}.`;
+  window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+});
+document.getElementById("lang").addEventListener("click", () => {
+  const en = L() !== "en";
+  html.lang = en ? "en" : "ar"; html.dir = en ? "ltr" : "rtl";
+  document.title = en ? "NG Fitness Studios · Ladies only · New Cairo" : "NG Fitness Studios · للسيدات فقط · التجمع الأول";
+  refresh();
+});
+document.querySelectorAll(".seg button").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll(".seg button").forEach(x => x.setAttribute("aria-selected", x === b));
+  document.getElementById("site").hidden = b.dataset.view !== "site";
+  document.getElementById("dash").hidden = b.dataset.view !== "dash";
+  window.scrollTo({top:0});
+}));
+const toastEl = document.getElementById("toast"); let tt;
+function toast(m){ toastEl.textContent = m; toastEl.classList.add("on"); clearTimeout(tt); tt = setTimeout(() => toastEl.classList.remove("on"), 2600); }
+document.getElementById("ren").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b || b.disabled) return;
+  b.disabled = true; b.innerHTML = `<span class="en">Sent ✓</span><span class="ar">اتبعت ✓</span>`;
+  toast(t("In the real system, the member gets a WhatsApp renewal message with her package options.","في النسخة الحقيقية، المشتركة بيوصلها رسالة تجديد على واتساب بالباقات."));
+});
+function refresh(){
+  document.getElementById("name").placeholder = t("Your name","اسمك");
+  document.getElementById("lang").textContent = L()==="en" ? "ع" : "EN";
+  document.getElementById("today").textContent = new Date().toLocaleDateString(L()==="en" ? "en-GB" : "ar-EG", {weekday:"long", day:"numeric", month:"long"});
+  renderDays(); renderSlots(); renderHours();
+}
+refresh();
+</script>
+</body>
+</html>
