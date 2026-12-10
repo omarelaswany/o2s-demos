@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>زهور نور · Nour Flowers · زهراء المعادي</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=El+Messiri:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ivory:#FAF7F2; --paper:#F3EEE6; --blush:#F4E1DC; --blush-2:#EBC9C1; --rose:#B4505A; --rose-d:#8E3A44;
+  --gold:#A8875A; --gold-d:#7E6440; --gold-s:#EADFCC; --ink:#2E2823; --ink-2:#5C534A; --ink-3:#8A8076;
+  --leaf:#5E7458; --line:rgba(46,40,35,.12); --card:#fff; --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Inter",system-ui,sans-serif;background:var(--ivory);color:var(--ink);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html[lang=ar] body{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;line-height:1.85}
+html[lang=ar] .en, html[lang=en] .ar{display:none !important}
+a{color:inherit;text-decoration:none}
+button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:8px}
+.num{font-variant-numeric:tabular-nums}
+svg.i{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{max-width:1160px;margin:auto;padding-inline:20px}
+.d{font-family:"Cormorant Garamond",serif;font-weight:600;letter-spacing:-.01em}
+html[lang=ar] .d{font-family:"El Messiri",serif;font-weight:600;letter-spacing:0}
+.note{background:var(--ink);color:#E8DCCB;font-size:13px;text-align:center;padding:8px 16px}
+header{position:sticky;top:0;z-index:20;background:rgba(250,247,242,.93);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{height:70px;display:flex;align-items:center;gap:22px}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.mono{width:44px;height:44px;flex:none}
+.brand b{display:block;font:600 21px/1.1 "Cormorant Garamond",serif;letter-spacing:.04em;white-space:nowrap}
+html[lang=ar] .brand b{font-family:"El Messiri",serif;font-size:19px;letter-spacing:0}
+.brand small{display:block;color:var(--ink-3);font-size:12.5px;line-height:1.3;white-space:nowrap}
+.links{display:flex;gap:22px;font-size:15px;color:var(--ink-2)}
+.links a:hover{color:var(--rose)}
+.tools{margin-inline-start:auto;display:flex;align-items:center;gap:8px}
+.seg{display:flex;gap:3px;padding:4px;background:var(--paper);border-radius:999px}
+.seg button{height:36px;padding-inline:14px;border-radius:999px;border:0;background:transparent;font-size:14px;color:var(--ink-2);cursor:pointer;white-space:nowrap}
+.seg button[aria-selected=true]{background:var(--ink);color:#fff;font-weight:600}
+.lang{height:44px;min-width:44px;padding-inline:12px;border:1px solid var(--line);border-radius:999px;background:#fff;font-weight:600;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:0 24px;border-radius:999px;border:0;cursor:pointer;font-weight:600;font-size:16px;transition:transform .2s var(--ease),background .2s}
+.btn:active{transform:scale(.98)}
+.btn.p{background:var(--rose);color:#fff}
+.btn.p:hover{background:var(--rose-d)}
+.btn.g{background:transparent;border:1.5px solid var(--ink);color:var(--ink)}
+.btn.w{background:#1FA855;color:#fff}
+/* hero */
+.hero{padding:64px 0 72px;background:linear-gradient(180deg,var(--ivory),var(--paper))}
+.hero-g{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--gold-d);background:var(--gold-s);padding:6px 14px;border-radius:999px}
+.hero h1{font-size:clamp(40px,5.6vw,72px);line-height:1.02;margin:18px 0 18px}
+html[lang=ar] .hero h1{line-height:1.3}
+.hero h1 em{font-style:italic;color:var(--rose)}
+html[lang=ar] .hero h1 em{font-style:normal}
+.lead{font-size:18px;color:var(--ink-2);max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:28px;font-size:14.5px;color:var(--ink-2)}
+.facts span{display:inline-flex;align-items:center;gap:8px}
+.facts svg{color:var(--gold)}
+.art{position:relative;aspect-ratio:4/5;max-width:420px;width:100%;margin-inline:auto;border-radius:220px 220px 28px 28px;background:linear-gradient(170deg,#EFE6DA,var(--blush));overflow:hidden;border:1px solid var(--line)}
+.art svg{position:absolute;inset:0;width:100%;height:100%}
+.art .tag{position:absolute;bottom:18px;inset-inline-start:18px;background:rgba(255,255,255,.9);border-radius:14px;padding:10px 14px;font-size:13.5px;color:var(--ink-2);max-width:78%}
+.art .tag b{display:block;color:var(--ink);font-size:15px}
+/* sections */
+.s{padding:80px 0}
+.s-h{max-width:640px;margin-bottom:32px}
+.s-h .t{font-size:14px;font-weight:600;color:var(--gold-d);letter-spacing:.06em}
+html[lang=ar] .s-h .t{letter-spacing:0}
+.s h2{font-size:clamp(32px,4vw,50px);line-height:1.08;margin:6px 0 12px}
+html[lang=ar] .s h2{line-height:1.35}
+.s-h p{color:var(--ink-2);font-size:17px}
+.cat{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.it{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
+.it .pic{aspect-ratio:5/4;display:grid;place-items:center;position:relative}
+.it .pic svg{width:62%;height:auto}
+.it .body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.it h3{font-size:19px;line-height:1.3}
+.it p{font-size:15px;color:var(--ink-2);margin:4px 0 14px;flex:1}
+.it .row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.price{font-size:13.5px;color:var(--ink-3)}
+.pick{height:42px;padding-inline:18px;border-radius:999px;border:1.5px solid var(--ink);background:#fff;cursor:pointer;font-size:14.5px;font-weight:600;white-space:nowrap}
+.pick[aria-pressed=true]{background:var(--ink);color:#fff}
+/* order */
+.ord{background:var(--ink);color:#fff;border-radius:32px;padding:40px;display:grid;grid-template-columns:.85fr 1.15fr;gap:36px}
+.ord h2{color:#fff}
+.ord .s-h p{color:#D9CDBD}
+.ord .t{color:#D8BE93}
+.steps{display:grid;gap:14px;margin-top:10px}
+.steps div{display:flex;gap:12px;align-items:center;color:#E6DCCD;font-size:15.5px}
+.steps b{width:32px;height:32px;border-radius:50%;background:rgba(216,190,147,.18);color:#D8BE93;display:grid;place-items:center;flex:none;font-size:14px}
+.chosen{margin-top:26px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:14px 16px;font-size:15px;color:#E6DCCD}
+.chosen b{color:#fff}
+form.f{background:var(--card);color:var(--ink);border-radius:24px;padding:24px}
+.lbl{display:block;font-size:14px;font-weight:600;margin:14px 0 8px}
+.lbl:first-child{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:8px 15px;border-radius:999px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-size:15px;display:inline-flex;align-items:center;gap:7px}
+.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.dot{width:12px;height:12px;border-radius:50%;flex:none;border:1px solid rgba(0,0,0,.12)}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.day{min-height:62px;border-radius:14px;border:1.5px solid var(--line);background:#fff;cursor:pointer;display:grid;place-items:center;padding:6px 2px;line-height:1.25}
+.day small{display:block;font-size:12px;color:var(--ink-3)}
+.day b{font-size:17px}
+.day[aria-pressed=true]{background:var(--rose);border-color:var(--rose);color:#fff}
+.day[aria-pressed=true] small{color:#F6DADD}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.slot{min-height:46px;border-radius:12px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-size:14px}
+.slot[aria-pressed=true]{background:var(--rose);border-color:var(--rose);color:#fff}
+.slot:disabled{opacity:.4;cursor:not-allowed}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.in{width:100%;height:50px;border-radius:14px;border:1.5px solid var(--line);padding-inline:14px;background:#fff;font-size:16px}
+textarea.in{height:84px;padding:12px 14px;resize:vertical}
+.in:focus{outline:none;border-color:var(--gold)}
+.err{color:#B3402F;font-size:14px;min-height:1.6em;margin-top:6px}
+form.f .btn{width:100%}
+.fine{font-size:13px;color:var(--ink-3);margin-top:10px}
+/* events */
+.ev{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.evc{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px}
+.evc .ic{width:50px;height:50px;border-radius:50%;background:var(--blush);color:var(--rose-d);display:grid;place-items:center;margin-bottom:16px}
+.evc h3{font-size:18.5px;margin-bottom:6px}
+.evc p{font-size:15px;color:var(--ink-2)}
+.enq{margin-top:22px;background:var(--paper);border-radius:24px;padding:24px;display:grid;grid-template-columns:1.4fr 1fr 1fr auto;gap:12px;align-items:end}
+.enq .lbl{margin-top:0}
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.vc{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px}
+.addr{font-size:18px;font-weight:600;margin:6px 0 14px}
+.r{display:flex;gap:10px;align-items:flex-start;color:var(--ink-2);margin-top:10px;font-size:15.5px}
+.r svg{margin-top:5px;color:var(--gold)}
+.map{border-radius:24px;background:repeating-linear-gradient(0deg,transparent 0 40px,rgba(46,40,35,.05) 40px 41px),repeating-linear-gradient(90deg,transparent 0 40px,rgba(46,40,35,.05) 40px 41px),var(--paper);min-height:280px;position:relative;overflow:hidden;border:1px solid var(--line)}
+.map .road{position:absolute;background:#fff;border:1px solid var(--line)}
+.map .pin{position:absolute;inset-inline-start:38%;top:38%;background:var(--rose);color:#fff;border-radius:14px;padding:8px 12px;font-size:13.5px;font-weight:600;white-space:nowrap}
+.map .pin::after{content:"";position:absolute;bottom:-7px;inset-inline-start:16px;border:7px solid transparent;border-top-color:var(--rose);border-bottom:0}
+.map .lm{position:absolute;background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 10px;font-size:12.5px;color:var(--ink-2);white-space:nowrap}
+footer{padding:40px 0 60px;color:var(--ink-3);font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+.fab{position:fixed;inset-inline-end:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#1FA855;color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.fab svg{width:26px;height:26px}
+/* panel */
+#dash{padding:36px 0 80px}
+.dh{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px;margin-bottom:22px}
+.dh h1{font-size:34px}
+.dh p{color:var(--ink-3)}
+.pill{display:inline-block;font-size:12.5px;padding:3px 10px;border-radius:999px;background:var(--gold-s);color:var(--gold-d);white-space:nowrap}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:18px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px}
+.kpi small{color:var(--ink-3);font-size:13.5px}
+.kpi b{display:block;font:700 32px/1.2 "Cormorant Garamond",serif;margin-top:4px;font-variant-numeric:lining-nums tabular-nums}
+.dg{display:grid;grid-template-columns:1.35fr 1fr;gap:18px}
+.dc{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px}
+.dc h3{font-size:18px;margin-bottom:8px;display:flex;justify-content:space-between;gap:10px;align-items:center}
+.ap{display:grid;grid-template-columns:72px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.ap:last-child{border-bottom:0}
+.ap .tm{font-weight:600;color:var(--rose-d);font-size:13.5px;line-height:1.3}
+.ap b{display:block;font-size:15px}
+.ap small{color:var(--ink-3);font-size:13.5px}
+.st{font-size:12.5px;padding:4px 10px;border-radius:999px;background:var(--paper);white-space:nowrap;border:0;cursor:pointer}
+.st.out{background:#FCEBD7;color:#8A5A17}
+.st.ok{background:#E3EFE0;color:var(--leaf)}
+.evl{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.evl:last-child{border-bottom:0}
+.evl .dt{width:50px;height:54px;border-radius:12px;background:var(--blush);color:var(--rose-d);display:grid;place-items:center;line-height:1.1;flex:none;text-align:center}
+.evl .dt b{font-size:18px}
+.evl .dt small{font-size:11px}
+.evl b{display:block;font-size:15px}
+.evl small{color:var(--ink-3);font-size:13.5px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--ink);color:#fff;padding:12px 18px;border-radius:14px;font-size:14.5px;max-width:min(92vw,480px);transition:.25s var(--ease);z-index:40;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (max-width:980px){
+  .links{display:none}
+  .hero-g,.ord,.visit,.dg{grid-template-columns:minmax(0,1fr)}
+  .cat{grid-template-columns:repeat(2,1fr)}
+  .ev{grid-template-columns:repeat(2,1fr)}
+  .enq{grid-template-columns:1fr 1fr}
+  .kpis{grid-template-columns:repeat(2,1fr)}
+  .art{max-width:340px}
+}
+@media (max-width:560px){
+  .brand small{display:none}
+  .brand>span:last-child{display:none}
+  .seg button{padding-inline:10px;font-size:13px}
+  .nav{gap:10px}
+  .hero{padding:40px 0 56px}
+  .s{padding:56px 0}
+  .cat,.ev{grid-template-columns:minmax(0,1fr)}
+  .enq{grid-template-columns:minmax(0,1fr)}
+  .ord{padding:22px;border-radius:24px}
+  form.f{padding:18px}
+  .slots{grid-template-columns:repeat(2,1fr)}
+  .days{grid-template-columns:repeat(4,1fr)}
+  .two{grid-template-columns:1fr}
+  .ap{grid-template-columns:60px 1fr}
+  .ap .st{grid-column:2;justify-self:start}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none !important;scroll-behavior:auto !important}}
+</style>
+</head>
+<body>
+<div class="note"><span class="ar">تصوّر مقترح من O2S Labs لزهور نور. الصور مرسومة للتوضيح، والطلبات والأرقام في لوحة المحل توضيحية، والأسعار تُضاف من المحل.</span><span class="en">A concept by O2S Labs for Nour Flowers. Artwork is illustrative, orders and figures in the shop panel are made up, and prices would come from the shop.</span></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="rose" viewBox="0 0 60 60"><circle cx="30" cy="30" r="27" fill="currentColor"/><path d="M30 12c8 0 15 7 15 16 0 4-2 8-5 10M30 12c-8 0-15 7-15 16 0 4 2 8 5 10M30 20c5 0 9 4 9 9s-4 9-9 9-9-4-9-9 4-9 9-9M30 26c2 0 4 2 4 4" fill="none" stroke="rgba(0,0,0,.22)" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="leaf" viewBox="0 0 40 20"><path d="M2 10C10 0 30 0 38 10 30 20 10 20 2 10Z" fill="currentColor"/><path d="M4 10h32" stroke="rgba(255,255,255,.35)" stroke-width="1.4"/></symbol>
+ </defs>
+</svg>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#top">
+   <svg class="mono" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#fff" stroke="#A8875A" stroke-width="1"/><text x="22" y="29" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="19" font-weight="600" fill="#7E6440" letter-spacing="-1">NR</text><path d="M22 6c2 2 2 4 0 6-2-2-2-4 0-6Z" fill="#B4505A"/></svg>
+   <span><b><span class="ar">زهور نور</span><span class="en">NOUR FLOWERS</span></b><small><span class="ar">ورد · أفراح · مناسبات · زهراء المعادي</span><span class="en">Flowers · weddings · events · Zahraa El Maadi</span></small></span>
+  </a>
+  <nav class="links"><a href="#shop"><span class="ar">الورد</span><span class="en">Flowers</span></a><a href="#order"><span class="ar">اطلب</span><span class="en">Order</span></a><a href="#events"><span class="ar">أفراح ومناسبات</span><span class="en">Weddings & events</span></a><a href="#visit"><span class="ar">العنوان</span><span class="en">Visit</span></a></nav>
+  <div class="tools">
+   <div class="seg" role="tablist"><button role="tab" aria-selected="true" data-view="site"><span class="ar">الموقع</span><span class="en">Website</span></button><button role="tab" aria-selected="false" data-view="dash"><span class="ar">لوحة المحل</span><span class="en">Shop panel</span></button></div>
+   <button class="lang" id="lang" type="button" aria-label="Language">EN</button>
+  </div>
+ </div>
+</header>
+
+<main id="site">
+ <section class="hero" id="top">
+  <div class="wrap hero-g">
+   <div>
+    <span class="kick"><svg class="i" viewBox="0 0 24 24"><path d="M12 3c2 2 3 4 3 6a3 3 0 0 1-6 0c0-2 1-4 3-6ZM12 12v9M8 17c2 0 4 1 4 3M16 15c-2 0-4 1-4 3"/></svg><span class="ar">ورد طبيعي · زهراء المعادي</span><span class="en">Natural flowers · Zahraa El Maadi</span></span>
+    <h1 class="d"><span class="ar">بوكيه يوصل <em>في ميعاده</em>، ومعاه كلمتك.</span><span class="en">Flowers that arrive <em>on time</em>, with your words on the card.</span></h1>
+    <p class="lead"><span class="ar">اختار البوكيه أو البوكس، الحجم والألوان، واكتب الكارت. حدد يوم وساعة التوصيل، والطلب يوصلنا على واتساب جاهز من غير ما تشرح كل حاجة من الأول.</span><span class="en">Pick a bouquet or a box, the size and colours, and write the card. Choose a delivery day and time window, and your order reaches us on WhatsApp already complete.</span></p>
+    <div class="cta"><a class="btn p" href="#order"><span class="ar">اطلب بوكيه</span><span class="en">Order flowers</span></a><a class="btn g" href="#events"><span class="ar">فرح أو مناسبة؟</span><span class="en">Planning an event?</span></a></div>
+    <div class="facts">
+     <span><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span class="ar">مفتوحين لحد ٢ بالليل</span><span class="en">Open until 2 AM</span></span>
+     <span><svg class="i" viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg><span class="ar">توصيل واستلام من المحل</span><span class="en">Delivery or pick-up</span></span>
+    </div>
+   </div>
+   <div class="art" aria-hidden="true">
+    <svg viewBox="0 0 400 500">
+     <g color="#5E7458"><use href="#leaf" x="110" y="250" width="90" height="45" transform="rotate(-35 155 272)"/><use href="#leaf" x="205" y="245" width="90" height="45" transform="rotate(30 250 267)"/><use href="#leaf" x="95" y="190" width="70" height="35" transform="rotate(-60 130 207)"/><use href="#leaf" x="240" y="185" width="70" height="35" transform="rotate(55 275 202)"/></g>
+     <path d="M200 300 L172 470 M200 300 L200 475 M200 300 L228 470" stroke="#5E7458" stroke-width="6" stroke-linecap="round"/>
+     <path d="M150 330 L250 330 L228 470 L172 470Z" fill="#EADFCC" stroke="#A8875A" stroke-width="1.5"/>
+     <path d="M172 360 C190 372 210 372 228 360" stroke="#A8875A" stroke-width="1.5" fill="none"/>
+     <g color="#B4505A"><use href="#rose" x="150" y="150" width="62" height="62"/><use href="#rose" x="200" y="190" width="60" height="60"/></g>
+     <g color="#EBC9C1"><use href="#rose" x="110" y="200" width="58" height="58"/><use href="#rose" x="232" y="135" width="56" height="56"/><use href="#rose" x="175" y="235" width="54" height="54"/></g>
+     <g color="#FFFDF8"><use href="#rose" x="190" y="110" width="52" height="52"/><use href="#rose" x="248" y="220" width="46" height="46"/><use href="#rose" x="120" y="140" width="44" height="44"/></g>
+    </svg>
+    <div class="tag"><b><span class="ar">كارت مكتوب بإيدك</span><span class="en">A card in your words</span></b><span class="ar">بيتكتب ويتلف مع الورد قبل ما يخرج.</span><span class="en">Written and tied to the bouquet before it leaves.</span></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="s" id="shop">
+  <div class="wrap">
+   <div class="s-h"><span class="t"><span class="ar">الورد</span><span class="en">THE FLOWERS</span></span><h2 class="d"><span class="ar">اختار اللي يناسب المناسبة</span><span class="en">Choose for the occasion</span></h2><p><span class="ar">الأصناف دي أمثلة للعرض. في الموقع الحقيقي بتتعرض صور شغل المحل نفسه، والأسعار بتتحدد من عندكم.</span><span class="en">These are sample items. On the real site they'd show the shop's own photos, with prices set by you.</span></p></div>
+   <div class="cat" id="items"></div>
+  </div>
+ </section>
+
+ <section class="s" id="order" style="padding-top:0">
+  <div class="wrap ord">
+   <div>
+    <div class="s-h"><span class="t"><span class="ar">اطلب</span><span class="en">ORDER</span></span><h2 class="d"><span class="ar">طلبك كامل في رسالة واحدة</span><span class="en">Your whole order in one message</span></h2><p><span class="ar">بدل عشر رسايل على واتساب عشان نعرف الحجم والعنوان والميعاد، العميل بيختار كل ده هنا.</span><span class="en">Instead of ten WhatsApp messages to settle size, address and timing, the customer picks it all here.</span></p></div>
+    <div class="steps">
+     <div><b>1</b><span class="ar">البوكيه والحجم والألوان</span><span class="en">Bouquet, size and colours</span></div>
+     <div><b>2</b><span class="ar">كلام الكارت</span><span class="en">The card message</span></div>
+     <div><b>3</b><span class="ar">يوم وساعة التوصيل</span><span class="en">Delivery day and window</span></div>
+     <div><b>4</b><span class="ar">يوصلنا على واتساب ونأكد السعر</span><span class="en">It reaches us on WhatsApp; we confirm the price</span></div>
+    </div>
+    <div class="chosen" id="chosen"></div>
+   </div>
+   <form class="f" id="orderf" novalidate>
+    <span class="lbl"><span class="ar">الحجم</span><span class="en">Size</span></span>
+    <div class="chips" id="size">
+     <button type="button" class="chip" aria-pressed="false" data-ar="صغير" data-en="small"><span class="ar">صغير</span><span class="en">Small</span></button>
+     <button type="button" class="chip" aria-pressed="true" data-ar="وسط" data-en="medium"><span class="ar">وسط</span><span class="en">Medium</span></button>
+     <button type="button" class="chip" aria-pressed="false" data-ar="كبير" data-en="large"><span class="ar">كبير</span><span class="en">Large</span></button>
+    </div>
+    <span class="lbl"><span class="ar">الألوان</span><span class="en">Colours</span></span>
+    <div class="chips" id="color">
+     <button type="button" class="chip" aria-pressed="true" data-ar="أحمر" data-en="red"><span class="dot" style="background:#B4505A"></span><span class="ar">أحمر</span><span class="en">Red</span></button>
+     <button type="button" class="chip" aria-pressed="false" data-ar="أبيض" data-en="white"><span class="dot" style="background:#fff"></span><span class="ar">أبيض</span><span class="en">White</span></button>
+     <button type="button" class="chip" aria-pressed="false" data-ar="بينك" data-en="pink"><span class="dot" style="background:#EBC9C1"></span><span class="ar">بينك</span><span class="en">Pink</span></button>
+     <button type="button" class="chip" aria-pressed="false" data-ar="مشكّل" data-en="mixed"><span class="dot" style="background:conic-gradient(#B4505A 0 33%,#EBC9C1 0 66%,#F3D27A 0)"></span><span class="ar">مشكّل</span><span class="en">Mixed</span></button>
+    </div>
+    <label class="lbl" for="card"><span class="ar">كلام الكارت</span><span class="en">Card message</span></label>
+    <textarea class="in" id="card" maxlength="160"></textarea>
+    <span class="lbl"><span class="ar">التوصيل</span><span class="en">Delivery</span></span>
+    <div class="chips" id="mode">
+     <button type="button" class="chip" aria-pressed="true" data-ar="توصيل" data-en="delivery"><span class="ar">توصيل</span><span class="en">Deliver it</span></button>
+     <button type="button" class="chip" aria-pressed="false" data-ar="استلام من المحل" data-en="pick-up from the shop"><span class="ar">هستلم من المحل</span><span class="en">I'll pick it up</span></button>
+    </div>
+    <span class="lbl"><span class="ar">اليوم</span><span class="en">Day</span></span>
+    <div class="days" id="days"></div>
+    <span class="lbl"><span class="ar">الساعة</span><span class="en">Time window</span></span>
+    <div class="slots" id="slots"></div>
+    <div class="two" style="margin-top:14px">
+     <div><label class="lbl" for="nm" style="margin-top:0"><span class="ar">اسمك</span><span class="en">Your name</span></label><input class="in" id="nm" autocomplete="name"></div>
+     <div><label class="lbl" for="area" style="margin-top:0"><span class="ar">المنطقة</span><span class="en">Area</span></label><input class="in" id="area"></div>
+    </div>
+    <div class="err" id="err" role="alert"></div>
+    <button class="btn w" type="submit"><svg class="i" viewBox="0 0 24 24"><path d="M4 20l1.4-4A8 8 0 1 1 8 18.6Z"/></svg><span class="ar">ابعت الطلب على واتساب</span><span class="en">Send order on WhatsApp</span></button>
+    <p class="fine"><span class="ar">بيفتح واتساب على رقم المحل والرسالة مكتوبة. مفيش دفع هنا.</span><span class="en">Opens WhatsApp to the shop's number with the message written. No payment here.</span></p>
+   </form>
+  </div>
+ </section>
+
+ <section class="s" id="events" style="padding-top:0">
+  <div class="wrap">
+   <div class="s-h"><span class="t"><span class="ar">أفراح ومناسبات</span><span class="en">WEDDINGS & EVENTS</span></span><h2 class="d"><span class="ar">من الكوشة لحد البالونات</span><span class="en">From the wedding stage to the balloons</span></h2><p><span class="ar">زهور نور بتنظّم أفراح وحفلات وتزيين بالبالونات. صفحة واحدة تشرح ده، وطلب معاينة يوصل بالتفاصيل.</span><span class="en">Nour Flowers also plans weddings, events and balloon decor. One page explains it, and an enquiry arrives with the details.</span></p></div>
+   <div class="ev">
+    <div class="evc"><div class="ic"><svg class="i" viewBox="0 0 24 24"><circle cx="9" cy="14" r="5"/><circle cx="15" cy="14" r="5"/><path d="M12 3l1.5 3h-3Z"/></svg></div><h3><span class="ar">ورد الأفراح</span><span class="en">Wedding flowers</span></h3><p><span class="ar">بوكيه العروسة، الكوشة، الترابيزات والمدخل.</span><span class="en">Bridal bouquet, stage, tables and entrance.</span></p></div>
+    <div class="evc"><div class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div><h3><span class="ar">تنظيم حفلات</span><span class="en">Event planning</span></h3><p><span class="ar">حفلات ومناسبات بتنسيق ورد وديكور كامل.</span><span class="en">Concerts and occasions with full floral styling.</span></p></div>
+    <div class="evc"><div class="ic"><svg class="i" viewBox="0 0 24 24"><ellipse cx="12" cy="9" rx="6" ry="7"/><path d="M12 16l-1 2h2l-1-2v5"/></svg></div><h3><span class="ar">تزيين بالبالونات</span><span class="en">Balloon decor</span></h3><p><span class="ar">أعياد ميلاد، سبوع، استقبال مولود، وافتتاحات.</span><span class="en">Birthdays, baby showers, welcomes and openings.</span></p></div>
+    <div class="evc"><div class="ic"><svg class="i" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M12 8v12M4 12h16M12 8c-2-4-6-4-6-1 0 1 1 1 6 1 5 0 6 0 6-1 0-3-4-3-6 1"/></svg></div><h3><span class="ar">بوكسات وهدايا</span><span class="en">Boxes & gifts</span></h3><p><span class="ar">بوكس ورد مع شوكولاتة أو هدية صغيرة.</span><span class="en">A flower box with chocolate or a small gift.</span></p></div>
+   </div>
+   <div class="enq">
+    <div><span class="lbl"><span class="ar">نوع المناسبة</span><span class="en">Occasion</span></span>
+     <div class="chips" id="evtype">
+      <button type="button" class="chip" aria-pressed="true" data-ar="فرح" data-en="a wedding"><span class="ar">فرح</span><span class="en">Wedding</span></button>
+      <button type="button" class="chip" aria-pressed="false" data-ar="خطوبة" data-en="an engagement"><span class="ar">خطوبة</span><span class="en">Engagement</span></button>
+      <button type="button" class="chip" aria-pressed="false" data-ar="عيد ميلاد" data-en="a birthday"><span class="ar">عيد ميلاد</span><span class="en">Birthday</span></button>
+      <button type="button" class="chip" aria-pressed="false" data-ar="حفلة أو افتتاح" data-en="an event or opening"><span class="ar">حفلة / افتتاح</span><span class="en">Event / opening</span></button>
+     </div>
+    </div>
+    <div><label class="lbl" for="evdate"><span class="ar">التاريخ</span><span class="en">Date</span></label><input class="in" id="evdate" type="date"></div>
+    <div><label class="lbl" for="evplace"><span class="ar">المكان</span><span class="en">Venue / area</span></label><input class="in" id="evplace"></div>
+    <button class="btn p" id="evsend" type="button"><span class="ar">اطلب معاينة</span><span class="en">Ask for a visit</span></button>
+   </div>
+  </div>
+ </section>
+
+ <section class="s" id="visit" style="padding-top:0">
+  <div class="wrap visit">
+   <div class="vc">
+    <span class="t" style="font-size:14px;font-weight:600;color:var(--gold-d)"><span class="ar">العنوان</span><span class="en">VISIT</span></span>
+    <p class="addr"><span class="ar">زهراء المعادي، الشطر العاشر، عند كوبري حسب الله الكفراوي</span><span class="en">Zahraa El Maadi, 10th sector, by Hasaballah El Kafrawy bridge</span></p>
+    <div class="r"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><span class="ar">مفتوحين لحد ٢ بالليل</span><span class="en">Open until 2 AM</span></span></div>
+    <div class="r"><svg class="i" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span class="num" dir="ltr">010 6746 2911</span></div>
+    <div class="r"><svg class="i" viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg><span><span class="ar">توصيل، استلام من المحل، أو استلام من العربية</span><span class="en">Delivery, in-store or kerbside pick-up</span></span></div>
+    <div class="cta"><a class="btn w" href="https://wa.me/201067462911" target="_blank" rel="noopener"><span class="ar">كلمنا واتساب</span><span class="en">WhatsApp us</span></a><a class="btn g" href="https://maps.google.com/?q=29.9783506,31.3233084" target="_blank" rel="noopener"><span class="ar">الاتجاهات</span><span class="en">Directions</span></a></div>
+   </div>
+   <div class="map" aria-hidden="true">
+    <div class="road" style="inset-inline:0;top:52%;height:22px"></div>
+    <div class="road" style="top:0;bottom:0;inset-inline-start:30%;width:18px"></div>
+    <div class="road" style="top:0;bottom:0;inset-inline-start:72%;width:14px;transform:skewX(-12deg)"></div>
+    <span class="pin"><span class="ar">زهور نور</span><span class="en">Nour Flowers</span></span>
+    <span class="lm" style="top:62%;inset-inline-start:8%"><span class="ar">كوبري الكفراوي</span><span class="en">Kafrawy bridge</span></span>
+    <span class="lm" style="top:16%;inset-inline-start:56%"><span class="ar">الشطر العاشر</span><span class="en">10th sector</span></span>
+   </div>
+  </div>
+ </section>
+ <footer><div class="wrap"><span><span class="ar">زهور نور · زهراء المعادي</span><span class="en">Nour Flowers · Zahraa El Maadi</span></span><span><span class="ar">تصوّر من</span><span class="en">Concept by</span> <a href="https://otwoslabs.com" style="text-decoration:underline">O2S Labs</a></span></div></footer>
+ <a class="fab" href="https://wa.me/201067462911" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="i" viewBox="0 0 24 24"><path d="M4 20l1.4-4A8 8 0 1 1 8 18.6Z"/><path d="M9 9.5c.5 2 2 3.5 4 4l1-1 2 1c-.5 1.5-1.5 2-3 1.5A7 7 0 0 1 8.5 11c-.5-1.5 0-2.5 1.5-3l1 2Z"/></svg></a>
+</main>
+
+<main id="dash" hidden>
+ <div class="wrap">
+  <div class="dh"><div><span class="pill"><span class="ar">نسخة توضيحية</span><span class="en">Illustrative</span></span><h1 class="d"><span class="ar">طلبات النهارده</span><span class="en">Today's orders</span></h1><p id="today"></p></div><a class="btn g" href="#" id="back"><span class="ar">رجوع للموقع</span><span class="en">Back to the site</span></a></div>
+  <div class="kpis">
+   <div class="kpi"><small><span class="ar">طلبات النهارده</span><span class="en">Orders today</span></small><b class="num">14</b></div>
+   <div class="kpi"><small><span class="ar">لسه هتخرج توصيل</span><span class="en">Deliveries still to go</span></small><b class="num" id="left">6</b></div>
+   <div class="kpi"><small><span class="ar">كروت لازم تتكتب</span><span class="en">Cards to write</span></small><b class="num">9</b></div>
+   <div class="kpi"><small><span class="ar">مناسبات الأسبوع ده</span><span class="en">Events this week</span></small><b class="num">3</b></div>
+  </div>
+  <div class="dg">
+   <div class="dc"><h3><span><span class="ar">التوصيل حسب الساعة</span><span class="en">Deliveries by time window</span></span><span class="pill"><span class="ar">دوس على الحالة لتغييرها</span><span class="en">Tap a status to move it</span></span></h3><div id="orders"></div></div>
+   <div class="dc"><h3><span class="ar">مناسبات جاية</span><span class="en">Upcoming events</span></h3><div id="events-l"></div></div>
+  </div>
+ </div>
+</main>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const WA = "201067462911";
+const html = document.documentElement;
+const L = () => html.lang;
+const t = (en, ar) => L() === "en" ? en : ar;
+const D_EN = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"], D_AR = ["الأحد","الاثنين","الثلاثاء","الأربعاء","الخميس","الجمعة","السبت"];
+const ITEMS = [
+ ["Local red roses","بوكيه ورد بلدي أحمر","Classic hand-tied bouquet, wrapped in kraft and ribbon.","بوكيه كلاسيك مربوط باليد بورق كرافت وشريطة.","#F4E1DC",["#B4505A","#B4505A","#8E3A44"]],
+ ["Imported roses box","بوكس ورد مستورد","Long-stem roses arranged in a round keepsake box.","ورد مستورد طويل متنسق في بوكس دايري يتحفظ.","#EFE6DA",["#FFFDF8","#EBC9C1","#FFFDF8"]],
+ ["Seasonal mixed bouquet","بوكيه مشكّل موسمي","Whatever is freshest this week, in soft mixed colours.","أطزج ورد الأسبوع بألوان هادية مشكّلة.","#EAF0E6",["#EBC9C1","#F3D27A","#B4505A"]],
+ ["Single rose & card","وردة واحدة وكارت","One rose, a handwritten card, a small gesture.","وردة واحدة وكارت مكتوب، لفتة صغيرة.","#F7EEE4",["#B4505A"]],
+ ["Flowers & chocolate box","بوكس ورد وشوكولاتة","Roses on one side, chocolates on the other.","ورد في ناحية وشوكولاتة في الناحية التانية.","#F3E7E2",["#EBC9C1","#B4505A"]],
+ ["Balloons & bouquet set","سِت بالونات وبوكيه","A bouquet with a matching balloon bunch for birthdays.","بوكيه ومعاه بالونات بنفس الألوان لأعياد الميلاد.","#F4ECDD",["#F3D27A","#EBC9C1","#FFFDF8"]]
+];
+let chosen = 0;
+function itemArt(it){
+  const cols = it[5];
+  const pos = cols.length === 1 ? [[30,24,28]] : cols.length === 2 ? [[22,26,24],[40,24,24]] : [[18,30,22],[32,18,24],[44,30,22]];
+  return `<svg viewBox="0 0 64 70" aria-hidden="true"><path d="M32 40 L26 66 M32 40 L32 67 M32 40 L38 66" stroke="#5E7458" stroke-width="2.4" stroke-linecap="round"/><use href="#leaf" x="12" y="36" width="20" height="10" color="#5E7458" transform="rotate(-30 22 41)"/><use href="#leaf" x="32" y="36" width="20" height="10" color="#5E7458" transform="rotate(30 42 41)"/>${pos.map((p, i) => `<use href="#rose" x="${p[0] - p[2]/2 + 2}" y="${p[1] - p[2]/2 + 4}" width="${p[2]}" height="${p[2]}" color="${cols[i]}"/>`).join("")}</svg>`;
+}
+function renderItems(){
+  document.getElementById("items").innerHTML = ITEMS.map((it, i) => `<article class="it"><div class="pic" style="background:${it[4]}">${itemArt(it)}</div><div class="body"><h3>${t(it[0], it[1])}</h3><p>${t(it[2], it[3])}</p><div class="row"><span class="price">${t("Price set by the shop","السعر من المحل")}</span><button type="button" class="pick" data-i="${i}" aria-pressed="${i === chosen}">${i === chosen ? t("Chosen ✓","اتختار ✓") : t("Choose","اختار")}</button></div></div></article>`).join("");
+  document.getElementById("chosen").innerHTML = `${t("Your choice:","اختيارك:")} <b>${t(ITEMS[chosen][0], ITEMS[chosen][1])}</b>`;
+}
+document.getElementById("items").addEventListener("click", e => {
+  const b = e.target.closest(".pick"); if (!b) return;
+  chosen = +b.dataset.i; renderItems();
+  document.getElementById("order").scrollIntoView({behavior:"smooth"});
+});
+const SLOTS = [["12–3 PM","١٢ – ٣ العصر"],["3–6 PM","٣ – ٦ المغرب"],["6–9 PM","٦ – ٩ بالليل"],["9 PM–12","٩ – ١٢ بالليل"]];
+const SLOT_END = [15,18,21,24];
+const FULL = {1:[0],3:[2],5:[1]};
+const dates = [...Array(7)].map((_, i) => { const d = new Date(); d.setHours(0,0,0,0); d.setDate(d.getDate() + i); return d; });
+let day = new Date().getHours() >= 22 ? 1 : 0, slot = -1;
+function renderDays(){
+  document.getElementById("days").innerHTML = dates.map((d, i) =>
+    `<button type="button" class="day" aria-pressed="${i === day}" data-i="${i}"><span><small>${i === 0 ? t("Today","النهارده") : i === 1 ? t("Tomorrow","بكرة") : (L() === "en" ? D_EN : D_AR)[d.getDay()]}</small><b class="num">${d.getDate()}</b></span></button>`).join("");
+}
+function renderSlots(){
+  const full = FULL[day] || [], h = new Date().getHours();
+  document.getElementById("slots").innerHTML = SLOTS.map((s, i) => {
+    const past = day === 0 && h >= SLOT_END[i] - 1;
+    return `<button type="button" class="slot" aria-pressed="${i === slot}" data-i="${i}" ${full.includes(i) || past ? "disabled" : ""}>${t(s[0], s[1])}</button>`;
+  }).join("");
+}
+document.getElementById("days").addEventListener("click", e => { const b = e.target.closest(".day"); if (!b) return; day = +b.dataset.i; slot = -1; renderDays(); renderSlots(); });
+document.getElementById("slots").addEventListener("click", e => { const b = e.target.closest(".slot"); if (!b || b.disabled) return; slot = +b.dataset.i; renderSlots(); });
+document.querySelectorAll(".chips").forEach(g => g.addEventListener("click", e => {
+  const c = e.target.closest(".chip"); if (!c) return;
+  g.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x === c));
+}));
+const sel = id => document.querySelector(`#${id} .chip[aria-pressed=true]`);
+const open = msg => window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+document.getElementById("orderf").addEventListener("submit", e => {
+  e.preventDefault();
+  const err = document.getElementById("err");
+  const nm = document.getElementById("nm").value.trim(), area = document.getElementById("area").value.trim(), card = document.getElementById("card").value.trim();
+  const delivery = sel("mode").dataset.en === "delivery";
+  if (slot < 0) { err.textContent = t("Pick a time window first.","اختار الساعة الأول."); return; }
+  if (!nm) { err.textContent = t("Add your name.","اكتب اسمك."); return; }
+  if (delivery && !area) { err.textContent = t("Add the delivery area.","اكتب منطقة التوصيل."); return; }
+  err.textContent = "";
+  const d = dates[day], it = ITEMS[chosen], s = SLOTS[slot];
+  const msg = L() === "en"
+    ? `Hi Nour Flowers, I'm ${nm}. I'd like to order: ${it[0]}, ${sel("size").dataset.en}, ${sel("color").dataset.en}. ${delivery ? `Delivery to ${area}` : "Pick-up from the shop"} on ${D_EN[d.getDay()]} ${d.getDate()}/${d.getMonth() + 1}, ${s[0]}.${card ? ` Card: "${card}"` : ""} What's the price?`
+    : `أهلاً زهور نور، أنا ${nm}. حابب أطلب: ${it[1]}، حجم ${sel("size").dataset.ar}، لون ${sel("color").dataset.ar}. ${delivery ? `توصيل لـ${area}` : "استلام من المحل"} يوم ${D_AR[d.getDay()]} ${d.getDate()}/${d.getMonth() + 1} من ${s[1]}.${card ? ` الكارت: "${card}"` : ""} السعر كام؟`;
+  open(msg);
+});
+document.getElementById("evsend").addEventListener("click", () => {
+  const ty = sel("evtype"), dt = document.getElementById("evdate").value, pl = document.getElementById("evplace").value.trim();
+  const msg = L() === "en"
+    ? `Hi Nour Flowers, I'm planning ${ty.dataset.en}${dt ? " on " + dt : ""}${pl ? " at " + pl : ""}. Could we arrange a visit to talk about flowers and decor?`
+    : `أهلاً زهور نور، عندي ${ty.dataset.ar}${dt ? " يوم " + dt : ""}${pl ? " في " + pl : ""}. ممكن نتفق على معاينة نتكلم فيها عن الورد والديكور؟`;
+  open(msg);
+});
+/* panel */
+const ST = [["Preparing","بيتجهز",""],["Out for delivery","خرج للتوصيل","out"],["Delivered","اتسلّم","ok"]];
+const ORDERS = [["12–3","١٢–٣","Red roses, large · Degla","ورد أحمر كبير · دجلة",2],["12–3","١٢–٣","Mixed bouquet · pick-up","مشكّل · استلام",2],["3–6","٣–٦","Imported box, white · Zahraa","بوكس مستورد أبيض · الزهراء",1],["3–6","٣–٦","Flowers & chocolate · New Maadi","ورد وشوكولاتة · المعادي الجديدة",1],["6–9","٦–٩","Balloons & bouquet · Sarayat","بالونات وبوكيه · السرايات",0],["6–9","٦–٩","Single rose & card · Zahraa","وردة وكارت · الزهراء",0],["9–12","٩–١٢","Red roses, medium · Kornish","ورد أحمر وسط · الكورنيش",0]];
+const EVENTS = [["Sat","السبت","12","Engagement · Maadi","خطوبة · المعادي","Stage + tables, site visit done","كوشة وترابيزات، المعاينة خلصت"],["Mon","الاثنين","14","Birthday · Zahraa","عيد ميلاد · الزهراء","Balloon arch, pink & gold","قوس بالونات بينك ودهبي"],["Thu","الخميس","17","Wedding · venue TBC","فرح · القاعة لسه","Bridal bouquet + entrance","بوكيه العروسة والمدخل"]];
+function renderDash(){
+  document.getElementById("orders").innerHTML = ORDERS.map((o, i) => `<div class="ap"><span class="tm num">${t(o[0] + " PM", o[1])}</span><div><b>${t(o[2], o[3])}</b><small>${t("Card ready","الكارت جاهز")}</small></div><button type="button" class="st ${ST[o[4]][2]}" data-i="${i}">${t(ST[o[4]][0], ST[o[4]][1])}</button></div>`).join("");
+  document.getElementById("events-l").innerHTML = EVENTS.map(e => `<div class="evl"><div class="dt"><span><small>${t(e[0], e[1])}</small><br><b class="num">${e[2]}</b></span></div><div><b>${t(e[3], e[4])}</b><small>${t(e[5], e[6])}</small></div></div>`).join("");
+  document.getElementById("left").textContent = ORDERS.filter(o => o[4] < 2).length;
+}
+const toastEl = document.getElementById("toast"); let tt;
+function toast(m){ toastEl.textContent = m; toastEl.classList.add("on"); clearTimeout(tt); tt = setTimeout(() => toastEl.classList.remove("on"), 3000); }
+document.getElementById("orders").addEventListener("click", e => {
+  const b = e.target.closest(".st"); if (!b) return;
+  const o = ORDERS[+b.dataset.i]; if (o[4] >= 2) return;
+  o[4]++; renderDash();
+  if (o[4] === 1) toast(t("In the real system, the customer gets a WhatsApp: your flowers are on the way.","في النسخة الحقيقية، العميل بيوصله واتساب: الورد في الطريق."));
+});
+function show(v){
+  document.querySelectorAll(".seg button").forEach(x => x.setAttribute("aria-selected", x.dataset.view === v));
+  document.getElementById("site").hidden = v !== "site";
+  document.getElementById("dash").hidden = v !== "dash";
+  window.scrollTo({top:0});
+}
+document.querySelectorAll(".seg button").forEach(b => b.addEventListener("click", () => show(b.dataset.view)));
+document.getElementById("back").addEventListener("click", e => { e.preventDefault(); show("site"); });
+document.getElementById("lang").addEventListener("click", () => {
+  const en = L() !== "en";
+  html.lang = en ? "en" : "ar"; html.dir = en ? "ltr" : "rtl";
+  document.title = en ? "Nour Flowers · Zahraa El Maadi" : "زهور نور · Nour Flowers · زهراء المعادي";
+  refresh();
+});
+function refresh(){
+  document.getElementById("lang").textContent = L() === "en" ? "ع" : "EN";
+  document.getElementById("nm").placeholder = t("Your name","اسمك");
+  document.getElementById("area").placeholder = t("e.g. Degla, Maadi","مثلاً: دجلة، المعادي");
+  document.getElementById("card").placeholder = t("e.g. Happy anniversary, love you always","مثلاً: كل سنة وإنتي طيبة يا أحلى حاجة في حياتي");
+  document.getElementById("evplace").placeholder = t("Hall or area","القاعة أو المنطقة");
+  document.getElementById("today").textContent = new Date().toLocaleDateString(L() === "en" ? "en-GB" : "ar-EG", {weekday:"long", day:"numeric", month:"long"});
+  renderItems(); renderDays(); renderSlots(); renderDash();
+}
+refresh();
+</script>
+<!-- o2s-beacon --><script>(function(){try{if(/[?&]team=1/.test(location.search))localStorage.setItem("o2s_team","1");if(localStorage.getItem("o2s_team")||navigator.webdriver||/Headless/i.test(navigator.userAgent)||location.protocol==="file:"||/^(localhost|127\.)/.test(location.hostname))return;navigator.sendBeacon("https://o2s-hooks.otwoslabs.workers.dev/t",JSON.stringify({d:"nour-flowers",p:location.pathname,r:document.referrer}))}catch(e){}})();</script></body>
+</html>

@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>فيزيو 360 · Physio 360 Degree · علاج طبيعي وتأهيل</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#1B2A5E; --navy-2:#2B3C7A; --green:#23955A; --green-d:#1A7546; --green-s:#E2F3E9;
+  --sky:#EEF2FA; --bg:#F7F9FB; --ink:#16203A; --ink-2:#4A5470; --ink-3:#7D869C; --line:rgba(22,32,58,.11);
+  --card:#fff; --amber:#B7791F; --amber-s:#FBF0DC; --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Manrope",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html[lang=ar] body{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;line-height:1.85}
+html[lang=ar] .en, html[lang=en] .ar{display:none !important}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--green);outline-offset:3px;border-radius:8px}
+.num{font-variant-numeric:tabular-nums lining-nums}
+svg.i{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{max-width:1160px;margin:auto;padding-inline:20px}
+.d{font-family:"Manrope",sans-serif;font-weight:800;letter-spacing:-.025em}
+html[lang=ar] .d{font-family:"Alexandria",sans-serif;font-weight:700;letter-spacing:0}
+.note{background:var(--navy);color:#D9E0F2;font-size:13px;text-align:center;padding:8px 16px}
+header{position:sticky;top:0;z-index:20;background:rgba(247,249,251,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{height:70px;display:flex;align-items:center;gap:22px}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.mark{width:44px;height:44px;flex:none}
+.brand b{display:block;font:800 17px/1.1 "Manrope",sans-serif;letter-spacing:.02em;color:var(--navy);white-space:nowrap}
+.brand small{display:block;color:var(--ink-3);font-size:12.5px;line-height:1.3;white-space:nowrap}
+.links{display:flex;gap:22px;font-size:15px;color:var(--ink-2)}
+.links a:hover{color:var(--green-d)}
+.tools{margin-inline-start:auto;display:flex;align-items:center;gap:8px}
+.seg{display:flex;gap:3px;padding:4px;background:var(--sky);border-radius:999px}
+.seg button{height:36px;padding-inline:14px;border-radius:999px;border:0;background:transparent;font-size:14px;color:var(--ink-2);cursor:pointer;white-space:nowrap}
+.seg button[aria-selected=true]{background:var(--navy);color:#fff;font-weight:600}
+.lang{height:44px;min-width:44px;padding-inline:12px;border:1px solid var(--line);border-radius:999px;background:#fff;font-weight:700;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:0 24px;border-radius:14px;border:0;cursor:pointer;font-weight:700;font-size:16px;transition:transform .2s var(--ease),background .2s}
+.btn:active{transform:scale(.98)}
+.btn.p{background:var(--green);color:#fff}
+.btn.p:hover{background:var(--green-d)}
+.btn.g{background:#fff;border:1.5px solid var(--navy);color:var(--navy)}
+.btn.w{background:#1FA855;color:#fff}
+/* hero */
+.hero{padding:60px 0 70px}
+.hero-g{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--green-d);background:var(--green-s);padding:6px 14px;border-radius:999px}
+.hero h1{font-size:clamp(38px,5.2vw,66px);line-height:1.04;margin:18px 0;color:var(--navy)}
+html[lang=ar] .hero h1{line-height:1.35}
+.hero h1 span.hl{color:var(--green)}
+.lead{font-size:18px;color:var(--ink-2);max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:28px;font-size:14.5px;color:var(--ink-2)}
+.facts span{display:inline-flex;align-items:center;gap:8px}
+.facts svg{color:var(--green)}
+.ring{position:relative;max-width:440px;width:100%;margin-inline:auto;aspect-ratio:1;background:#fff;border:1px solid var(--line);border-radius:36px;padding:24px}
+.ring svg{width:100%;height:100%}
+.ring .cap{position:absolute;inset-inline:24px;bottom:22px;text-align:center;font-size:13.5px;color:var(--ink-3)}
+/* sections */
+.s{padding:76px 0}
+.s-h{max-width:660px;margin-bottom:32px}
+.s-h .t{font-size:14px;font-weight:700;color:var(--green-d);letter-spacing:.06em}
+html[lang=ar] .s-h .t{letter-spacing:0}
+.s h2{font-size:clamp(30px,3.8vw,46px);line-height:1.12;margin:6px 0 12px;color:var(--navy)}
+html[lang=ar] .s h2{line-height:1.4}
+.s-h p{color:var(--ink-2);font-size:17px}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.sv{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;display:flex;flex-direction:column}
+.sv .ic{width:48px;height:48px;border-radius:14px;background:var(--sky);color:var(--navy);display:grid;place-items:center;margin-bottom:16px}
+.sv h3{font-size:18.5px;color:var(--navy);margin-bottom:6px}
+.sv p{font-size:15px;color:var(--ink-2);flex:1}
+.sv button{margin-top:16px;align-self:flex-start;background:none;border:0;color:var(--green-d);font-weight:700;cursor:pointer;display:inline-flex;gap:6px;align-items:center;padding:6px 0;min-height:44px}
+html[dir=rtl] .sv button svg{transform:scaleX(-1)}
+.path{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:p}
+.ps{background:var(--navy);color:#fff;border-radius:22px;padding:24px;position:relative}
+.ps b{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.12);color:#9FE0BC;margin-bottom:14px;font-size:15px}
+.ps h3{font-size:18px;margin-bottom:6px}
+.ps p{font-size:15px;color:#C9D2EA}
+/* booking */
+.bk{background:#fff;border:1px solid var(--line);border-radius:30px;padding:36px;display:grid;grid-template-columns:.8fr 1.2fr;gap:36px}
+.sum{background:var(--sky);border-radius:20px;padding:18px;margin-top:22px;font-size:15px;color:var(--ink-2)}
+.sum div{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px dashed var(--line)}
+.sum div:last-child{border-bottom:0}
+.sum b{color:var(--navy);text-align:end}
+.lbl{display:block;font-size:14px;font-weight:700;margin:16px 0 8px;color:var(--navy)}
+.lbl:first-child{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:8px 15px;border-radius:12px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-size:15px;display:inline-flex;align-items:center;gap:7px}
+.chip[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.day{min-height:62px;border-radius:14px;border:1.5px solid var(--line);background:#fff;cursor:pointer;display:grid;place-items:center;padding:6px 2px;line-height:1.25}
+.day small{display:block;font-size:12px;color:var(--ink-3)}
+.day b{font-size:17px}
+.day[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.day[aria-pressed=true] small{color:#DDF3E6}
+.slots{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+.slot{min-height:44px;border-radius:12px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-size:14px}
+.slot[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.slot:disabled{opacity:.38;cursor:not-allowed;text-decoration:line-through}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.in{width:100%;height:50px;border-radius:14px;border:1.5px solid var(--line);padding-inline:14px;background:#fff;font-size:16px}
+.in:focus{outline:none;border-color:var(--green)}
+.err{color:#B3402F;font-size:14px;min-height:1.6em;margin-top:6px}
+.bk form .btn{width:100%}
+.fine{font-size:13px;color:var(--ink-3);margin-top:10px}
+/* branches */
+.br{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.bc{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px;display:flex;flex-direction:column}
+.bc h3{font-size:20px;color:var(--navy)}
+.bc .ad{color:var(--ink-2);margin:6px 0 14px;flex:1;font-size:15.5px}
+.bc .tbc{color:var(--amber);background:var(--amber-s);border-radius:10px;padding:6px 10px;font-size:13.5px;display:inline-block}
+.bc .row{display:flex;gap:8px;flex-wrap:wrap}
+.bc .btn{min-height:44px;padding:0 16px;font-size:14.5px;border-radius:12px}
+footer{padding:40px 0 60px;color:var(--ink-3);font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+.fab{position:fixed;inset-inline-end:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#1FA855;color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.fab svg{width:26px;height:26px}
+/* panel */
+#dash{padding:36px 0 80px}
+.dh{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px;margin-bottom:22px}
+.dh h1{font-size:32px;color:var(--navy)}
+.dh p{color:var(--ink-3)}
+.pill{display:inline-block;font-size:12.5px;padding:3px 10px;border-radius:999px;background:var(--amber-s);color:var(--amber);white-space:nowrap}
+.bsel{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:18px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px}
+.kpi small{color:var(--ink-3);font-size:13.5px}
+.kpi b{display:block;font:800 30px/1.2 "Manrope",sans-serif;margin-top:4px;color:var(--navy)}
+.dg{display:grid;grid-template-columns:1.3fr 1fr;gap:18px}
+.dc{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px}
+.dc+.dc{margin-top:0}
+.dc h3{font-size:18px;margin-bottom:8px;color:var(--navy);display:flex;justify-content:space-between;gap:10px;align-items:center}
+.ap{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.ap:last-child{border-bottom:0}
+.ap .tm{font-weight:700;color:var(--green-d);font-size:14px}
+.ap b{display:block;font-size:15px}
+.ap small{color:var(--ink-3);font-size:13.5px}
+.st{font-size:12.5px;padding:5px 11px;border-radius:999px;background:var(--sky);white-space:nowrap;border:0;cursor:pointer;min-height:30px}
+.st.in-s{background:var(--amber-s);color:var(--amber)}
+.st.ok{background:var(--green-s);color:var(--green-d)}
+.pk{padding:12px 0;border-bottom:1px solid var(--line)}
+.pk:last-child{border-bottom:0}
+.pk .top{display:flex;justify-content:space-between;gap:10px;font-size:15px}
+.pk small{color:var(--ink-3);font-size:13.5px}
+.bar{height:8px;border-radius:99px;background:var(--sky);margin-top:8px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--green);border-radius:99px}
+.bar i.low{background:var(--amber)}
+.side{display:grid;gap:18px;align-content:start}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--navy);color:#fff;padding:12px 18px;border-radius:14px;font-size:14.5px;max-width:min(92vw,480px);transition:.25s var(--ease);z-index:40;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (max-width:980px){
+  .links{display:none}
+  .hero-g,.bk,.dg{grid-template-columns:minmax(0,1fr)}
+  .svc,.br{grid-template-columns:repeat(2,1fr)}
+  .path{grid-template-columns:repeat(2,1fr)}
+  .kpis{grid-template-columns:repeat(2,1fr)}
+  .ring{max-width:360px}
+}
+@media (max-width:560px){
+  .brand small{display:none}
+  .brand>span:last-child{display:none}
+  .seg button{padding-inline:10px;font-size:13px}
+  .nav{gap:10px}
+  .hero{padding:40px 0 56px}
+  .s{padding:56px 0}
+  .svc,.br,.path{grid-template-columns:minmax(0,1fr)}
+  .bk{padding:20px;border-radius:24px}
+  .slots{grid-template-columns:repeat(3,1fr)}
+  .days{grid-template-columns:repeat(4,1fr)}
+  .two{grid-template-columns:1fr}
+  .ap{grid-template-columns:56px 1fr}
+  .ap .st{grid-column:2;justify-self:start}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none !important;scroll-behavior:auto !important}}
+</style>
+</head>
+<body>
+<div class="note"><span class="ar">تصوّر مقترح من O2S Labs لفيزيو 360. الرسومات توضيحية، والمواعيد والأرقام في لوحة العيادة توضيحية، والمواعيد الحقيقية تتحدد من العيادة.</span><span class="en">A concept by O2S Labs for Physio 360 Degree. Artwork is illustrative; times and figures in the clinic panel are made up, and real hours would come from the clinic.</span></div>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#top">
+   <svg class="mark" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#fff" stroke="rgba(22,32,58,.12)"/><path d="M9 26a13 13 0 0 1 24-11" fill="none" stroke="#23955A" stroke-width="3.2" stroke-linecap="round"/><path d="M35 19a13 13 0 0 1-22 13" fill="none" stroke="#23955A" stroke-width="3.2" stroke-linecap="round" opacity=".55"/><circle cx="24.5" cy="12.5" r="2.6" fill="#1B2A5E"/><path d="M23.5 16l-3 7 4 3-1 6M20.5 23l-4 1M23 18l5 2 2-3" fill="none" stroke="#1B2A5E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+   <span><b>PHYSIO 360 DEGREE</b><small><span class="ar">علاج طبيعي وتأهيل · المعادي · كوربة · الدقي</span><span class="en">Physiotherapy & rehab · Maadi · Korba · Dokki</span></small></span>
+  </a>
+  <nav class="links"><a href="#services"><span class="ar">الخدمات</span><span class="en">Services</span></a><a href="#book"><span class="ar">احجز</span><span class="en">Book</span></a><a href="#branches"><span class="ar">الفروع</span><span class="en">Branches</span></a></nav>
+  <div class="tools">
+   <div class="seg" role="tablist"><button role="tab" aria-selected="true" data-view="site"><span class="ar">الموقع</span><span class="en">Website</span></button><button role="tab" aria-selected="false" data-view="dash"><span class="ar">لوحة العيادة</span><span class="en">Clinic panel</span></button></div>
+   <button class="lang" id="lang" type="button" aria-label="Language">EN</button>
+  </div>
+ </div>
+</header>
+
+<main id="site">
+ <section class="hero" id="top">
+  <div class="wrap hero-g">
+   <div>
+    <span class="kick"><svg class="i" viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg><span class="ar">علاج طبيعي وتأهيل · ٣ فروع وزيارات منزلية</span><span class="en">Physio & rehab · 3 branches + home visits</span></span>
+    <h1 class="d"><span class="ar">افهم ألمك، اختار العلاج الصح، <span class="hl">وارجع تتحرك.</span></span><span class="en">Understand your pain. Choose the right treatment. <span class="hl">Move again.</span></span></h1>
+    <p class="lead"><span class="ar">تقييم في أول جلسة، وخطة علاج على مقاسك، وجلسات في الفرع الأقرب ليك أو في البيت. احجز في دقيقة والطلب يوصل العيادة على واتساب.</span><span class="en">An assessment on day one, a plan built around you, and sessions at your nearest branch or at home. Book in a minute and the request reaches the clinic on WhatsApp.</span></p>
+    <div class="cta"><a class="btn p" href="#book"><span class="ar">احجز جلسة تقييم</span><span class="en">Book an assessment</span></a><a class="btn g" href="#book" id="homeCta"><span class="ar">زيارة منزلية</span><span class="en">Home visit</span></a></div>
+    <div class="facts">
+     <span><svg class="i" viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg><span class="ar">المعادي · كوربة · الدقي</span><span class="en">Maadi · Korba · Dokki</span></span>
+     <span><svg class="i" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1Z"/></svg><span class="ar">جلسات في البيت</span><span class="en">Sessions at home</span></span>
+    </div>
+   </div>
+   <div class="ring" aria-hidden="true">
+    <svg viewBox="0 0 400 400">
+     <circle cx="200" cy="190" r="150" fill="none" stroke="#EEF2FA" stroke-width="26"/>
+     <path d="M200 40a150 150 0 0 1 150 150" fill="none" stroke="#23955A" stroke-width="26" stroke-linecap="round"/>
+     <path d="M350 190a150 150 0 0 1-150 150" fill="none" stroke="#23955A" stroke-width="26" stroke-linecap="round" opacity=".7"/>
+     <path d="M200 340a150 150 0 0 1-150-150" fill="none" stroke="#23955A" stroke-width="26" stroke-linecap="round" opacity=".45"/>
+     <path d="M50 190a150 150 0 0 1 150-150" fill="none" stroke="#23955A" stroke-width="26" stroke-linecap="round" opacity=".22"/>
+     <circle cx="212" cy="112" r="16" fill="#1B2A5E"/>
+     <path d="M206 136l-18 52 28 24-8 54M188 188l-34 10M203 148l38 12 16-26M216 212l36 22 14 38" fill="none" stroke="#1B2A5E" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+     <g font-family="Manrope,sans-serif" font-size="13" font-weight="700" fill="#1B2A5E">
+      <circle cx="306" cy="84" r="16" fill="#fff" stroke="#23955A" stroke-width="3"/><text x="306" y="89" text-anchor="middle">1</text>
+      <circle cx="306" cy="296" r="16" fill="#fff" stroke="#23955A" stroke-width="3"/><text x="306" y="301" text-anchor="middle">2</text>
+      <circle cx="94" cy="296" r="16" fill="#fff" stroke="#23955A" stroke-width="3"/><text x="94" y="301" text-anchor="middle">3</text>
+      <circle cx="94" cy="84" r="16" fill="#fff" stroke="#23955A" stroke-width="3"/><text x="94" y="89" text-anchor="middle">4</text>
+     </g>
+    </svg>
+    <p class="cap"><span class="ar">١ تقييم · ٢ خطة · ٣ جلسات · ٤ رجوع للحركة</span><span class="en">1 Assess · 2 Plan · 3 Sessions · 4 Back to moving</span></p>
+   </div>
+  </div>
+ </section>
+
+ <section class="s" id="services" style="padding-top:20px">
+  <div class="wrap">
+   <div class="s-h"><span class="t"><span class="ar">الخدمات</span><span class="en">SERVICES</span></span><h2 class="d"><span class="ar">من أول تقييم لحد آخر جلسة</span><span class="en">From the first assessment to the last session</span></h2><p><span class="ar">كل خدمة ليها زرار حجز بيختارها في الفورم على طول.</span><span class="en">Every service has a book button that pre-selects it in the form.</span></p></div>
+   <div class="svc" id="svc"></div>
+  </div>
+ </section>
+
+ <section class="s" style="padding-top:0">
+  <div class="wrap">
+   <div class="s-h"><span class="t"><span class="ar">إزاي بنشتغل</span><span class="en">HOW IT WORKS</span></span><h2 class="d"><span class="ar">خطة واضحة، مش جلسات وخلاص</span><span class="en">A clear plan, not just sessions</span></h2></div>
+   <div class="path">
+    <div class="ps"><b class="num">1</b><h3><span class="ar">تقييم</span><span class="en">Assessment</span></h3><p><span class="ar">نفهم الألم جاي منين، والحركة اللي بتوجعك.</span><span class="en">We find where the pain comes from and which movements trigger it.</span></p></div>
+    <div class="ps"><b class="num">2</b><h3><span class="ar">خطة على مقاسك</span><span class="en">Your plan</span></h3><p><span class="ar">عدد الجلسات ونوعها وتمارين البيت.</span><span class="en">Number and type of sessions, plus home exercises.</span></p></div>
+    <div class="ps"><b class="num">3</b><h3><span class="ar">جلسات</span><span class="en">Sessions</span></h3><p><span class="ar">في الفرع أو في البيت، وتقدر تتابع جلساتك اللي فاضلة.</span><span class="en">At a branch or at home, with your remaining sessions tracked.</span></p></div>
+    <div class="ps"><b class="num">4</b><h3><span class="ar">رجوع للحركة</span><span class="en">Back to moving</span></h3><p><span class="ar">رجوع للشغل أو التمرين بأمان، وخطة تمنع الإصابة ترجع.</span><span class="en">A safe return to work or training, with a plan to keep the injury away.</span></p></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="s" id="book" style="padding-top:0">
+  <div class="wrap bk">
+   <div>
+    <div class="s-h" style="margin-bottom:0"><span class="t"><span class="ar">احجز</span><span class="en">BOOK</span></span><h2 class="d"><span class="ar">احجز جلستك في دقيقة</span><span class="en">Book your session in a minute</span></h2><p><span class="ar">اختار الفرع والخدمة والميعاد. الطلب يوصل العيادة على واتساب مكتوب كامل، والعيادة تأكد الميعاد.</span><span class="en">Choose the branch, service and time. The request reaches the clinic on WhatsApp, fully written, and the clinic confirms.</span></p></div>
+    <div class="sum" id="sum"></div>
+   </div>
+   <form id="bookf" novalidate>
+    <span class="lbl"><span class="ar">نوع الزيارة</span><span class="en">Visit type</span></span>
+    <div class="chips" id="vtype">
+     <button type="button" class="chip" aria-pressed="true" data-v="clinic"><span class="ar">في الفرع</span><span class="en">At a branch</span></button>
+     <button type="button" class="chip" aria-pressed="false" data-v="home"><span class="ar">زيارة منزلية</span><span class="en">Home visit</span></button>
+    </div>
+    <div id="branchWrap"><span class="lbl"><span class="ar">الفرع</span><span class="en">Branch</span></span><div class="chips" id="branch"></div></div>
+    <span class="lbl"><span class="ar">الخدمة</span><span class="en">Service</span></span>
+    <div class="chips" id="service"></div>
+    <span class="lbl"><span class="ar">اليوم</span><span class="en">Day</span></span>
+    <div class="days" id="days"></div>
+    <span class="lbl"><span class="ar">الساعة</span><span class="en">Time</span></span>
+    <div class="slots" id="slots"></div>
+    <div class="two" style="margin-top:14px">
+     <div><label class="lbl" for="nm" style="margin-top:0"><span class="ar">الاسم</span><span class="en">Name</span></label><input class="in" id="nm" autocomplete="name"></div>
+     <div><label class="lbl" for="pain" style="margin-top:0"><span class="ar">مكان الألم (اختياري)</span><span class="en">Where it hurts (optional)</span></label><input class="in" id="pain"></div>
+    </div>
+    <div id="areaWrap" hidden><label class="lbl" for="area"><span class="ar">المنطقة للزيارة المنزلية</span><span class="en">Area for the home visit</span></label><input class="in" id="area"></div>
+    <div class="err" id="err" role="alert"></div>
+    <button class="btn w" type="submit"><svg class="i" viewBox="0 0 24 24"><path d="M4 20l1.4-4A8 8 0 1 1 8 18.6Z"/></svg><span class="ar">ابعت الحجز على واتساب</span><span class="en">Send booking on WhatsApp</span></button>
+    <p class="fine"><span class="ar">بيفتح واتساب على رقم العيادة والرسالة مكتوبة. الحجز بيتأكد من العيادة.</span><span class="en">Opens WhatsApp to the clinic's number with the message written. The clinic confirms the booking.</span></p>
+   </form>
+  </div>
+ </section>
+
+ <section class="s" id="branches" style="padding-top:0">
+  <div class="wrap">
+   <div class="s-h"><span class="t"><span class="ar">الفروع</span><span class="en">BRANCHES</span></span><h2 class="d"><span class="ar">أقرب فرع ليك</span><span class="en">Your nearest branch</span></h2></div>
+   <div class="br">
+    <div class="bc"><h3><span class="ar">المعادي</span><span class="en">Maadi</span></h3><p class="ad"><span class="ar">٢٧ شارع سيد داود، جنب مستشفى أندلسية (اللاسلكي)</span><span class="en">27 Sayed Dawood St, next to Andalusia Hospital (Laselki)</span></p><div class="row"><button class="btn p" type="button" data-b="0"><span class="ar">احجز هنا</span><span class="en">Book here</span></button><a class="btn g" href="https://maps.google.com/?q=27+Sayed+Dawood+St+Maadi+Cairo" target="_blank" rel="noopener"><span class="ar">الاتجاهات</span><span class="en">Directions</span></a></div></div>
+    <div class="bc"><h3><span class="ar">كوربة، مصر الجديدة</span><span class="en">Korba, Heliopolis</span></h3><p class="ad"><span class="ar">١١ شارع الثورة، قصاد KFC وبنك CIB</span><span class="en">11 El Thawra St, opposite KFC and CIB</span></p><div class="row"><button class="btn p" type="button" data-b="1"><span class="ar">احجز هنا</span><span class="en">Book here</span></button><a class="btn g" href="https://maps.google.com/?q=11+El+Thawra+St+Korba+Heliopolis+Cairo" target="_blank" rel="noopener"><span class="ar">الاتجاهات</span><span class="en">Directions</span></a></div></div>
+    <div class="bc"><h3><span class="ar">الدقي</span><span class="en">Dokki</span></h3><p class="ad"><span class="tbc"><span class="ar">العنوان يُضاف من العيادة</span><span class="en">Address to be added by the clinic</span></span></p><div class="row"><button class="btn p" type="button" data-b="2"><span class="ar">احجز هنا</span><span class="en">Book here</span></button></div></div>
+   </div>
+   <div class="cta"><a class="btn w" href="https://wa.me/201101401382" target="_blank" rel="noopener"><span class="ar">كلمنا واتساب</span><span class="en">WhatsApp us</span></a><a class="btn g num" href="tel:+201101401382" dir="ltr">011 0140 1382</a></div>
+  </div>
+ </section>
+ <footer><div class="wrap"><span><span class="ar">فيزيو 360 · علاج طبيعي وتأهيل</span><span class="en">Physio 360 Degree · Physiotherapy & rehab</span></span><span><span class="ar">تصوّر من</span><span class="en">Concept by</span> <a href="https://otwoslabs.com" style="text-decoration:underline">O2S Labs</a></span></div></footer>
+ <a class="fab" href="https://wa.me/201101401382" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="i" viewBox="0 0 24 24"><path d="M4 20l1.4-4A8 8 0 1 1 8 18.6Z"/><path d="M9 9.5c.5 2 2 3.5 4 4l1-1 2 1c-.5 1.5-1.5 2-3 1.5A7 7 0 0 1 8.5 11c-.5-1.5 0-2.5 1.5-3l1 2Z"/></svg></a>
+</main>
+
+<main id="dash" hidden>
+ <div class="wrap">
+  <div class="dh"><div><span class="pill"><span class="ar">نسخة توضيحية</span><span class="en">Illustrative</span></span><h1 class="d"><span class="ar">جلسات النهارده</span><span class="en">Today's sessions</span></h1><p id="today"></p></div><a class="btn g" href="#" id="back"><span class="ar">رجوع للموقع</span><span class="en">Back to the site</span></a></div>
+  <div class="bsel chips" id="dbranch"></div>
+  <div class="kpis">
+   <div class="kpi"><small><span class="ar">جلسات النهارده</span><span class="en">Sessions today</span></small><b class="num" id="k1"></b></div>
+   <div class="kpi"><small><span class="ar">لسه جايين</span><span class="en">Still to arrive</span></small><b class="num" id="k2"></b></div>
+   <div class="kpi"><small><span class="ar">زيارات منزلية</span><span class="en">Home visits</span></small><b class="num" id="k3"></b></div>
+   <div class="kpi"><small><span class="ar">باكدجات بتخلص الأسبوع ده</span><span class="en">Packages ending this week</span></small><b class="num">4</b></div>
+  </div>
+  <div class="dg">
+   <div class="dc"><h3><span><span class="ar">المواعيد</span><span class="en">Schedule</span></span><span class="pill"><span class="ar">دوس على الحالة لتغييرها</span><span class="en">Tap a status to move it</span></span></h3><div id="appts"></div></div>
+   <div class="side">
+    <div class="dc"><h3><span class="ar">الجلسات الفاضلة في الباكدج</span><span class="en">Sessions left in packages</span></h3><div id="pkgs"></div></div>
+    <div class="dc"><h3><span class="ar">زيارات منزلية</span><span class="en">Home visits</span></h3><div id="homes"></div></div>
+   </div>
+  </div>
+ </div>
+</main>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const WA = "201101401382";
+const html = document.documentElement;
+const L = () => html.lang;
+const t = (en, ar) => L() === "en" ? en : ar;
+const D_EN = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"], D_AR = ["الأحد","الاثنين","الثلاثاء","الأربعاء","الخميس","الجمعة","السبت"];
+const IC = {
+ assess:'<path d="M9 4h6v3H9zM6 6h3M15 6h3v14H6V6M9 12h6M9 16h4"/>',
+ rehab:'<circle cx="12" cy="5" r="2"/><path d="M12 8v6l-3 6M12 14l3 6M7 11h10"/>',
+ sport:'<circle cx="15" cy="4.5" r="2"/><path d="M13 8l-3 5 4 2-1 6M10 13l-4 1M14 9l4 2 2-2"/>',
+ cup:'<path d="M7 9a5 5 0 0 1 10 0v2H7zM6 11h12M9 15c0 2 1 3 3 3s3-1 3-3"/>',
+ lymph:'<path d="M3 8c3-3 6 3 9 0s6 3 9 0M3 13c3-3 6 3 9 0s6 3 9 0M3 18c3-3 6 3 9 0s6 3 9 0"/>',
+ home:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1Z"/>'
+};
+const SERV = [
+ ["assess","Assessment & treatment plan","تقييم وخطة علاج","Find the source of the pain and agree a plan before any session.","نعرف مصدر الألم ونتفق على خطة قبل أي جلسة."],
+ ["rehab","Full rehabilitation","تأهيل كامل","After surgery, injury or a long break: step by step back to daily life.","بعد عملية أو إصابة أو انقطاع طويل: خطوة بخطوة لحد ما ترجع لحياتك."],
+ ["sport","Sports injuries & return to training","إصابات الملاعب والرجوع للتمرين","Recovery built around your sport, so you return without re-injury.","تأهيل على حسب رياضتك، عشان ترجع من غير ما الإصابة ترجع."],
+ ["cup","Hijama / cupping","حجامة","Cupping sessions as part of your plan or on their own.","جلسات حجامة ضمن خطتك أو لوحدها."],
+ ["lymph","Lymphatic drainage","تصريف ليمفاوي","Lymphatic drainage therapy for swelling and recovery.","جلسات تصريف ليمفاوي للتورم والتعافي."],
+ ["home","Home visits","زيارات منزلية","When getting to the clinic is hard, the session comes to you.","لما الوصول للعيادة يبقى صعب، الجلسة تجيلك البيت."]
+];
+const BR = [["Maadi","المعادي"],["Korba","كوربة"],["Dokki","الدقي"]];
+const SL = [12,13,14,15,16,17,18,19,20,21,22,23];
+const TAKEN = {0:[3,7],1:[0,5,9],2:[2,8],3:[4,6,10],4:[1,7],5:[0,3,4],6:[5,9]};
+const dates = [...Array(7)].map((_, i) => { const d = new Date(); d.setHours(0,0,0,0); d.setDate(d.getDate() + i); return d; });
+let vtype = "clinic", br = 0, sv = 0, day = new Date().getHours() >= 22 ? 1 : 0, slot = -1;
+const hr = h => L() === "en" ? (h === 12 ? "12 PM" : (h > 12 ? h - 12 : h) + (h >= 12 ? " PM" : " AM")) : (h > 12 ? h - 12 : h) + (h >= 12 ? " م" : " ص");
+function renderServ(){
+  document.getElementById("svc").innerHTML = SERV.map((s, i) => `<article class="sv"><div class="ic"><svg class="i" viewBox="0 0 24 24">${IC[s[0]]}</svg></div><h3>${t(s[1], s[2])}</h3><p>${t(s[3], s[4])}</p><button type="button" data-s="${i}">${t("Book this","احجز الخدمة دي")}<svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>`).join("");
+}
+function renderForm(){
+  document.getElementById("branch").innerHTML = BR.map((b, i) => `<button type="button" class="chip" aria-pressed="${i === br}" data-i="${i}">${t(b[0], b[1])}</button>`).join("");
+  document.getElementById("service").innerHTML = SERV.filter(s => s[0] !== "home").map((s, i) => `<button type="button" class="chip" aria-pressed="${i === sv}" data-i="${i}">${t(s[1], s[2])}</button>`).join("");
+  document.getElementById("days").innerHTML = dates.map((d, i) => `<button type="button" class="day" aria-pressed="${i === day}" data-i="${i}"><span><small>${i === 0 ? t("Today","النهارده") : i === 1 ? t("Tomorrow","بكرة") : (L() === "en" ? D_EN : D_AR)[d.getDay()]}</small><b class="num">${d.getDate()}</b></span></button>`).join("");
+  const taken = TAKEN[(day + br) % 7] || [], now = new Date().getHours();
+  document.getElementById("slots").innerHTML = SL.map((h, i) => `<button type="button" class="slot num" aria-pressed="${i === slot}" data-i="${i}" ${taken.includes(i) || (day === 0 && h <= now) ? "disabled" : ""}>${hr(h)}</button>`).join("");
+  document.getElementById("branchWrap").hidden = vtype === "home";
+  document.getElementById("areaWrap").hidden = vtype !== "home";
+  document.querySelectorAll("#vtype .chip").forEach(c => c.setAttribute("aria-pressed", c.dataset.v === vtype));
+  const d = dates[day];
+  document.getElementById("sum").innerHTML = [
+    [t("Where","فين"), vtype === "home" ? t("Home visit","زيارة منزلية") : t(BR[br][0] + " branch","فرع " + BR[br][1])],
+    [t("Service","الخدمة"), t(SERV.filter(s => s[0] !== "home")[sv][1], SERV.filter(s => s[0] !== "home")[sv][2])],
+    [t("When","إمتى"), `${(L() === "en" ? D_EN : D_AR)[d.getDay()]} ${d.getDate()}/${d.getMonth() + 1}${slot >= 0 ? " · " + hr(SL[slot]) : ""}`]
+  ].map(r => `<div><span>${r[0]}</span><b>${r[1]}</b></div>`).join("");
+}
+const pick = (id, fn) => document.getElementById(id).addEventListener("click", e => { const b = e.target.closest("[data-i]"); if (!b || b.disabled) return; fn(+b.dataset.i); renderForm(); });
+pick("branch", i => { br = i; slot = -1; });
+pick("service", i => { sv = i; });
+pick("days", i => { day = i; slot = -1; });
+pick("slots", i => { slot = i; });
+document.getElementById("vtype").addEventListener("click", e => { const b = e.target.closest(".chip"); if (!b) return; vtype = b.dataset.v; renderForm(); });
+document.getElementById("svc").addEventListener("click", e => {
+  const b = e.target.closest("button[data-s]"); if (!b) return;
+  const s = SERV[+b.dataset.s];
+  if (s[0] === "home") vtype = "home"; else { sv = SERV.filter(x => x[0] !== "home").indexOf(s); }
+  renderForm(); document.getElementById("book").scrollIntoView({behavior:"smooth"});
+});
+document.querySelectorAll("#branches [data-b]").forEach(b => b.addEventListener("click", () => { vtype = "clinic"; br = +b.dataset.b; slot = -1; renderForm(); document.getElementById("book").scrollIntoView({behavior:"smooth"}); }));
+document.getElementById("homeCta").addEventListener("click", () => { vtype = "home"; renderForm(); });
+document.getElementById("bookf").addEventListener("submit", e => {
+  e.preventDefault();
+  const err = document.getElementById("err");
+  const nm = document.getElementById("nm").value.trim(), pain = document.getElementById("pain").value.trim(), area = document.getElementById("area").value.trim();
+  if (slot < 0) { err.textContent = t("Pick a time first.","اختار الساعة الأول."); return; }
+  if (!nm) { err.textContent = t("Add your name.","اكتب اسمك."); return; }
+  if (vtype === "home" && !area) { err.textContent = t("Add your area for the home visit.","اكتب منطقتك للزيارة المنزلية."); return; }
+  err.textContent = "";
+  const d = dates[day], s = SERV.filter(x => x[0] !== "home")[sv];
+  const msg = L() === "en"
+    ? `Hi Physio 360, I'm ${nm}. I'd like to book: ${s[1]}, ${vtype === "home" ? `home visit in ${area}` : `${BR[br][0]} branch`}, ${D_EN[d.getDay()]} ${d.getDate()}/${d.getMonth() + 1} at ${hr(SL[slot])}.${pain ? ` Pain: ${pain}.` : ""} Can you confirm?`
+    : `أهلاً فيزيو 360، أنا ${nm}. حابب أحجز: ${s[2]}، ${vtype === "home" ? `زيارة منزلية في ${area}` : `فرع ${BR[br][1]}`}، يوم ${D_AR[d.getDay()]} ${d.getDate()}/${d.getMonth() + 1} الساعة ${hr(SL[slot])}.${pain ? ` مكان الألم: ${pain}.` : ""} ممكن تأكدوا الميعاد؟`;
+  window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+});
+/* panel */
+const ST = [["Booked","محجوز",""],["In session","في الجلسة","in-s"],["Done","خلص","ok"]];
+const APPTS = [
+ [0,14,"Patient A · knee rehab","مريض أ · تأهيل ركبة","Session 6 of 10","جلسة ٦ من ١٠",2],
+ [0,15,"Patient B · assessment","مريض ب · تقييم","First visit","أول زيارة",2],
+ [0,17,"Patient C · lower back","مريض ج · أسفل الظهر","Session 3 of 8","جلسة ٣ من ٨",1],
+ [0,18,"Patient D · hijama","مريض د · حجامة","Single session","جلسة واحدة",0],
+ [0,20,"Patient E · ACL, return to football","مريض هـ · رباط صليبي، رجوع للكورة","Session 12 of 16","جلسة ١٢ من ١٦",0],
+ [1,13,"Patient F · shoulder","مريض و · كتف","Session 2 of 8","جلسة ٢ من ٨",2],
+ [1,16,"Patient G · lymphatic drainage","مريض ز · تصريف ليمفاوي","Session 4 of 6","جلسة ٤ من ٦",1],
+ [1,19,"Patient H · assessment","مريض ح · تقييم","First visit","أول زيارة",0],
+ [2,15,"Patient I · neck pain","مريض ط · رقبة","Session 5 of 8","جلسة ٥ من ٨",2],
+ [2,18,"Patient J · post-op hip","مريض ي · بعد عملية حوض","Session 9 of 20","جلسة ٩ من ٢٠",0]
+];
+const PKGS = [["Patient E","مريض هـ",12,16],["Patient G","مريض ز",4,6],["Patient I","مريض ط",5,8],["Patient A","مريض أ",6,10]];
+const HOMES = [["Zahraa El Maadi · 5 PM","زهراء المعادي · ٥ م","Post-op knee, session 3","ركبة بعد عملية، جلسة ٣"],["Nasr City · 7 PM","مدينة نصر · ٧ م","Elderly mobility, session 1","حركة لكبار السن، جلسة ١"],["Heliopolis · 9 PM","مصر الجديدة · ٩ م","Lower back, session 4","أسفل الظهر، جلسة ٤"]];
+let dbr = -1;
+function renderDash(){
+  document.getElementById("dbranch").innerHTML = [[t("All branches","كل الفروع"), -1], ...BR.map((b, i) => [t(b[0], b[1]), i])].map(b => `<button type="button" class="chip" aria-pressed="${b[1] === dbr}" data-i="${b[1]}">${b[0]}</button>`).join("");
+  const list = APPTS.map((a, i) => [a, i]).filter(x => dbr < 0 || x[0][0] === dbr).sort((x, y) => x[0][1] - y[0][1]);
+  document.getElementById("appts").innerHTML = list.map(([a, i]) => `<div class="ap"><span class="tm num">${hr(a[1])}</span><div><b>${t(a[2], a[3])}</b><small>${t(BR[a[0]][0], BR[a[0]][1])} · ${t(a[4], a[5])}</small></div><button type="button" class="st ${ST[a[6]][2]}" data-i="${i}">${t(ST[a[6]][0], ST[a[6]][1])}</button></div>`).join("");
+  document.getElementById("k1").textContent = list.length;
+  document.getElementById("k2").textContent = list.filter(x => x[0][6] === 0).length;
+  document.getElementById("k3").textContent = HOMES.length;
+  document.getElementById("pkgs").innerHTML = PKGS.map(p => { const left = p[3] - p[2]; return `<div class="pk"><div class="top"><b>${t(p[0], p[1])}</b><small class="num">${t(left + " of " + p[3] + " left", "فاضل " + left + " من " + p[3])}</small></div><div class="bar"><i class="${left <= 2 ? "low" : ""}" style="width:${p[2] / p[3] * 100}%"></i></div></div>`; }).join("");
+  document.getElementById("homes").innerHTML = HOMES.map(h => `<div class="pk"><div class="top"><b>${t(h[0], h[1])}</b></div><small>${t(h[2], h[3])}</small></div>`).join("");
+}
+document.getElementById("dbranch").addEventListener("click", e => { const b = e.target.closest("[data-i]"); if (!b) return; dbr = +b.dataset.i; renderDash(); });
+const toastEl = document.getElementById("toast"); let tt;
+function toast(m){ toastEl.textContent = m; toastEl.classList.add("on"); clearTimeout(tt); tt = setTimeout(() => toastEl.classList.remove("on"), 3200); }
+document.getElementById("appts").addEventListener("click", e => {
+  const b = e.target.closest(".st"); if (!b) return;
+  const a = APPTS[+b.dataset.i]; if (a[6] >= 2) return;
+  a[6]++; renderDash();
+  if (a[6] === 2) toast(t("In the real system, the session is deducted from the package and the patient gets a WhatsApp reminder for the next one.","في النسخة الحقيقية، الجلسة بتتخصم من الباكدج والمريض بيوصله تذكير واتساب بالجلسة الجاية."));
+});
+function show(v){
+  document.querySelectorAll(".seg button").forEach(x => x.setAttribute("aria-selected", x.dataset.view === v));
+  document.getElementById("site").hidden = v !== "site";
+  document.getElementById("dash").hidden = v !== "dash";
+  window.scrollTo({top:0});
+}
+document.querySelectorAll(".seg button").forEach(b => b.addEventListener("click", () => show(b.dataset.view)));
+document.getElementById("back").addEventListener("click", e => { e.preventDefault(); show("site"); });
+document.getElementById("lang").addEventListener("click", () => {
+  const en = L() !== "en";
+  html.lang = en ? "en" : "ar"; html.dir = en ? "ltr" : "rtl";
+  document.title = en ? "Physio 360 Degree · Physiotherapy & rehab" : "فيزيو 360 · Physio 360 Degree · علاج طبيعي وتأهيل";
+  refresh();
+});
+function refresh(){
+  document.getElementById("lang").textContent = L() === "en" ? "ع" : "EN";
+  document.getElementById("nm").placeholder = t("Your name","اسمك");
+  document.getElementById("pain").placeholder = t("e.g. knee, lower back","مثلاً: الركبة، أسفل الظهر");
+  document.getElementById("area").placeholder = t("e.g. New Maadi","مثلاً: المعادي الجديدة");
+  document.getElementById("today").textContent = new Date().toLocaleDateString(L() === "en" ? "en-GB" : "ar-EG", {weekday:"long", day:"numeric", month:"long"});
+  renderServ(); renderForm(); renderDash();
+}
+refresh();
+</script>
+<!-- o2s-beacon --><script>(function(){try{if(/[?&]team=1/.test(location.search))localStorage.setItem("o2s_team","1");if(localStorage.getItem("o2s_team")||navigator.webdriver||/Headless/i.test(navigator.userAgent)||location.protocol==="file:"||/^(localhost|127\.)/.test(location.hostname))return;navigator.sendBeacon("https://o2s-hooks.otwoslabs.workers.dev/t",JSON.stringify({d:"physio-360-degree",p:location.pathname,r:document.referrer}))}catch(e){}})();</script></body>
+</html>
