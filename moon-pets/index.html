@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moon Pets · عيادة بيطرية · المعادي الجديدة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&family=Lalezar&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#0F2A33; --night-2:#163B47; --teal:#1F6E7E; --cyan:#4FC3D6; --cyan-soft:#DDF3F6;
+  --cream:#FBF6EC; --sand:#F1E6D0; --moon:#F4E7C3; --card:#fff; --ink:#0F2A33; --ink-2:#3D5660; --ink-3:#6C8189;
+  --line:rgba(15,42,51,.11); --coral:#E9785A; --ok:#2E8B57; --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Inter",system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html[lang=ar] body{font-family:"Tajawal",system-ui,sans-serif;line-height:1.8;font-size:17px}
+html[lang=ar] .en, html[lang=en] .ar{display:none !important}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:8px}
+bdi{unicode-bidi:isolate}
+.num{font-variant-numeric:tabular-nums}
+svg.i{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{max-width:1160px;margin:auto;padding-inline:20px}
+.d{font-family:"Fraunces",serif;font-weight:700;letter-spacing:-.02em}
+html[lang=ar] .d{font-family:"Lalezar",sans-serif;font-weight:400;letter-spacing:0}
+.note{background:#08191F;color:#BFE3E9;font-size:13px;text-align:center;padding:8px 16px}
+header{position:sticky;top:0;z-index:20;background:rgba(15,42,51,.94);backdrop-filter:blur(10px);color:#fff}
+.nav{height:68px;display:flex;align-items:center;gap:22px}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.badge{width:42px;height:42px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff8e1,var(--moon) 55%,#d9c48f);position:relative;flex:none;box-shadow:0 0 0 2px var(--cyan)}
+.badge::before,.badge::after{content:"";position:absolute;border-radius:50%;background:rgba(160,135,80,.35)}
+.badge::before{width:9px;height:9px;top:10px;inset-inline-start:22px}
+.badge::after{width:6px;height:6px;top:24px;inset-inline-start:12px}
+.brand b{display:block;font-size:16px;line-height:1.2;letter-spacing:.02em;white-space:nowrap}
+.brand small{display:block;color:#9CC9D2;font-size:12.5px;line-height:1.3;white-space:nowrap}
+.links{display:flex;gap:22px;font-size:15px;color:#CFE6EA}
+.links a:hover{color:#fff}
+.tools{margin-inline-start:auto;display:flex;align-items:center;gap:8px}
+.seg{display:flex;gap:3px;padding:4px;background:rgba(255,255,255,.08);border-radius:999px}
+.seg button{height:36px;padding-inline:14px;border-radius:999px;border:0;background:transparent;font-size:14px;color:#CFE6EA;cursor:pointer;white-space:nowrap}
+.seg button[aria-selected=true]{background:var(--cyan);color:var(--night);font-weight:600}
+.lang{height:44px;min-width:44px;padding-inline:12px;border:1px solid rgba(255,255,255,.25);border-radius:999px;background:transparent;color:#fff;font-weight:600;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding-inline:24px;border-radius:999px;border:0;font-size:15.5px;font-weight:600;cursor:pointer;transition:background-color .15s var(--ease),transform .12s var(--ease)}
+.btn:active{transform:scale(.98)}
+.btn-moon{background:var(--moon);color:var(--night)}.btn-moon:hover{background:#fff3d4}
+.btn-cy{background:var(--teal);color:#fff}.btn-cy:hover{background:#185c69}
+.btn-ghost{background:transparent;border:1.5px solid rgba(255,255,255,.4);color:#fff}
+.btn-line{background:transparent;border:1.5px solid var(--ink);color:var(--ink)}
+/* hero */
+.hero{background:radial-gradient(ellipse at 80% 0%,var(--night-2),var(--night) 60%);color:#fff;padding:60px 0 80px;position:relative;overflow:hidden}
+.stars{position:absolute;inset:0;background-image:radial-gradient(1.5px 1.5px at 12% 22%,#fff8 50%,transparent),radial-gradient(1px 1px at 30% 70%,#fff6 50%,transparent),radial-gradient(1.5px 1.5px at 55% 15%,#fff7 50%,transparent),radial-gradient(1px 1px at 72% 55%,#fff5 50%,transparent),radial-gradient(1.5px 1.5px at 90% 30%,#fff8 50%,transparent),radial-gradient(1px 1px at 45% 88%,#fff5 50%,transparent);pointer-events:none}
+.hero-g{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;position:relative}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--cyan);font-weight:600}
+.hero h1{font-size:clamp(40px,5.6vw,72px);line-height:1.04;margin:16px 0 18px}
+html[lang=ar] .hero h1{line-height:1.25;font-size:clamp(44px,6vw,80px)}
+.hero h1 span.m{color:var(--moon)}
+.lead{font-size:18px;color:#CFE6EA;max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:28px;font-size:14.5px;color:#BFE3E9}
+.facts span{display:inline-flex;align-items:center;gap:8px}
+.moonart{position:relative;aspect-ratio:1;max-width:400px;width:100%;margin-inline:auto}
+.moonart .orb{position:absolute;inset:8%;border-radius:50%;background:radial-gradient(circle at 32% 30%,#fffbe9,var(--moon) 50%,#cdb77f 100%);box-shadow:0 0 80px rgba(244,231,195,.25)}
+.moonart .c{position:absolute;border-radius:50%;background:rgba(150,125,70,.22)}
+.moonart .pets{position:absolute;inset-inline:0;bottom:6%;display:flex;justify-content:center;gap:4%}
+.moonart .pets svg{width:30%;height:auto;fill:var(--night);stroke:none}
+/* services */
+.s{padding:76px 0}
+.s-h{max-width:640px;margin-bottom:32px}
+.s-h .t{font-size:14px;font-weight:600;color:var(--teal)}
+.s h2{font-size:clamp(30px,3.8vw,46px);line-height:1.1;margin:6px 0 12px}
+html[lang=ar] .s h2{line-height:1.35}
+.s-h p{color:var(--ink-2);font-size:17px}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.sv{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px}
+.sv .ic{width:48px;height:48px;border-radius:50%;background:var(--cyan-soft);color:var(--teal);display:grid;place-items:center;margin-bottom:16px}
+.sv h3{font-size:18.5px;margin-bottom:6px}
+.sv p{font-size:15px;color:var(--ink-2)}
+.animals{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.animals span{background:var(--sand);padding:8px 16px;border-radius:999px;font-size:15px}
+/* booking */
+.bk{background:var(--night);color:#fff;border-radius:32px;padding:40px;display:grid;grid-template-columns:.9fr 1.1fr;gap:36px}
+.bk h2{color:#fff}
+.bk .s-h p{color:#BFE3E9}
+.bk .t{color:var(--cyan)}
+.steps{display:grid;gap:14px;margin-top:10px}
+.steps div{display:flex;gap:12px;align-items:center;color:#CFE6EA;font-size:15.5px}
+.steps b{width:32px;height:32px;border-radius:50%;background:rgba(79,195,214,.18);color:var(--cyan);display:grid;place-items:center;flex:none;font-size:14px}
+form.f{background:var(--card);color:var(--ink);border-radius:24px;padding:24px}
+.lbl{display:block;font-size:14px;font-weight:600;margin:14px 0 8px}
+.lbl:first-child{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:8px 15px;border-radius:999px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-size:15px;display:inline-flex;align-items:center;gap:6px}
+.chip[aria-pressed=true]{background:var(--night);border-color:var(--night);color:#fff}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.day{min-height:62px;border-radius:14px;border:1.5px solid var(--line);background:#fff;cursor:pointer;display:grid;place-items:center;padding:6px 2px;line-height:1.25}
+.day small{display:block;font-size:12px;color:var(--ink-3)}
+.day b{font-size:17px}
+.day[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+.day[aria-pressed=true] small{color:#d4f0f4}
+.times{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.time{min-height:44px;border-radius:12px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-size:14.5px}
+.time[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+.time:disabled{opacity:.4;text-decoration:line-through;cursor:not-allowed}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+input.in{width:100%;height:50px;border-radius:14px;border:1.5px solid var(--line);padding-inline:14px;background:#fff;font-size:16px}
+input.in:focus{outline:none;border-color:var(--teal)}
+.err{color:#C2412B;font-size:14px;min-height:1.6em;margin-top:6px}
+form.f .btn{width:100%}
+.fine{font-size:13px;color:var(--ink-3);margin-top:10px}
+/* shop */
+.shop{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.it{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;display:flex;flex-direction:column}
+.it .pic{height:120px;border-radius:16px;background:var(--sand);display:grid;place-items:center;margin-bottom:16px;color:var(--teal)}
+.it .pic svg{width:56px;height:56px;stroke-width:1.4}
+.it h3{font-size:18px}
+.it p{font-size:15px;color:var(--ink-2);margin:4px 0 14px;flex:1}
+.it .row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.price{font-size:14px;color:var(--ink-3)}
+.add{height:42px;padding-inline:16px;border-radius:999px;border:1.5px solid var(--ink);background:#fff;cursor:pointer;font-size:14.5px;font-weight:600;white-space:nowrap}
+.add[aria-pressed=true]{background:var(--ink);color:#fff}
+.cart{margin-top:18px;background:var(--sand);border-radius:20px;padding:16px 20px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.cart b{font-size:16px}
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.vc{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px}
+.addr{font-size:18px;font-weight:600;margin:6px 0 14px}
+.r{display:flex;gap:10px;align-items:flex-start;color:var(--ink-2);margin-top:10px;font-size:15.5px}
+.r svg{margin-top:4px;color:var(--teal)}
+.map{border-radius:24px;background:repeating-linear-gradient(0deg,transparent 0 40px,rgba(15,42,51,.05) 40px 41px),repeating-linear-gradient(90deg,transparent 0 40px,rgba(15,42,51,.05) 40px 41px),var(--cyan-soft);min-height:280px;position:relative;overflow:hidden;border:1px solid var(--line)}
+.map .road{position:absolute;background:#fff;border:1px solid var(--line)}
+.map .pin{position:absolute;inset-inline-start:42%;top:36%;background:var(--night);color:#fff;border-radius:14px;padding:8px 12px;font-size:13.5px;font-weight:600;white-space:nowrap}
+.map .pin::after{content:"";position:absolute;bottom:-7px;inset-inline-start:16px;border:7px solid transparent;border-top-color:var(--night);border-bottom:0}
+.map .lm{position:absolute;background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 10px;font-size:12.5px;color:var(--ink-2);white-space:nowrap}
+footer{padding:40px 0 60px;color:var(--ink-3);font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+.fab{position:fixed;inset-inline-end:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#1FA855;color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.fab svg{width:26px;height:26px}
+/* panel */
+#dash{padding:36px 0 80px}
+.dh{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px;margin-bottom:22px}
+.dh h1{font-size:32px}
+.dh p{color:var(--ink-3)}
+.pill{display:inline-block;font-size:12.5px;padding:3px 10px;border-radius:999px;background:var(--cyan-soft);color:var(--teal);white-space:nowrap}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:18px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px}
+.kpi small{color:var(--ink-3);font-size:13.5px}
+.kpi b{display:block;font:700 30px/1.2 "Fraunces",serif;margin-top:4px}
+.dg{display:grid;grid-template-columns:1.3fr 1fr;gap:18px}
+.dc{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px}
+.dc h3{font-size:18px;margin-bottom:8px}
+.ap{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.ap:last-child{border-bottom:0}
+.ap .tm{font-weight:700;color:var(--teal)}
+.ap b{display:block;font-size:15px}
+.ap small{color:var(--ink-3);font-size:13.5px}
+.st{font-size:12.5px;padding:3px 10px;border-radius:999px;background:var(--sand);white-space:nowrap}
+.st.ok{background:#E2F3E9;color:var(--ok)}
+.rm{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.rm:last-child{border-bottom:0}
+.rm b{display:block;font-size:15px}
+.rm small{color:var(--ink-3);font-size:13.5px}
+.rm button{margin-inline-start:auto;height:38px;padding-inline:14px;border-radius:999px;border:1.5px solid var(--ink);background:#fff;cursor:pointer;font-size:13.5px;white-space:nowrap}
+.rm button:disabled{border-color:var(--line);color:var(--ink-3);cursor:default}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--night);color:#fff;padding:12px 18px;border-radius:14px;font-size:14.5px;max-width:min(92vw,480px);transition:.25s var(--ease);z-index:40;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (max-width:980px){
+  .links{display:none}
+  .hero-g,.bk,.visit,.dg{grid-template-columns:minmax(0,1fr)}
+  .svc{grid-template-columns:repeat(2,1fr)}
+  .shop{grid-template-columns:1fr 1fr}
+  .kpis{grid-template-columns:repeat(2,1fr)}
+  .moonart{max-width:300px}
+}
+@media (max-width:560px){
+  .brand small{display:none}
+  .brand>span:last-child{display:none}
+  .seg button{padding-inline:10px;font-size:13px}
+  .nav{gap:10px}
+  .hero{padding:40px 0 56px}
+  .s{padding:56px 0}
+  .svc,.shop{grid-template-columns:1fr}
+  .bk{padding:22px;border-radius:24px}
+  form.f{padding:18px}
+  .times{grid-template-columns:repeat(3,1fr)}
+  .days{grid-template-columns:repeat(4,1fr)}
+  .day b{font-size:15px}
+  .two{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none !important;scroll-behavior:auto !important}}
+</style>
+</head>
+<body>
+<div class="note"><span class="ar">تصوّر مقترح من O2S Labs لعيادة Moon Pets. المواعيد والأرقام والأسماء في الصفحة توضيحية، والأسعار تُضاف من العيادة.</span><span class="en">A concept by O2S Labs for Moon Pets Veterinary Clinic. Times, figures and names are illustrative; prices would come from the clinic.</span></div>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#top"><span class="badge" aria-hidden="true"></span><span><b>MOON PETS</b><small><span class="ar">عيادة بيطرية · المعادي الجديدة</span><span class="en">Veterinary clinic · New Maadi</span></small></span></a>
+  <nav class="links" aria-label="Sections">
+   <a href="#care"><span class="ar">الخدمات</span><span class="en">Care</span></a>
+   <a href="#book"><span class="ar">احجز</span><span class="en">Book</span></a>
+   <a href="#shop"><span class="ar">مستلزمات</span><span class="en">Supplies</span></a>
+   <a href="#visit"><span class="ar">العنوان</span><span class="en">Visit</span></a>
+  </nav>
+  <div class="tools">
+   <div class="seg" role="tablist"><button role="tab" aria-selected="true" data-view="site"><span class="ar">الموقع</span><span class="en">Website</span></button><button role="tab" aria-selected="false" data-view="dash"><span class="ar">لوحة العيادة</span><span class="en">Clinic panel</span></button></div>
+   <button class="lang" id="lang" type="button" aria-label="Switch language">EN</button>
+  </div>
+ </div>
+</header>
+
+<main id="site">
+ <section class="hero" id="top">
+  <div class="stars"></div>
+  <div class="wrap hero-g">
+   <div>
+    <span class="kick"><svg class="i" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span class="ar">مفتوحين لحد ١١ بالليل</span><span class="en">Open until 11 pm</span></span>
+    <h1 class="d"><span class="ar">صحة أليفك <span class="m">في إيد أمينة</span>، في قلب المعادي الجديدة</span><span class="en">Your pet's health, <span class="m">in caring hands</span> in New Maadi</span></h1>
+    <p class="lead"><span class="ar">كشف، تطعيمات، تحاليل كاملة، ومستلزمات القطط والكلاب والطيور. احجز ميعادك في دقيقة، والتأكيد بيوصلك على واتساب.</span><span class="en">Check-ups, vaccinations, full lab work, and supplies for cats, dogs and birds. Book in a minute and get your confirmation on WhatsApp.</span></p>
+    <div class="cta">
+     <a class="btn btn-moon" href="#book"><span class="ar">احجز كشف</span><span class="en">Book a visit</span></a>
+     <a class="btn btn-ghost" href="https://wa.me/201010550969" target="_blank" rel="noopener"><span class="ar">كلمنا واتساب</span><span class="en">WhatsApp us</span></a>
+    </div>
+    <div class="facts">
+     <span><svg class="i" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span class="ar">ش ٢٧٧ من ش ٢٦٣، اللاسلكي</span><span class="en">St 277 off St 263, Laselki</span></span>
+     <span><svg class="i" viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><bdi class="num">010 10550969</bdi></span>
+    </div>
+   </div>
+   <div class="moonart" aria-hidden="true">
+    <div class="orb"></div>
+    <span class="c" style="width:16%;height:16%;top:22%;inset-inline-start:24%"></span>
+    <span class="c" style="width:10%;height:10%;top:30%;inset-inline-start:60%"></span>
+    <span class="c" style="width:7%;height:7%;top:50%;inset-inline-start:40%"></span>
+    <div class="pets">
+     <svg viewBox="0 0 100 110"><path d="M20 108c-4-30 2-52 16-62l-6-34 18 20c4-1 8-1 12 0l18-20-6 34c14 10 20 32 16 62z"/></svg>
+     <svg viewBox="0 0 100 110"><path d="M18 108c-2-28 6-46 18-56-8-6-16-20-14-34 10 2 18 10 22 18 4-1 8-1 12 0 4-8 12-16 22-18 2 14-6 28-14 34 12 10 20 28 18 56z"/></svg>
+     <svg viewBox="0 0 100 110"><path d="M34 108l6-24c-12-6-18-20-16-34 2-16 14-28 30-28 10 0 18 6 22 14l14 4-12 6c2 14-4 30-18 38l4 24z"/></svg>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section class="s" id="care">
+  <div class="wrap">
+   <div class="s-h"><span class="t"><span class="ar">رعاية كاملة تحت سقف واحد</span><span class="en">Complete care under one roof</span></span><h2 class="d"><span class="ar">من أول كشف لحد متابعة العلاج</span><span class="en">From the first check-up to follow-up care</span></h2><p><span class="ar">عيادة نضيفة ومعقمة، ومتابعة لكل حالة كأنها أمانة.</span><span class="en">A clean, sterilised clinic, and every case treated as a responsibility.</span></p></div>
+   <div class="svc">
+    <div class="sv"><div class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 12 0V4a2 2 0 0 0-2-2h-1"/><path d="M8 15v1a6 6 0 0 0 12 0v-4"/><circle cx="20" cy="10" r="2"/></svg></div><h3><span class="ar">كشف ومتابعة</span><span class="en">Check-ups</span></h3><p><span class="ar">كشف شامل وخطة علاج واضحة ومتابعة بعدها.</span><span class="en">A full exam, a clear treatment plan and follow-up.</span></p></div>
+    <div class="sv"><div class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M18 2l4 4M17 7l3-3M19 9l-8.7 8.7a2 2 0 0 1-2.8 0l-1.2-1.2a2 2 0 0 1 0-2.8L15 5M9 11l4 4M5 19l-3 3M14 4l6 6"/></svg></div><h3><span class="ar">تطعيمات</span><span class="en">Vaccinations</span></h3><p><span class="ar">جدول تطعيمات مناسب لكلبك أو قطتك، وتذكير بالجرعة الجاية.</span><span class="en">The right schedule for your dog or cat, with a reminder for the next dose.</span></p></div>
+    <div class="sv"><div class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6L4.5 19a1.5 1.5 0 0 0 1.3 2h12.4a1.5 1.5 0 0 0 1.3-2L14 9V3M7 15h10"/></svg></div><h3><span class="ar">تحاليل كاملة</span><span class="en">Lab tests</span></h3><p><span class="ar">صورة دم كاملة ووظائف كبد وكلى للقطط والكلاب.</span><span class="en">Complete blood count, liver and kidney function for cats and dogs.</span></p></div>
+    <div class="sv"><div class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M16 7h.01M3.4 18H12a8 8 0 0 0 8-8V7a4 4 0 0 0-7.3-2.3L2 20"/><path d="M20 7l2 .5-2 .5M10 18v3M14 17.8V21M7 18a6 6 0 0 0 3.8-10.6"/></svg></div><h3><span class="ar">طيور وحيوانات صغيرة</span><span class="en">Birds &amp; small pets</span></h3><p><span class="ar">رعاية الطيور والأرانب والهامستر، وأكلهم ومستلزماتهم.</span><span class="en">Care for birds, rabbits and hamsters, plus their food and supplies.</span></p></div>
+   </div>
+   <div class="animals"><span class="ar">قطط</span><span class="en">Cats</span><span class="ar">كلاب</span><span class="en">Dogs</span><span class="ar">طيور</span><span class="en">Birds</span><span class="ar">أرانب</span><span class="en">Rabbits</span><span class="ar">هامستر</span><span class="en">Hamsters</span></div>
+  </div>
+ </section>
+
+ <section class="s" id="book" style="padding-top:0">
+  <div class="wrap">
+   <div class="bk">
+    <div class="s-h" style="margin:0">
+     <span class="t"><span class="ar">حجز أونلاين</span><span class="en">Online booking</span></span>
+     <h2 class="d"><span class="ar">احجز ميعادك في دقيقة</span><span class="en">Book your visit in a minute</span></h2>
+     <p><span class="ar">اختار أليفك والخدمة والميعاد، والطلب يوصل للعيادة على واتساب جاهز تأكده.</span><span class="en">Pick your pet, the service and a time. The request lands on the clinic's WhatsApp, ready to confirm.</span></p>
+     <div class="steps">
+      <div><b>1</b><span class="ar">اختار أليفك والخدمة</span><span class="en">Choose pet and service</span></div>
+      <div><b>2</b><span class="ar">اختار اليوم والساعة</span><span class="en">Pick a day and time</span></div>
+      <div><b>3</b><span class="ar">ابعت على واتساب والعيادة تأكد</span><span class="en">Send on WhatsApp, the clinic confirms</span></div>
+     </div>
+    </div>
+    <form class="f" id="bookf" novalidate>
+     <span class="lbl"><span class="ar">أليفك</span><span class="en">Your pet</span></span>
+     <div class="chips" id="pet">
+      <button type="button" class="chip" aria-pressed="true" data-en="cat" data-ar="قطة"><span class="ar">قطة</span><span class="en">Cat</span></button><button type="button" class="chip" aria-pressed="false" data-en="dog" data-ar="كلب"><span class="ar">كلب</span><span class="en">Dog</span></button><button type="button" class="chip" aria-pressed="false" data-en="bird" data-ar="طائر"><span class="ar">طائر</span><span class="en">Bird</span></button><button type="button" class="chip" aria-pressed="false" data-en="rabbit / hamster" data-ar="أرنب / هامستر"><span class="ar">أرنب / هامستر</span><span class="en">Rabbit / hamster</span></button>
+     </div>
+     <span class="lbl"><span class="ar">الخدمة</span><span class="en">Service</span></span>
+     <div class="chips" id="svc">
+      <button type="button" class="chip" aria-pressed="true" data-en="a check-up" data-ar="كشف"><span class="ar">كشف</span><span class="en">Check-up</span></button><button type="button" class="chip" aria-pressed="false" data-en="a vaccination" data-ar="تطعيم"><span class="ar">تطعيم</span><span class="en">Vaccination</span></button><button type="button" class="chip" aria-pressed="false" data-en="lab tests" data-ar="تحاليل"><span class="ar">تحاليل</span><span class="en">Lab tests</span></button><button type="button" class="chip" aria-pressed="false" data-en="a follow-up" data-ar="متابعة"><span class="ar">متابعة</span><span class="en">Follow-up</span></button>
+     </div>
+     <span class="lbl"><span class="ar">اليوم</span><span class="en">Day</span></span>
+     <div class="days" id="days"></div>
+     <span class="lbl"><span class="ar">الساعة</span><span class="en">Time</span></span>
+     <div class="times" id="times"></div>
+     <div class="two" style="margin-top:14px">
+      <div><label class="lbl" for="owner" style="margin-top:0"><span class="ar">اسمك</span><span class="en">Your name</span></label><input class="in" id="owner" autocomplete="name"></div>
+      <div><label class="lbl" for="pname" style="margin-top:0"><span class="ar">اسم أليفك</span><span class="en">Pet's name</span></label><input class="in" id="pname"></div>
+     </div>
+     <p class="err" id="err" role="alert"></p>
+     <button class="btn btn-cy" type="submit"><svg class="i" viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/></svg><span class="ar">ابعت الحجز على واتساب</span><span class="en">Send booking on WhatsApp</span></button>
+     <p class="fine"><span class="ar">بيفتح واتساب برسالة جاهزة لرقم العيادة 01010550969.</span><span class="en">Opens WhatsApp with a ready message to the clinic, 01010550969.</span></p>
+    </form>
+   </div>
+  </div>
+ </section>
+
+ <section class="s" id="shop" style="padding-top:0">
+  <div class="wrap">
+   <div class="s-h"><span class="t"><span class="ar">ركن المستلزمات</span><span class="en">Supplies corner</span></span><h2 class="d"><span class="ar">كل اللي أليفك محتاجه، اطلبه من هنا</span><span class="en">What your pet needs, ordered from here</span></h2><p><span class="ar">علّم على اللي محتاجه وابعت الطلب على واتساب، والعيادة ترد بالمتاح والسعر.</span><span class="en">Tick what you need and send the list on WhatsApp; the clinic replies with availability and price.</span></p></div>
+   <div class="shop" id="items">
+    <div class="it"><div class="pic"><svg class="i" viewBox="0 0 24 24"><path d="M6 3h12l1 5v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V8z"/><path d="M5 8h14M10 12h4"/></svg></div><h3><span class="ar">دراي فود علاجي</span><span class="en">Therapeutic dry food</span></h3><p><span class="ar">أنواع علاجية للقطط والكلاب حسب توصية الدكتور.</span><span class="en">Prescription diets for cats and dogs, as the vet recommends.</span></p><div class="row"><span class="price"><span class="ar">السعر حسب النوع</span><span class="en">Price by type</span></span><button type="button" class="add" aria-pressed="false" data-en="therapeutic dry food" data-ar="دراي فود علاجي"><span class="ar">أضف</span><span class="en">Add</span></button></div></div>
+    <div class="it"><div class="pic"><svg class="i" viewBox="0 0 24 24"><path d="M16 7h.01M3.4 18H12a8 8 0 0 0 8-8V7a4 4 0 0 0-7.3-2.3L2 20"/><path d="M20 7l2 .5-2 .5"/></svg></div><h3><span class="ar">أكل وحبوب الطيور</span><span class="en">Bird food &amp; seeds</span></h3><p><span class="ar">خلطات حبوب وأكل لطيورك، من البادجي للكوكاتيل.</span><span class="en">Seed mixes and food for your birds, from budgies to cockatiels.</span></p><div class="row"><span class="price"><span class="ar">السعر حسب النوع</span><span class="en">Price by type</span></span><button type="button" class="add" aria-pressed="false" data-en="bird food and seeds" data-ar="أكل وحبوب طيور"><span class="ar">أضف</span><span class="en">Add</span></button></div></div>
+    <div class="it"><div class="pic"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M8 12h8M12 8v8"/></svg></div><h3><span class="ar">إكسسوارات وعناية</span><span class="en">Accessories &amp; grooming</span></h3><p><span class="ar">أطواق وألعاب ومستلزمات نظافة وراحة لأليفك.</span><span class="en">Collars, toys and everyday comfort and grooming items.</span></p><div class="row"><span class="price"><span class="ar">السعر حسب النوع</span><span class="en">Price by type</span></span><button type="button" class="add" aria-pressed="false" data-en="accessories" data-ar="إكسسوارات"><span class="ar">أضف</span><span class="en">Add</span></button></div></div>
+   </div>
+   <div class="cart"><b id="cartTxt"></b><button class="btn btn-cy" type="button" id="order" style="height:46px"><span class="ar">ابعت الطلب على واتساب</span><span class="en">Send order on WhatsApp</span></button></div>
+  </div>
+ </section>
+
+ <section class="s" id="visit" style="padding-top:0">
+  <div class="wrap visit">
+   <div class="vc">
+    <span class="t" style="font-size:14px;font-weight:600;color:var(--teal)"><span class="ar">زورنا</span><span class="en">Visit us</span></span>
+    <p class="addr"><span class="ar">ش ٢٧٧ من ش ٢٦٣، بجوار جيم H2O والبنك الوطني الكويتي، اللاسلكي، المعادي الجديدة</span><span class="en">St 277 off St 263, next to H2O Gym and NBK, Laselki, New Maadi</span></p>
+    <div class="r"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span class="ar">مفتوحين لحد ١١ مساءً</span><span class="en">Open until 11 pm</span></div>
+    <div class="r"><svg class="i" viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><bdi class="num">010 10550969</bdi></div>
+    <div class="cta" style="margin-top:20px"><a class="btn btn-cy" href="https://wa.me/201010550969" target="_blank" rel="noopener"><span class="ar">واتساب</span><span class="en">WhatsApp</span></a><a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&query=Moon+Pets+Veterinary+clinic+New+Maadi" target="_blank" rel="noopener"><span class="ar">الاتجاهات</span><span class="en">Directions</span></a></div>
+   </div>
+   <div class="map" aria-hidden="true">
+    <div class="road" style="left:-5%;right:-5%;top:55%;height:22px"></div>
+    <div class="road" style="top:-5%;bottom:-5%;left:34%;width:18px"></div>
+    <div class="pin">MOON PETS</div>
+    <div class="lm" style="inset-inline-start:8%;top:66%">H2O Gym</div>
+    <div class="lm" style="inset-inline-start:60%;top:68%">NBK</div>
+   </div>
+  </div>
+ </section>
+</main>
+
+<main id="dash" hidden>
+ <div class="wrap">
+  <div class="dh"><div><h1 class="d"><span class="ar">لوحة العيادة</span><span class="en">Clinic panel</span></h1><p id="today"></p></div><span class="pill"><span class="ar">بيانات توضيحية</span><span class="en">Illustrative data</span></span></div>
+  <div class="kpis">
+   <div class="kpi"><small><span class="ar">مواعيد النهارده</span><span class="en">Today's visits</span></small><b class="num">14</b></div>
+   <div class="kpi"><small><span class="ar">حجوزات من الموقع</span><span class="en">Website bookings</span></small><b class="num">6</b></div>
+   <div class="kpi"><small><span class="ar">تطعيمات مستحقة الأسبوع ده</span><span class="en">Vaccines due this week</span></small><b class="num">11</b></div>
+   <div class="kpi"><small><span class="ar">طلبات مستلزمات</span><span class="en">Supply orders</span></small><b class="num">4</b></div>
+  </div>
+  <div class="dg">
+   <div class="dc"><h3><span class="ar">جدول النهارده</span><span class="en">Today's schedule</span></h3><div id="appts"></div></div>
+   <div class="dc"><h3><span class="ar">تذكير بالتطعيمات</span><span class="en">Vaccine reminders</span></h3><div id="rems"></div></div>
+  </div>
+ </div>
+</main>
+
+<footer><div class="wrap"><span>© Moon Pets Veterinary Clinic</span><span><span class="ar">تصوّر من</span><span class="en">Concept by</span> <a href="https://otwoslabs.com" target="_blank" rel="noopener"><b>O2S Labs</b></a></span></div></footer>
+<a class="fab" href="https://wa.me/201010550969" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="i" viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5"/></svg></a>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const WA = "201010550969";
+const html = document.documentElement;
+const L = () => html.lang;
+const t = (en, ar) => L() === "en" ? en : ar;
+const D_EN = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"], D_AR = ["الأحد","الاثنين","الثلاثاء","الأربعاء","الخميس","الجمعة","السبت"];
+const SLOTS = [12,13,15,16,18,19,20,21];
+const BUSY = {0:[13,19],1:[12,16,20],2:[15],3:[18,21],4:[12,13],5:[19],6:[16]};
+const dates = [...Array(7)].map((_, i) => { const d = new Date(); d.setHours(0,0,0,0); d.setDate(d.getDate() + i); return d; });
+let day = 0, slot = -1;
+const fmtH = h => L() === "en" ? `${h > 12 ? h - 12 : h}${h >= 12 ? "pm" : "am"}` : `${h > 12 ? h - 12 : h}${h >= 12 ? " م" : " ص"}`;
+function renderDays(){
+  document.getElementById("days").innerHTML = dates.map((d, i) =>
+    `<button type="button" class="day" aria-pressed="${i === day}" data-i="${i}"><span><small>${i === 0 ? t("Today","النهارده") : (L() === "en" ? D_EN : D_AR)[d.getDay()]}</small><b class="num">${d.getDate()}</b></span></button>`).join("");
+}
+function renderSlots(){
+  const busy = BUSY[day] || [];
+  const now = new Date();
+  document.getElementById("times").innerHTML = SLOTS.map((h, i) => {
+    const past = day === 0 && h <= now.getHours();
+    return `<button type="button" class="time num" aria-pressed="${i === slot}" data-i="${i}" ${busy.includes(h) || past ? "disabled" : ""}>${fmtH(h)}</button>`;
+  }).join("");
+}
+document.getElementById("days").addEventListener("click", e => { const b = e.target.closest(".day"); if (!b) return; day = +b.dataset.i; slot = -1; renderDays(); renderSlots(); });
+document.getElementById("times").addEventListener("click", e => { const b = e.target.closest(".time"); if (!b || b.disabled) return; slot = +b.dataset.i; renderSlots(); });
+document.querySelectorAll(".chips").forEach(g => g.addEventListener("click", e => {
+  const c = e.target.closest(".chip"); if (!c) return;
+  g.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x === c));
+}));
+document.getElementById("bookf").addEventListener("submit", e => {
+  e.preventDefault();
+  const err = document.getElementById("err");
+  const ow = document.getElementById("owner").value.trim(), pn = document.getElementById("pname").value.trim();
+  if (slot < 0) { err.textContent = t("Pick a time first.","اختار الساعة الأول."); return; }
+  if (!ow) { err.textContent = t("Add your name.","اكتب اسمك."); return; }
+  err.textContent = "";
+  const p = document.querySelector("#pet .chip[aria-pressed=true]"), s = document.querySelector("#svc .chip[aria-pressed=true]");
+  const d = dates[day], h = SLOTS[slot];
+  const msg = L() === "en"
+    ? `Hi Moon Pets, I'm ${ow}. I'd like to book ${s.dataset.en} for my ${p.dataset.en}${pn ? " " + pn : ""} on ${D_EN[d.getDay()]} ${d.getDate()}/${d.getMonth() + 1} at ${fmtH(h)}.`
+    : `أهلاً Moon Pets، أنا ${ow}. حابب أحجز ${s.dataset.ar} لـ${p.dataset.ar}${pn ? " (" + pn + ")" : ""} يوم ${D_AR[d.getDay()]} ${d.getDate()}/${d.getMonth() + 1} الساعة ${fmtH(h)}.`;
+  window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+});
+/* supplies */
+function cartList(){ return [...document.querySelectorAll(".add[aria-pressed=true]")]; }
+function renderCart(){
+  const n = cartList().length;
+  document.getElementById("cartTxt").textContent = n ? t(`${n} item${n > 1 ? "s" : ""} in your list`, `${n} ${n > 1 ? "أصناف" : "صنف"} في طلبك`) : t("Your list is empty","طلبك لسه فاضي");
+}
+document.getElementById("items").addEventListener("click", e => {
+  const b = e.target.closest(".add"); if (!b) return;
+  const on = b.getAttribute("aria-pressed") !== "true";
+  b.setAttribute("aria-pressed", on);
+  b.innerHTML = on ? `<span class="ar">في الطلب ✓</span><span class="en">Added ✓</span>` : `<span class="ar">أضف</span><span class="en">Add</span>`;
+  renderCart();
+});
+document.getElementById("order").addEventListener("click", () => {
+  const items = cartList();
+  if (!items.length) { toast(t("Add at least one item first.","أضف صنف واحد على الأقل.")); return; }
+  const msg = L() === "en"
+    ? `Hi Moon Pets, I'd like to order: ${items.map(b => b.dataset.en).join(", ")}. What's available and the price?`
+    : `أهلاً Moon Pets، حابب أطلب: ${items.map(b => b.dataset.ar).join("، ")}. إيه المتاح والسعر؟`;
+  window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+});
+/* panel */
+const APPTS = [["12:00","Luna","لونا","Cat · vaccination","قطة · تطعيم",1],["13:30","Rocky","روكي","Dog · check-up","كلب · كشف",1],["15:00","Kiwi","كيوي","Bird · check-up","طائر · كشف",0],["16:00","Simba","سيمبا","Cat · lab tests","قطة · تحاليل",0],["18:30","Bunny","باني","Rabbit · follow-up","أرنب · متابعة",0]];
+const REMS = [["Mishmish","مشمش","Cat · rabies booster · due Sat","قطة · جرعة السعار · السبت"],["Max","ماكس","Dog · annual combo · due Mon","كلب · التطعيم السنوي · الاثنين"],["Lulu","لولو","Cat · 2nd kitten dose · due Tue","قطة · الجرعة التانية · الثلاثاء"]];
+function renderDash(){
+  document.getElementById("appts").innerHTML = APPTS.map(a => `<div class="ap"><span class="tm num">${a[0]}</span><div><b>${t(a[1], a[2])}</b><small>${t(a[3], a[4])}</small></div><span class="st ${a[5] ? "ok" : ""}">${a[5] ? t("Arrived","وصل") : t("Booked","محجوز")}</span></div>`).join("");
+  document.getElementById("rems").innerHTML = REMS.map(r => `<div class="rm"><div><b>${t(r[0], r[1])}</b><small>${t(r[2], r[3])}</small></div><button type="button">${t("Remind","ابعت تذكير")}</button></div>`).join("");
+}
+const toastEl = document.getElementById("toast"); let tt;
+function toast(m){ toastEl.textContent = m; toastEl.classList.add("on"); clearTimeout(tt); tt = setTimeout(() => toastEl.classList.remove("on"), 2800); }
+document.getElementById("rems").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b || b.disabled) return;
+  b.disabled = true; b.textContent = t("Sent ✓","اتبعت ✓");
+  toast(t("In the real system, the owner gets a WhatsApp reminder with a link to book the dose.","في النسخة الحقيقية، صاحب الأليف بيوصله تذكير على واتساب بلينك يحجز الجرعة."));
+});
+document.querySelectorAll(".seg button").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll(".seg button").forEach(x => x.setAttribute("aria-selected", x === b));
+  document.getElementById("site").hidden = b.dataset.view !== "site";
+  document.getElementById("dash").hidden = b.dataset.view !== "dash";
+  window.scrollTo({top:0});
+}));
+document.getElementById("lang").addEventListener("click", () => {
+  const en = L() !== "en";
+  html.lang = en ? "en" : "ar"; html.dir = en ? "ltr" : "rtl";
+  document.title = en ? "Moon Pets · Veterinary clinic · New Maadi" : "Moon Pets · عيادة بيطرية · المعادي الجديدة";
+  refresh();
+});
+function refresh(){
+  document.getElementById("lang").textContent = L() === "en" ? "ع" : "EN";
+  document.getElementById("owner").placeholder = t("Your name","اسمك");
+  document.getElementById("pname").placeholder = t("Optional","اختياري");
+  document.getElementById("today").textContent = new Date().toLocaleDateString(L() === "en" ? "en-GB" : "ar-EG", {weekday:"long", day:"numeric", month:"long"});
+  renderDays(); renderSlots(); renderCart(); renderDash();
+}
+refresh();
+</script>
+</body>
+</html>

@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المركز الألماني للغات · Deutsches Sprachzentrum · وسط البلد</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800&family=Inter:wght@400;500;600&family=Readex+Pro:wght@500;600;700&family=Noto+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#121A10; --ink-2:#3E4A3A; --ink-3:#6B7666; --paper:#F7F8F2; --card:#fff; --line:rgba(18,26,16,.11);
+  --lime:#A8D83C; --lime-2:#C9EB7A; --lime-soft:#EEF7D8; --lime-ink:#4C6B0E; --forest:#1E2B17;
+  --gold:#E2B33C; --red:#C8452E; --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Inter",system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html[lang=ar] body{font-family:"Noto Sans Arabic",system-ui,sans-serif;line-height:1.85}
+html[lang=ar] .en, html[lang=en] .ar{display:none !important}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--lime-ink);outline-offset:3px;border-radius:8px}
+bdi{unicode-bidi:isolate}
+.num{font-variant-numeric:tabular-nums}
+svg.i{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{max-width:1160px;margin:auto;padding-inline:20px}
+.d{font-family:"Archivo",sans-serif;font-weight:800;letter-spacing:-.03em}
+html[lang=ar] .d{font-family:"Readex Pro",sans-serif;font-weight:700;letter-spacing:0}
+.note{background:var(--forest);color:#DCE8C8;font-size:13px;text-align:center;padding:8px 16px}
+header{position:sticky;top:0;z-index:20;background:rgba(247,248,242,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{height:68px;display:flex;align-items:center;gap:22px}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.mark{width:42px;height:42px;border-radius:50%;background:var(--lime);display:grid;place-items:center;flex:none}
+.mark span{width:20px;height:20px;border:2px solid #fff;display:grid;place-items:center;color:#fff;font:800 12px/1 "Archivo",sans-serif}
+.brand b{display:block;font-size:15px;line-height:1.2;white-space:nowrap}
+.brand small{display:block;color:var(--ink-3);font-size:12px;line-height:1.3;white-space:nowrap}
+.links{display:flex;gap:22px;font-size:15px;color:var(--ink-2)}
+.links a:hover{color:var(--ink)}
+.tools{margin-inline-start:auto;display:flex;align-items:center;gap:8px}
+.seg{display:flex;gap:3px;padding:4px;background:var(--lime-soft);border-radius:999px}
+.seg button{height:36px;padding-inline:14px;border-radius:999px;border:0;background:transparent;font-size:14px;color:var(--ink-2);cursor:pointer;white-space:nowrap}
+.seg button[aria-selected=true]{background:var(--ink);color:#fff}
+.lang{height:44px;min-width:44px;padding-inline:12px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-weight:600;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding-inline:24px;border-radius:999px;border:0;font-size:15.5px;font-weight:600;cursor:pointer;transition:background-color .15s var(--ease),transform .12s var(--ease)}
+.btn:active{transform:scale(.98)}
+.btn-ink{background:var(--ink);color:#fff}.btn-ink:hover{background:#000}
+.btn-lime{background:var(--lime);color:var(--ink)}.btn-lime:hover{background:var(--lime-2)}
+.btn-line{background:transparent;border:1.5px solid var(--ink);color:var(--ink)}
+/* hero */
+.hero{padding:56px 0 40px}
+.hero-g{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;color:var(--lime-ink);background:var(--lime-soft);padding:6px 12px;border-radius:999px}
+.hero h1{font-size:clamp(38px,5.4vw,70px);line-height:1.02;margin:18px 0 18px}
+html[lang=ar] .hero h1{line-height:1.3}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--lime) 62%);padding-inline:4px}
+.lead{font-size:18px;color:var(--ink-2);max-width:34em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px;font-size:14.5px;color:var(--ink-2)}
+.facts span{display:inline-flex;align-items:center;gap:8px}
+/* ladder visual */
+.ladder{background:var(--forest);border-radius:28px;padding:28px;color:#fff;position:relative;overflow:hidden}
+.ladder h3{font-size:14px;font-weight:600;color:var(--lime-2);margin-bottom:18px}
+.rung{display:grid;grid-template-columns:64px 1fr;gap:14px;align-items:center;padding:12px 0;border-top:1px solid rgba(255,255,255,.12)}
+.rung:first-of-type{border-top:0}
+.lv{height:44px;border-radius:12px;background:rgba(255,255,255,.08);display:grid;place-items:center;font:800 19px/1 "Archivo",sans-serif;color:#fff}
+.rung.on .lv{background:var(--lime);color:var(--ink)}
+.rung b{display:block;font-size:15.5px}
+.rung small{display:block;color:#B9C6AE;font-size:13.5px;line-height:1.5}
+.bar{height:6px;border-radius:9px;background:rgba(255,255,255,.12);margin-top:8px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--lime);border-radius:9px}
+/* sections */
+.s{padding:72px 0}
+.s-h{max-width:640px;margin-bottom:34px}
+.s-h .t{font-size:13.5px;font-weight:600;color:var(--lime-ink)}
+.s h2{font-size:clamp(28px,3.6vw,44px);line-height:1.1;margin:8px 0 12px}
+html[lang=ar] .s h2{line-height:1.35}
+.s-h p{color:var(--ink-2);font-size:17px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px}
+.card .ic{width:46px;height:46px;border-radius:14px;background:var(--lime-soft);color:var(--lime-ink);display:grid;place-items:center;margin-bottom:16px}
+.card h3{font-size:19px;margin-bottom:6px}
+.card p{color:var(--ink-2);font-size:15.5px}
+.card ul{list-style:none;margin-top:14px;display:grid;gap:8px;font-size:15px;color:var(--ink-2)}
+.card li{display:flex;gap:8px;align-items:flex-start}
+.card li svg{color:var(--lime-ink);margin-top:3px;width:17px;height:17px}
+/* sprachcafe band */
+.cafe{background:var(--lime);border-radius:28px;padding:36px;display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center}
+.cafe h2{margin:6px 0 10px}
+.cafe p{color:#2D3A16;font-size:16.5px}
+.slots{display:grid;gap:12px}
+.slot{background:rgba(255,255,255,.55);border-radius:18px;padding:16px 18px;display:flex;align-items:center;gap:14px}
+.slot b{display:block;font-size:16px}
+.slot small{display:block;color:#3B4A20;font-size:14px}
+.slot .tag{margin-inline-start:auto;background:var(--ink);color:#fff;font-size:12.5px;padding:4px 10px;border-radius:999px;white-space:nowrap}
+/* placement + booking */
+.book-g{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px}
+.panel h3{font-size:20px;margin-bottom:4px}
+.panel .sub{color:var(--ink-3);font-size:14.5px;margin-bottom:18px}
+.q{font-weight:600;font-size:16.5px;margin-bottom:12px;min-height:3.2em}
+.opts{display:grid;gap:10px}
+.opt{text-align:start;min-height:50px;padding:12px 16px;border-radius:14px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-size:15.5px;transition:border-color .15s}
+.opt:hover{border-color:var(--ink)}
+.prog{display:flex;gap:6px;margin-bottom:16px}
+.prog i{flex:1;height:5px;border-radius:9px;background:var(--lime-soft)}
+.prog i.on{background:var(--lime-ink)}
+.result{display:none;text-align:center;padding:8px 0}
+.result.on{display:block}
+.result .big{font:800 64px/1 "Archivo",sans-serif;color:var(--ink);background:var(--lime);width:120px;height:120px;border-radius:30px;display:grid;place-items:center;margin:8px auto 14px}
+.result p{color:var(--ink-2);margin-bottom:16px}
+.lbl{display:block;font-size:14px;font-weight:600;margin:16px 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-size:15px}
+.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+input.f{width:100%;height:50px;border-radius:14px;border:1.5px solid var(--line);padding-inline:16px;background:#fff;font-size:16px}
+input.f:focus{outline:none;border-color:var(--ink)}
+.err{color:var(--red);font-size:14px;min-height:1.6em;margin-top:8px}
+.panel .btn{width:100%;margin-top:6px}
+.fine{font-size:13px;color:var(--ink-3);margin-top:10px}
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.addr{font-size:18px;font-weight:600;margin:6px 0 14px}
+.row{display:flex;gap:10px;align-items:flex-start;color:var(--ink-2);margin-top:10px;font-size:15.5px}
+.row svg{margin-top:4px;color:var(--lime-ink)}
+.map{border-radius:24px;background:repeating-linear-gradient(0deg,transparent 0 38px,rgba(18,26,16,.05) 38px 39px),repeating-linear-gradient(90deg,transparent 0 38px,rgba(18,26,16,.05) 38px 39px),var(--lime-soft);min-height:280px;position:relative;overflow:hidden;border:1px solid var(--line)}
+.map .road{position:absolute;background:#fff;border:1px solid var(--line)}
+.map .pin{position:absolute;inset-inline-start:46%;top:40%;background:var(--ink);color:#fff;border-radius:14px;padding:8px 12px;font-size:13.5px;font-weight:600;white-space:nowrap}
+.map .pin::after{content:"";position:absolute;bottom:-7px;inset-inline-start:16px;border:7px solid transparent;border-top-color:var(--ink);border-bottom:0}
+.map .metro{position:absolute;inset-inline-start:12%;bottom:16%;display:flex;align-items:center;gap:6px;font-size:13px;font-weight:600;background:#fff;padding:6px 10px;border-radius:999px;border:1px solid var(--line)}
+.map .metro i{width:18px;height:18px;border-radius:50%;background:var(--red);color:#fff;font:700 11px/18px "Archivo";text-align:center;font-style:normal}
+footer{padding:40px 0 60px;border-top:1px solid var(--line);color:var(--ink-3);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+.fab{position:fixed;inset-inline-end:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#1FA855;color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.fab svg{width:26px;height:26px}
+/* dashboard */
+#dash{padding:36px 0 80px}
+.dh{display:flex;flex-wrap:wrap;align-items:end;gap:12px;justify-content:space-between;margin-bottom:22px}
+.dh h1{font-size:30px}
+.dh p{color:var(--ink-3)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:18px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px}
+.kpi small{color:var(--ink-3);font-size:13.5px}
+.kpi b{display:block;font:800 30px/1.2 "Archivo",sans-serif;margin-top:4px}
+.dg{display:grid;grid-template-columns:1.4fr 1fr;gap:18px}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th{font-weight:600;color:var(--ink-3);text-align:start;padding:10px 8px;border-bottom:1px solid var(--line);font-size:13px}
+td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
+.fill{display:flex;align-items:center;gap:8px}
+.fill .bar{background:var(--lime-soft);margin:0;flex:1;min-width:60px}
+.fill .bar i{background:var(--lime-ink)}
+.pill{display:inline-block;font-size:12.5px;padding:3px 10px;border-radius:999px;background:var(--lime-soft);color:var(--lime-ink);white-space:nowrap}
+.pill.full{background:#FBE4DF;color:var(--red)}
+.lead-i{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.lead-i:last-child{border-bottom:0}
+.av{width:38px;height:38px;border-radius:50%;background:var(--lime-soft);display:grid;place-items:center;font-weight:700;color:var(--lime-ink);flex:none}
+.lead-i b{display:block;font-size:15px}
+.lead-i small{color:var(--ink-3);font-size:13px}
+.lead-i button{margin-inline-start:auto;height:38px;padding-inline:14px;border-radius:999px;border:1.5px solid var(--ink);background:#fff;cursor:pointer;font-size:13.5px;white-space:nowrap}
+.lead-i button:disabled{border-color:var(--line);color:var(--ink-3);cursor:default}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--ink);color:#fff;padding:12px 18px;border-radius:14px;font-size:14.5px;max-width:min(92vw,480px);transition:.25s var(--ease);z-index:40;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (max-width:980px){
+  .links{display:none}
+  .hero-g,.cafe,.book-g,.visit,.dg{grid-template-columns:minmax(0,1fr)}
+  .grid3{grid-template-columns:1fr}
+  .kpis{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:560px){
+  .brand small{display:none}
+  .brand>span:last-child{display:none}
+  .brand b{font-size:14px}
+  .seg button{padding-inline:10px;font-size:13px}
+  .nav{gap:10px}
+  .hero{padding-top:36px}
+  .s{padding:52px 0}
+  .cafe{padding:24px}
+  .ladder{padding:22px}
+  .panel{padding:20px}
+  .tbl{overflow-x:auto}
+  .fill .bar{display:none}
+  .mark{width:36px;height:36px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none !important;scroll-behavior:auto !important}}
+</style>
+</head>
+<body>
+<div class="note"><span class="ar">تصوّر مقترح من O2S Labs للمركز الألماني للغات. المواعيد والأرقام والأسماء في الصفحة توضيحية.</span><span class="en">A concept by O2S Labs for Deutsches Sprachzentrum. Dates, figures and names on this page are illustrative.</span></div>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#top"><span class="mark" aria-hidden="true"><span>D</span></span><span><b><span class="ar">المركز الألماني للغات</span><span class="en">Deutsches Sprachzentrum</span></b><small><span class="ar">Deutsches Sprachzentrum · وسط البلد</span><span class="en">German language centre · Downtown Cairo</span></small></span></a>
+  <nav class="links" aria-label="Sections">
+   <a href="#levels"><span class="ar">المستويات</span><span class="en">Levels</span></a>
+   <a href="#cafe">Sprachcafé</a>
+   <a href="#test"><span class="ar">حدد مستواك</span><span class="en">Placement</span></a>
+   <a href="#visit"><span class="ar">العنوان</span><span class="en">Visit</span></a>
+  </nav>
+  <div class="tools">
+   <div class="seg" role="tablist"><button role="tab" aria-selected="true" data-view="site"><span class="ar">الموقع</span><span class="en">Website</span></button><button role="tab" aria-selected="false" data-view="dash"><span class="ar">لوحة التسجيل</span><span class="en">Admissions</span></button></div>
+   <button class="lang" id="lang" type="button" aria-label="Switch language">EN</button>
+  </div>
+ </div>
+</header>
+
+<main id="site">
+ <section class="hero" id="top">
+  <div class="wrap hero-g">
+   <div>
+    <span class="kick"><svg class="i" viewBox="0 0 24 24"><path d="M4 19V5l8 4 8-4v14l-8 4-8-4z"/></svg><span class="ar">حضوري في وسط البلد · أو أونلاين لايف</span><span class="en">In person Downtown · or live online</span></span>
+    <h1 class="d"><span class="ar">ابدأ الألماني صح، <em>من A1</em> لحد ما تعدّي امتحانك</span><span class="en">Learn German right, <em>from A1</em> to the exam you need</span></h1>
+    <p class="lead"><span class="ar">اعرف مستواك في دقيقتين، اختار الدفعة المناسبة لمواعيدك، واحجز مكانك على واتساب. كل ده من غير ما تستنى رد على كومنت.</span><span class="en">Find your level in two minutes, pick the batch that fits your schedule and reserve your seat on WhatsApp, without waiting for a reply to a comment.</span></p>
+    <div class="cta">
+     <a class="btn btn-ink" href="#test"><span class="ar">حدد مستواك</span><span class="en">Find my level</span></a>
+     <a class="btn btn-line" href="#book"><span class="ar">احجز مكانك</span><span class="en">Reserve a seat</span></a>
+    </div>
+    <div class="facts">
+     <span><svg class="i" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span class="ar">١٠ ش د. حندوسة، قصر النيل</span><span class="en">10 Dr. Handosaa St, Qasr El Nil</span></span>
+     <span><svg class="i" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="12" rx="3"/><path d="M8 7V5h8v2M3 12h18"/></svg><span class="ar">أقرب مترو: السيدة زينب</span><span class="en">Nearest metro: Sayeda Zeinab</span></span>
+    </div>
+   </div>
+   <div class="ladder" aria-label="Level path">
+    <h3><span class="ar">مسار المستويات</span><span class="en">Your level path</span></h3>
+    <div class="rung on"><span class="lv">A1</span><div><b><span class="ar">البداية</span><span class="en">Starter</span></b><small><span class="ar">الحروف والنطق وأول جمل في الحياة اليومية</span><span class="en">Sounds, basics and your first everyday sentences</span></small><div class="bar"><i style="width:100%"></i></div></div></div>
+    <div class="rung on"><span class="lv">A2</span><div><b><span class="ar">الأساس</span><span class="en">Elementary</span></b><small><span class="ar">تتكلم عن نفسك وشغلك وتفهم مواقف بسيطة</span><span class="en">Talk about yourself and handle simple situations</span></small><div class="bar"><i style="width:72%"></i></div></div></div>
+    <div class="rung"><span class="lv">B1</span><div><b><span class="ar">الاستقلال</span><span class="en">Independent</span></b><small><span class="ar">مستوى السفر والدراسة والشغل في أغلب الحالات</span><span class="en">The level most travel, study and work routes ask for</span></small><div class="bar"><i style="width:0"></i></div></div></div>
+    <div class="rung"><span class="lv">B2</span><div><b><span class="ar">الطلاقة</span><span class="en">Upper-intermediate</span></b><small><span class="ar">نقاش وكتابة بثقة، وتحضير للامتحان</span><span class="en">Confident discussion and writing, plus exam prep</span></small><div class="bar"><i style="width:0"></i></div></div></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="s" id="levels" style="padding-top:24px">
+  <div class="wrap">
+   <div class="s-h"><span class="t"><span class="ar">نظام الدراسة</span><span class="en">How you study</span></span><h2 class="d"><span class="ar">نفس المنهج، بالطريقة اللي تناسبك</span><span class="en">One curriculum, the way that suits you</span></h2><p><span class="ar">اختار حضوري في المقر أو أونلاين لايف، وتقدر تنقل بينهم حسب ظروفك.</span><span class="en">Choose in-person classes at the centre or live online, whichever fits your week.</span></p></div>
+   <div class="grid3">
+    <div class="card"><div class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l7-5 7 5v13M10 21v-6h4v6"/></svg></div><h3><span class="ar">حضوري في وسط البلد</span><span class="en">In person, Downtown</span></h3><p><span class="ar">مجموعات صغيرة في المقر، قريب من مترو السيدة زينب.</span><span class="en">Small groups at the centre, close to Sayeda Zeinab metro.</span></p><ul><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg><span class="ar">مواعيد صباحي ومسائي</span><span class="en">Morning and evening batches</span></li><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg><span class="ar">تفاعل مباشر مع المدرّس</span><span class="en">Face-to-face with your teacher</span></li></ul></div>
+    <div class="card"><div class="ic"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div><h3><span class="ar">أونلاين لايف</span><span class="en">Live online</span></h3><p><span class="ar">نفس الكلاس بس من بيتك، من أي محافظة.</span><span class="en">The same class from home, from anywhere in Egypt.</span></p><ul><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg><span class="ar">محاضرات تفاعلية مباشرة</span><span class="en">Interactive live sessions</span></li><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg><span class="ar">مناسب للي شغال أو برا القاهرة</span><span class="en">Works around a job or outside Cairo</span></li></ul></div>
+    <div class="card"><div class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><path d="M12 3l7 3v6c0 4.5-3 8-7 9-4-1-7-4.5-7-9V6l7-3z"/></svg></div><h3><span class="ar">تحضير للامتحان</span><span class="en">Exam preparation</span></h3><p><span class="ar">تدريب على شكل الامتحان: قراءة، استماع، كتابة، ومحادثة.</span><span class="en">Practice in the exam format: reading, listening, writing and speaking.</span></p><ul><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg><span class="ar">نماذج امتحانات وتصحيح</span><span class="en">Mock papers with feedback</span></li><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg><span class="ar">تدريب على المحادثة</span><span class="en">Speaking practice</span></li></ul></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="s" id="cafe" style="padding-top:0">
+  <div class="wrap">
+   <div class="cafe">
+    <div><span class="t" style="font-size:13.5px;font-weight:600;color:#2D3A16">Sprachcafé · B1+ / B2</span><h2 class="d"><span class="ar">اتكلم ألماني كل جمعة</span><span class="en">Speak German every Friday</span></h2><p><span class="ar">جلسات محادثة لمستوى <bdi>B1+</bdi> و<bdi>B2</bdi>: اختار الأونلاين أو تعالى المقر.</span><span class="en">Conversation sessions for B1+ and B2: join online or come to the centre.</span></p></div>
+    <div class="slots">
+     <div class="slot"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8"/></svg><div><b><span class="ar">أونلاين</span><span class="en">Online</span></b><small><span class="ar">الجمعة ٢ – ٤</span><span class="en">Fridays 2–4 pm</span></small></div><span class="tag"><span class="ar">احجز</span><span class="en">Join</span></span></div>
+     <div class="slot"><svg class="i" viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l7-5 7 5v13"/></svg><div><b><span class="ar">في المقر</span><span class="en">At the centre</span></b><small><span class="ar">الجمعة ٤ – ٦</span><span class="en">Fridays 4–6 pm</span></small></div><span class="tag"><span class="ar">احجز</span><span class="en">Join</span></span></div>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section class="s" id="test" style="padding-top:0">
+  <div class="wrap">
+   <div class="s-h"><span class="t"><span class="ar">دقيقتين بس</span><span class="en">Two minutes</span></span><h2 class="d"><span class="ar">حدد مستواك واحجز دفعتك</span><span class="en">Find your level, reserve your batch</span></h2><p><span class="ar">٤ أسئلة سريعة بتقترح عليك تبدأ منين. بعدها اختار النظام والميعاد، والطلب يوصل للمركز على واتساب جاهز.</span><span class="en">Four quick questions suggest where to start. Then pick format and timing, and the request reaches the centre on WhatsApp, ready to confirm.</span></p></div>
+   <div class="book-g">
+    <div class="panel" id="quiz">
+     <h3><span class="ar">اختبار تحديد مستوى سريع</span><span class="en">Quick placement check</span></h3>
+     <p class="sub"><span class="ar">مش بديل عن اختبار المركز، بس بيوفّر وقت.</span><span class="en">Not a replacement for the centre's test, just a head start.</span></p>
+     <div id="qbox">
+      <div class="prog" id="prog"><i></i><i></i><i></i><i></i></div>
+      <p class="q" id="qtext"></p>
+      <div class="opts" id="opts"></div>
+     </div>
+     <div class="result" id="res">
+      <div class="big" id="rlv">A1</div>
+      <p id="rtx"></p>
+      <button class="btn btn-lime" type="button" id="useLv"><span class="ar">احجز على المستوى ده</span><span class="en">Book this level</span></button>
+      <p class="fine"><button type="button" id="again" style="background:none;border:0;text-decoration:underline;cursor:pointer;color:inherit"><span class="ar">أعد الاختبار</span><span class="en">Retake</span></button></p>
+     </div>
+    </div>
+    <form class="panel" id="book" novalidate>
+     <h3><span class="ar">احجز مكانك في الدفعة الجاية</span><span class="en">Reserve a seat in the next batch</span></h3>
+     <p class="sub"><span class="ar">المركز بيرد عليك بالمواعيد والتفاصيل.</span><span class="en">The centre replies with dates and details.</span></p>
+     <span class="lbl"><span class="ar">المستوى</span><span class="en">Level</span></span>
+     <div class="chips" id="lvl">
+      <button type="button" class="chip" aria-pressed="true" data-v="A1">A1</button><button type="button" class="chip" aria-pressed="false" data-v="A2">A2</button><button type="button" class="chip" aria-pressed="false" data-v="B1">B1</button><button type="button" class="chip" aria-pressed="false" data-v="B2">B2</button><button type="button" class="chip" aria-pressed="false" data-v="Sprachcafé">Sprachcafé</button>
+     </div>
+     <span class="lbl"><span class="ar">النظام</span><span class="en">Format</span></span>
+     <div class="chips" id="fmt">
+      <button type="button" class="chip" aria-pressed="true" data-en="in person" data-ar="حضوري"><span class="ar">حضوري</span><span class="en">In person</span></button><button type="button" class="chip" aria-pressed="false" data-en="online" data-ar="أونلاين"><span class="ar">أونلاين</span><span class="en">Online</span></button>
+     </div>
+     <span class="lbl"><span class="ar">الوقت المناسب</span><span class="en">Preferred time</span></span>
+     <div class="chips" id="tm">
+      <button type="button" class="chip" aria-pressed="false" data-en="mornings" data-ar="الصبح"><span class="ar">الصبح</span><span class="en">Mornings</span></button><button type="button" class="chip" aria-pressed="true" data-en="evenings" data-ar="بالليل"><span class="ar">بالليل</span><span class="en">Evenings</span></button><button type="button" class="chip" aria-pressed="false" data-en="weekends" data-ar="الويك إند"><span class="ar">الويك إند</span><span class="en">Weekends</span></button>
+     </div>
+     <label class="lbl" for="name"><span class="ar">الاسم</span><span class="en">Name</span></label>
+     <input class="f" id="name" autocomplete="name">
+     <p class="err" id="err" role="alert"></p>
+     <button class="btn btn-ink" type="submit"><svg class="i" viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/></svg><span class="ar">ابعت الطلب على واتساب</span><span class="en">Send request on WhatsApp</span></button>
+     <p class="fine"><span class="ar">بيفتح واتساب برسالة جاهزة للرقم 01005630136.</span><span class="en">Opens WhatsApp with a ready message to 01005630136.</span></p>
+    </form>
+   </div>
+  </div>
+ </section>
+
+ <section class="s" id="visit" style="padding-top:0">
+  <div class="wrap visit">
+   <div class="card">
+    <span class="t" style="font-size:13.5px;font-weight:600;color:var(--lime-ink)"><span class="ar">زورنا</span><span class="en">Visit us</span></span>
+    <p class="addr"><span class="ar">١٠ ش د. حندوسة، بجوار مستشفى القصر العيني الفرنساوي، وسط البلد / قصر النيل</span><span class="en">10 Dr. Handosaa St, next to the French Kasr Al Ainy Hospital, Downtown / Qasr El Nil</span></p>
+    <div class="row"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="12" rx="3"/><path d="M8 7V5h8v2"/></svg><span class="ar">أقرب محطة مترو: السيدة زينب</span><span class="en">Nearest metro: Sayeda Zeinab</span></div>
+    <div class="row"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span class="ar">مفتوح يومياً لحد ١٠ مساءً</span><span class="en">Open daily until 10 pm</span></div>
+    <div class="row"><svg class="i" viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><bdi class="num">010 05630136</bdi></div>
+    <div class="cta" style="margin-top:20px"><a class="btn btn-ink" href="https://wa.me/201005630136" target="_blank" rel="noopener"><span class="ar">كلمنا واتساب</span><span class="en">WhatsApp us</span></a><a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&query=Deutsches+Sprachzentrum+10+Dr+Handosaa+Cairo" target="_blank" rel="noopener"><span class="ar">الاتجاهات</span><span class="en">Directions</span></a></div>
+   </div>
+   <div class="map" aria-hidden="true">
+    <div class="road" style="left:-5%;right:-5%;top:58%;height:22px;transform:rotate(-8deg)"></div>
+    <div class="road" style="top:-5%;bottom:-5%;left:40%;width:18px;transform:rotate(12deg)"></div>
+    <div class="pin"><span class="ar">المركز الألماني للغات</span><span class="en">Deutsches Sprachzentrum</span></div>
+    <div class="metro"><i>M</i><span class="ar">السيدة زينب</span><span class="en">Sayeda Zeinab</span></div>
+   </div>
+  </div>
+ </section>
+</main>
+
+<main id="dash" hidden>
+ <div class="wrap">
+  <div class="dh"><div><h1 class="d"><span class="ar">لوحة التسجيل</span><span class="en">Admissions board</span></h1><p id="today"></p></div><span class="pill"><span class="ar">بيانات توضيحية</span><span class="en">Illustrative data</span></span></div>
+  <div class="kpis">
+   <div class="kpi"><small><span class="ar">طلبات جديدة من الموقع</span><span class="en">New website requests</span></small><b class="num">18</b></div>
+   <div class="kpi"><small><span class="ar">دفعات بتبدأ الشهر ده</span><span class="en">Batches starting this month</span></small><b class="num">6</b></div>
+   <div class="kpi"><small><span class="ar">مقاعد فاضية</span><span class="en">Open seats</span></small><b class="num">23</b></div>
+   <div class="kpi"><small><span class="ar">قائمة انتظار</span><span class="en">Waitlist</span></small><b class="num">9</b></div>
+  </div>
+  <div class="dg">
+   <div class="card tbl"><h3 style="margin-bottom:10px"><span class="ar">الدفعات الجاية</span><span class="en">Upcoming batches</span></h3>
+    <table><thead><tr><th><span class="ar">الدفعة</span><span class="en">Batch</span></th><th><span class="ar">النظام</span><span class="en">Format</span></th><th><span class="ar">البداية</span><span class="en">Starts</span></th><th><span class="ar">الإشغال</span><span class="en">Filled</span></th></tr></thead>
+    <tbody id="batches"></tbody></table>
+   </div>
+   <div class="card"><h3 style="margin-bottom:4px"><span class="ar">طلبات مستنية رد</span><span class="en">Requests waiting for a reply</span></h3>
+    <div id="leads"></div>
+   </div>
+  </div>
+ </div>
+</main>
+
+<footer><div class="wrap"><span><span class="ar">© المركز الألماني للغات · Deutsches Sprachzentrum</span><span class="en">© Deutsches Sprachzentrum · المركز الألماني للغات</span></span><span><span class="ar">تصوّر من</span><span class="en">Concept by</span> <a href="https://otwoslabs.com" target="_blank" rel="noopener"><b>O2S Labs</b></a></span></div></footer>
+<a class="fab" href="https://wa.me/201005630136" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="i" viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5"/></svg></a>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const WA = "201005630136";
+const html = document.documentElement;
+const L = () => html.lang;
+const t = (en, ar) => L() === "en" ? en : ar;
+/* placement quiz */
+const QS = [
+ {en:"How much German have you studied?", ar:"درست ألماني قد إيه قبل كده؟", o:[["None yet","ولا حاجة",0],["A few weeks / an app","كام أسبوع أو أبلكيشن",1],["A full course or more","كورس كامل أو أكتر",2]]},
+ {en:"Pick the right word: Ich ___ aus Ägypten.", ar:"اختار الكلمة الصح: Ich ___ aus Ägypten.", o:[["bin","bin",2],["bist","bist",0],["ist","ist",0]]},
+ {en:"Which sentence is correct?", ar:"أنهي جملة صح؟", o:[["Gestern ich habe gearbeitet.","Gestern ich habe gearbeitet.",0],["Gestern habe ich gearbeitet.","Gestern habe ich gearbeitet.",2],["Gestern habe gearbeitet ich.","Gestern habe gearbeitet ich.",0]]},
+ {en:"Complete: Wenn ich mehr Zeit ___, würde ich reisen.", ar:"كمّل: Wenn ich mehr Zeit ___, würde ich reisen.", o:[["habe","habe",1],["hätte","hätte",3],["hatte","hatte",1]]}
+];
+let qi = 0, score = 0, level = "A1";
+function renderQ(){
+  const q = QS[qi];
+  document.getElementById("qtext").textContent = t(q.en, q.ar);
+  document.querySelectorAll("#prog i").forEach((p, i) => p.classList.toggle("on", i <= qi));
+  const box = document.getElementById("opts"); box.innerHTML = "";
+  q.o.forEach(o => {
+    const b = document.createElement("button"); b.type = "button"; b.className = "opt"; b.dir = "auto";
+    b.textContent = t(o[0], o[1]);
+    b.addEventListener("click", () => { score += o[2]; qi++; qi < QS.length ? renderQ() : showRes(); });
+    box.appendChild(b);
+  });
+}
+function showRes(){
+  level = score <= 2 ? "A1" : score <= 4 ? "A2" : score <= 7 ? "B1" : "B2";
+  document.getElementById("qbox").hidden = true;
+  document.getElementById("res").classList.add("on");
+  document.getElementById("rlv").textContent = level;
+  renderRes();
+}
+function renderRes(){
+  document.getElementById("rtx").textContent = t(`A good starting point is ${level}. The centre confirms with its own placement test.`, `غالباً تبدأ من ${level}. المركز بيأكد مستواك باختباره.`);
+}
+document.getElementById("again").addEventListener("click", () => { qi = 0; score = 0; document.getElementById("qbox").hidden = false; document.getElementById("res").classList.remove("on"); renderQ(); });
+document.getElementById("useLv").addEventListener("click", () => {
+  document.querySelectorAll("#lvl .chip").forEach(c => c.setAttribute("aria-pressed", c.dataset.v === level));
+  document.getElementById("book").scrollIntoView({behavior:"smooth", block:"center"});
+});
+document.querySelectorAll(".chips").forEach(g => g.addEventListener("click", e => {
+  const c = e.target.closest(".chip"); if (!c) return;
+  g.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x === c));
+}));
+document.querySelectorAll(".slot .tag").forEach((tg, i) => {
+  tg.style.cursor = "pointer";
+  tg.addEventListener("click", () => {
+    document.querySelectorAll("#lvl .chip").forEach(c => c.setAttribute("aria-pressed", c.dataset.v === "Sprachcafé"));
+    document.querySelectorAll("#fmt .chip").forEach((c, j) => c.setAttribute("aria-pressed", j === i));
+    document.getElementById("book").scrollIntoView({behavior:"smooth", block:"center"});
+  });
+});
+document.getElementById("book").addEventListener("submit", e => {
+  e.preventDefault();
+  const nm = document.getElementById("name").value.trim();
+  const err = document.getElementById("err");
+  if (!nm) { err.textContent = t("Add your name first.", "اكتب اسمك الأول."); return; }
+  err.textContent = "";
+  const lv = document.querySelector("#lvl .chip[aria-pressed=true]").dataset.v;
+  const f = document.querySelector("#fmt .chip[aria-pressed=true]");
+  const tm = document.querySelector("#tm .chip[aria-pressed=true]");
+  const msg = L() === "en"
+    ? `Hello Deutsches Sprachzentrum, I'm ${nm}. I'd like to reserve a seat in the next ${lv} batch (${f.dataset.en}, ${tm.dataset.en}). What are the dates?`
+    : `أهلاً المركز الألماني للغات، أنا ${nm}. حابب أحجز مكان في دفعة ${lv} الجاية (${f.dataset.ar}، ${tm.dataset.ar}). إيه المواعيد المتاحة؟`;
+  window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+});
+/* dashboard */
+const BATCHES = [["A1","حضوري","in person","Sat 9am","السبت ٩ص",14,16],["A1","أونلاين","online","Sun 7pm","الأحد ٧م",16,16],["A2","حضوري","in person","Mon 6pm","الاثنين ٦م",9,16],["B1","أونلاين","online","Tue 8pm","الثلاثاء ٨م",11,14],["B2","حضوري","in person","Wed 5pm","الأربعاء ٥م",6,12],["Sprachcafé","حضوري","in person","Fri 4pm","الجمعة ٤م",8,12]];
+const LEADS = [["Mariam","مريم","A1 · online","A1 · أونلاين","2 min","من دقيقتين"],["Youssef","يوسف","B1 · in person","B1 · حضوري","25 min","من ٢٥ دقيقة"],["Nour","نور","A2 · evenings","A2 · بالليل","1 h","من ساعة"],["Karim","كريم","B2 · exam prep","B2 · تحضير امتحان","3 h","من ٣ ساعات"]];
+function renderDash(){
+  document.getElementById("batches").innerHTML = BATCHES.map(b => {
+    const p = Math.round(b[5] / b[6] * 100), full = b[5] >= b[6];
+    return `<tr><td><b>${b[0]}</b></td><td>${t(b[2], b[1])}</td><td class="num">${t(b[3], b[4])}</td><td><div class="fill"><span class="bar"><i style="width:${p}%"></i></span><span class="pill ${full ? "full" : ""} num">${full ? t("Full · waitlist","مكتملة · انتظار") : b[5] + "/" + b[6]}</span></div></td></tr>`;
+  }).join("");
+  document.getElementById("leads").innerHTML = LEADS.map(l => `<div class="lead-i"><span class="av">${t(l[0], l[1])[0]}</span><div><b>${t(l[0], l[1])}</b><small>${t(l[2], l[3])} · ${t(l[4], l[5])}</small></div><button type="button">${t("Send dates","ابعت المواعيد")}</button></div>`).join("");
+}
+const toastEl = document.getElementById("toast"); let tt;
+function toast(m){ toastEl.textContent = m; toastEl.classList.add("on"); clearTimeout(tt); tt = setTimeout(() => toastEl.classList.remove("on"), 2800); }
+document.getElementById("leads").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b || b.disabled) return;
+  b.disabled = true; b.textContent = t("Sent ✓","اتبعت ✓");
+  toast(t("In the real system, the student gets the batch dates on WhatsApp in one tap.","في النسخة الحقيقية، الطالب بيوصله مواعيد الدفعة على واتساب بضغطة واحدة."));
+});
+document.querySelectorAll(".seg button").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll(".seg button").forEach(x => x.setAttribute("aria-selected", x === b));
+  document.getElementById("site").hidden = b.dataset.view !== "site";
+  document.getElementById("dash").hidden = b.dataset.view !== "dash";
+  window.scrollTo({top:0});
+}));
+document.getElementById("lang").addEventListener("click", () => {
+  const en = L() !== "en";
+  html.lang = en ? "en" : "ar"; html.dir = en ? "ltr" : "rtl";
+  document.title = en ? "Deutsches Sprachzentrum · German courses · Downtown Cairo" : "المركز الألماني للغات · Deutsches Sprachzentrum · وسط البلد";
+  refresh();
+});
+function refresh(){
+  document.getElementById("lang").textContent = L() === "en" ? "ع" : "EN";
+  document.getElementById("name").placeholder = t("Your name","اسمك");
+  document.getElementById("today").textContent = new Date().toLocaleDateString(L() === "en" ? "en-GB" : "ar-EG", {weekday:"long", day:"numeric", month:"long"});
+  if (qi < QS.length) renderQ(); else renderRes();
+  renderDash();
+}
+refresh();
+</script>
+</body>
+</html>
