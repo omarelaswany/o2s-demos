@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Save Pets Clinic · عيادة د. كيرلس أنسى البيطرية · شبرا مصر</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#13263B; --ink-2:#3F5267; --ink-3:#718196; --paper:#FBF7F0; --card:#fff; --line:rgba(19,38,59,.11);
+  --teal:#0E7C76; --teal-d:#0A5F5A; --teal-soft:#DDF1EE; --coral:#E8492E; --coral-soft:#FDE5DF; --sand:#F3E7D3; --green:#1FA855; --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Rubik",system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65;font-size:16px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html[lang=ar] body{line-height:1.85}
+html[lang=ar] .en, html[lang=en] .ar{display:none !important}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--teal-d);outline-offset:3px;border-radius:8px}
+bdi{unicode-bidi:isolate}
+.num{font-variant-numeric:tabular-nums}
+svg.i{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{max-width:1140px;margin:auto;padding-inline:20px}
+.d{font-weight:800;letter-spacing:-.02em}
+html[lang=ar] .d{letter-spacing:0}
+.note{background:var(--ink);color:#D7E2EE;font-size:13px;text-align:center;padding:8px 16px}
+.er{background:var(--coral);color:#fff;font-size:14.5px}
+.er .wrap{display:flex;align-items:center;justify-content:center;gap:10px;min-height:42px;flex-wrap:wrap;text-align:center}
+.er a{font-weight:700;text-decoration:underline;text-underline-offset:3px}
+header{position:sticky;top:0;z-index:20;background:rgba(251,247,240,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{height:68px;display:flex;align-items:center;gap:22px}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.mark{width:42px;height:42px;border-radius:14px;background:var(--teal);display:grid;place-items:center;flex:none;color:#fff}
+.mark svg{width:24px;height:24px;fill:#fff;stroke:none}
+.brand b{display:block;font-size:16px;line-height:1.2;white-space:nowrap}
+.brand small{display:block;color:var(--ink-3);font-size:12.5px;line-height:1.3;white-space:nowrap}
+.links{display:flex;gap:22px;font-size:15px;color:var(--ink-2)}
+.links a:hover{color:var(--ink)}
+.tools{margin-inline-start:auto;display:flex;align-items:center;gap:8px}
+.seg{display:flex;gap:3px;padding:4px;background:var(--teal-soft);border-radius:999px}
+.seg button{height:36px;padding-inline:14px;border-radius:999px;border:0;background:transparent;font-size:14px;color:var(--ink-2);cursor:pointer;white-space:nowrap}
+.seg button[aria-selected=true]{background:var(--ink);color:#fff}
+.lang{height:44px;min-width:44px;padding-inline:12px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-weight:600;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding-inline:24px;border-radius:999px;border:0;font-size:15.5px;font-weight:600;cursor:pointer;transition:background-color .15s var(--ease),transform .12s var(--ease)}
+.btn:active{transform:scale(.98)}
+.btn-teal{background:var(--teal);color:#fff}.btn-teal:hover{background:var(--teal-d)}
+.btn-coral{background:var(--coral);color:#fff}.btn-coral:hover{background:#D23C22}
+.btn-line{background:transparent;border:1.5px solid var(--ink);color:var(--ink)}
+/* hero */
+.hero{padding:52px 0 40px}
+.hero-g{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;color:var(--teal-d);background:var(--teal-soft);padding:6px 12px;border-radius:999px}
+.hero h1{font-size:clamp(36px,5vw,62px);line-height:1.08;margin:18px 0}
+html[lang=ar] .hero h1{line-height:1.3}
+.hero h1 span.u{color:var(--teal)}
+.lead{font-size:18px;color:var(--ink-2);max-width:33em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:14.5px;color:var(--ink-2)}
+.facts span{display:inline-flex;align-items:center;gap:8px}
+.facts svg{color:var(--teal)}
+/* hero visual: visit card */
+.vis{position:relative;background:var(--sand);border-radius:32px;padding:26px;min-height:380px;overflow:hidden}
+.paw{position:absolute;fill:var(--teal);opacity:.10}
+.vc{position:relative;background:#fff;border-radius:22px;padding:18px;box-shadow:0 14px 40px rgba(19,38,59,.10)}
+.vc + .vc{margin-top:14px}
+.vc-h{display:flex;align-items:center;gap:12px}
+.pet{width:48px;height:48px;border-radius:16px;display:grid;place-items:center;flex:none}
+.pet.cat{background:var(--teal-soft);color:var(--teal-d)}
+.pet.dog{background:var(--coral-soft);color:var(--coral)}
+.pet svg{width:28px;height:28px}
+.vc b{display:block;font-size:16px}
+.vc small{display:block;color:var(--ink-3);font-size:13.5px}
+.vc .st{margin-inline-start:auto;font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.st.ok{background:var(--teal-soft);color:var(--teal-d)}
+.st.due{background:var(--coral-soft);color:#B8331C}
+.track{display:flex;gap:6px;margin-top:14px}
+.track i{flex:1;height:6px;border-radius:9px;background:var(--teal-soft)}
+.track i.on{background:var(--teal)}
+.vc p{font-size:14px;color:var(--ink-2);margin-top:10px}
+/* sections */
+.s{padding:68px 0}
+.s-h{max-width:640px;margin-bottom:32px}
+.s-h .t{font-size:13.5px;font-weight:600;color:var(--teal)}
+.s h2{font-size:clamp(28px,3.6vw,42px);line-height:1.15;margin:8px 0 12px}
+html[lang=ar] .s h2{line-height:1.4}
+.s-h p{color:var(--ink-2);font-size:17px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px}
+.card .ic{width:46px;height:46px;border-radius:14px;background:var(--teal-soft);color:var(--teal-d);display:grid;place-items:center;margin-bottom:14px}
+.card.hot .ic{background:var(--coral-soft);color:var(--coral)}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p{color:var(--ink-2);font-size:15px}
+.small-note{font-size:13px;color:var(--ink-3);margin-top:14px}
+/* booking */
+.book-g{display:grid;grid-template-columns:1.2fr .8fr;gap:20px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px}
+.panel h3{font-size:20px;margin-bottom:4px}
+.panel .sub{color:var(--ink-3);font-size:14.5px}
+.lbl{display:block;font-size:14px;font-weight:600;margin:18px 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-size:15px;display:inline-flex;align-items:center;gap:8px}
+.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip.urg[aria-pressed=true]{background:var(--coral);border-color:var(--coral)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+input.f{width:100%;height:50px;border-radius:14px;border:1.5px solid var(--line);padding-inline:16px;background:#fff;font-size:16px}
+input.f:focus{outline:none;border-color:var(--ink)}
+.err{color:#B8331C;font-size:14px;min-height:1.6em;margin-top:8px}
+.panel .btn{width:100%;margin-top:4px}
+.fine{font-size:13px;color:var(--ink-3);margin-top:10px}
+.urgbox{display:none;margin-top:14px;background:var(--coral-soft);border-radius:16px;padding:14px 16px;font-size:14.5px;color:#7E2412}
+.urgbox.on{display:block}
+.urgbox a{font-weight:700;text-decoration:underline}
+.side{display:grid;gap:16px}
+.side .card h3{display:flex;align-items:center;gap:8px}
+.vlist{list-style:none;display:grid;gap:10px;margin-top:10px;font-size:14.5px}
+.vlist li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dashed var(--line);padding-bottom:8px}
+.vlist li span:last-child{color:var(--ink-3);text-align:end}
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.addr{font-size:18px;font-weight:600;margin:6px 0 14px}
+.row{display:flex;gap:10px;align-items:flex-start;color:var(--ink-2);margin-top:10px;font-size:15.5px}
+.row svg{margin-top:4px;color:var(--teal)}
+.map{border-radius:24px;background:repeating-linear-gradient(0deg,transparent 0 36px,rgba(19,38,59,.05) 36px 37px),repeating-linear-gradient(90deg,transparent 0 36px,rgba(19,38,59,.05) 36px 37px),var(--teal-soft);min-height:280px;position:relative;overflow:hidden;border:1px solid var(--line)}
+.map .road{position:absolute;background:#fff;border:1px solid var(--line)}
+.map .lm{position:absolute;font-size:12.5px;font-weight:600;background:#fff;border:1px solid var(--line);padding:4px 10px;border-radius:999px;color:var(--ink-2);white-space:nowrap}
+.map .pin{position:absolute;inset-inline-start:42%;top:34%;background:var(--teal);color:#fff;border-radius:14px;padding:8px 12px;font-size:13.5px;font-weight:600;white-space:nowrap}
+.map .pin::after{content:"";position:absolute;bottom:-7px;inset-inline-start:16px;border:7px solid transparent;border-top-color:var(--teal);border-bottom:0}
+footer{padding:40px 0 60px;border-top:1px solid var(--line);color:var(--ink-3);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+.fab{position:fixed;inset-inline-end:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.fab svg{width:26px;height:26px}
+/* dashboard */
+#dash{padding:34px 0 80px}
+.dh{display:flex;flex-wrap:wrap;align-items:end;gap:12px;justify-content:space-between;margin-bottom:22px}
+.dh h1{font-size:30px}
+.dh p{color:var(--ink-3)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:18px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px}
+.kpi small{color:var(--ink-3);font-size:13.5px}
+.kpi b{display:block;font-weight:800;font-size:30px;line-height:1.2;margin-top:4px}
+.kpi.hot{background:var(--coral-soft);border-color:transparent}
+.dg{display:grid;grid-template-columns:1.3fr 1fr;gap:18px}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th{font-weight:600;color:var(--ink-3);text-align:start;padding:10px 8px;border-bottom:1px solid var(--line);font-size:13px}
+td{padding:11px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
+.pill{display:inline-block;font-size:12.5px;padding:3px 10px;border-radius:999px;background:var(--teal-soft);color:var(--teal-d);white-space:nowrap}
+.pill.er2{background:var(--coral-soft);color:#B8331C}
+.pill.wait{background:var(--sand);color:#7A5A22}
+.lead-i{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.lead-i:last-child{border-bottom:0}
+.av{width:38px;height:38px;border-radius:12px;background:var(--teal-soft);display:grid;place-items:center;color:var(--teal-d);flex:none}
+.av svg{width:22px;height:22px}
+.lead-i b{display:block;font-size:15px}
+.lead-i small{color:var(--ink-3);font-size:13px}
+.lead-i button{margin-inline-start:auto;height:38px;padding-inline:14px;border-radius:999px;border:1.5px solid var(--ink);background:#fff;cursor:pointer;font-size:13.5px;white-space:nowrap}
+.lead-i button:disabled{border-color:var(--line);color:var(--ink-3);cursor:default}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--ink);color:#fff;padding:12px 18px;border-radius:14px;font-size:14.5px;max-width:min(92vw,480px);transition:.25s var(--ease);z-index:40;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (max-width:980px){
+  .links{display:none}
+  .hero-g,.book-g,.visit,.dg{grid-template-columns:minmax(0,1fr)}
+  .grid3{grid-template-columns:minmax(0,1fr)}
+  .kpis{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:560px){
+  .brand small{display:none}
+  .brand b{font-size:14px}
+  .seg button{padding-inline:10px;font-size:13px}
+  .nav{gap:10px}
+  .mark{width:36px;height:36px}
+  .brand>span:last-child{display:none}
+  .hero{padding-top:34px}
+  .s{padding:50px 0}
+  .two{grid-template-columns:minmax(0,1fr)}
+  .panel,.vis{padding:20px}
+  .vis{min-height:0}
+  .tbl{overflow-x:auto}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none !important;scroll-behavior:auto !important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="paw" viewBox="0 0 24 24"><circle cx="6" cy="9" r="2.2"/><circle cx="10" cy="5.5" r="2.2"/><circle cx="14.5" cy="5.5" r="2.2"/><circle cx="18.5" cy="9" r="2.2"/><path d="M12.2 11c3 0 6 3.6 6 6.2 0 2-1.6 2.8-3.2 2.3-1.1-.3-1.9-.6-2.8-.6s-1.8.3-2.9.6C7.7 20 6 19.2 6 17.2 6 14.6 9.2 11 12.2 11z"/></symbol>
+ <symbol id="cat" viewBox="0 0 24 24"><path d="M5 4l3 4h8l3-4v9a7 7 0 0 1-14 0V4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="9.5" cy="12.5" r="1" fill="currentColor"/><circle cx="14.5" cy="12.5" r="1" fill="currentColor"/><path d="M11 15.5h2l-1 1z" fill="currentColor"/></symbol>
+ <symbol id="dog" viewBox="0 0 24 24"><path d="M7 6c-2 0-4 2-4 5l2 2M17 6c2 0 4 2 4 5l-2 2M7 6h10v8a5 5 0 0 1-10 0V6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="10" cy="11" r="1" fill="currentColor"/><circle cx="14" cy="11" r="1" fill="currentColor"/><path d="M11 14h2l-1 1.2z" fill="currentColor"/></symbol>
+</svg>
+<div class="note"><span class="ar">تصوّر مقترح من O2S Labs لعيادة Save Pets. الخدمات والمواعيد والأسماء في الصفحة توضيحية، والتفاصيل تُضاف من العيادة.</span><span class="en">A concept by O2S Labs for Save Pets Clinic. Services, times and names on this page are illustrative; details would come from the clinic.</span></div>
+<div class="er"><div class="wrap"><svg class="i" viewBox="0 0 24 24"><path d="M12 3l9 16H3l9-16z"/><path d="M12 10v4M12 17h.01"/></svg><span class="ar">حالة طارئة؟ كلّم العيادة على طول:</span><span class="en">Emergency? Call the clinic now:</span> <a href="tel:+201022771218"><bdi class="num">010 22771218</bdi></a></div></div>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#top"><span class="mark" aria-hidden="true"><svg><use href="#paw"/></svg></span><span><b>Save Pets Clinic</b><small><span class="ar">عيادة د. كيرلس أنسى البيطرية · شبرا مصر</span><span class="en">Dr. Kirollos Ansy veterinary clinic · Shubra</span></small></span></a>
+  <nav class="links" aria-label="Sections">
+   <a href="#services"><span class="ar">الخدمات</span><span class="en">Services</span></a>
+   <a href="#book"><span class="ar">احجز كشف</span><span class="en">Book a visit</span></a>
+   <a href="#visit"><span class="ar">العنوان</span><span class="en">Find us</span></a>
+  </nav>
+  <div class="tools">
+   <div class="seg" role="tablist"><button role="tab" aria-selected="true" data-view="site"><span class="ar">الموقع</span><span class="en">Website</span></button><button role="tab" aria-selected="false" data-view="dash"><span class="ar">لوحة العيادة</span><span class="en">Clinic panel</span></button></div>
+   <button class="lang" id="lang" type="button" aria-label="Switch language">EN</button>
+  </div>
+ </div>
+</header>
+
+<main id="site">
+ <section class="hero" id="top">
+  <div class="wrap hero-g">
+   <div>
+    <span class="kick"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span class="ar">قطط وكلاب · طوارئ</span><span class="en">Cats &amp; dogs · emergencies</span></span>
+    <h1 class="d"><span class="ar">كشف دقيق ومتابعة <span class="u">لحد ما أليفك يرجع بخير</span></span><span class="en">A careful exam, and follow-up <span class="u">until your pet is well again</span></span></h1>
+    <p class="lead"><span class="ar">عيادة د. كيرلس أنسى في خلوصي، شبرا مصر. احجز كشف في دقيقة، أو كلّمنا على طول لو الحالة طارئة.</span><span class="en">Dr. Kirollos Ansy's clinic in Kholosi, Shubra Masr. Book a visit in a minute, or call straight away if it's an emergency.</span></p>
+    <div class="cta">
+     <a class="btn btn-teal" href="#book"><span class="ar">احجز كشف</span><span class="en">Book a visit</span></a>
+     <a class="btn btn-coral" href="tel:+201022771218"><svg class="i" viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span class="ar">اتصال طوارئ</span><span class="en">Emergency call</span></a>
+    </div>
+    <div class="facts">
+     <span><svg class="i" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span class="ar">٢٥ ش أحمد البراد، خلوصي، شبرا مصر</span><span class="en">25 Ahmed El-Barad St, Kholosi, Shubra</span></span>
+     <span><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span class="ar">مفتوح ٢٤ ساعة</span><span class="en">Open 24 hours</span></span>
+    </div>
+   </div>
+   <div class="vis" aria-label="Example pet follow-up cards">
+    <svg class="paw" style="width:180px;height:180px;inset-inline-end:-30px;top:-30px"><use href="#paw"/></svg>
+    <svg class="paw" style="width:110px;height:110px;inset-inline-start:-20px;bottom:-14px"><use href="#paw"/></svg>
+    <div class="vc">
+     <div class="vc-h"><span class="pet cat"><svg><use href="#cat"/></svg></span><div><b><span class="ar">لولا · قطة شيرازي</span><span class="en">Lola · Persian cat</span></b><small><span class="ar">متابعة علاج · اليوم ٥ من ٧</span><span class="en">Treatment follow-up · day 5 of 7</span></small></div><span class="st ok"><span class="ar">بتتحسن</span><span class="en">Improving</span></span></div>
+     <div class="track"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+     <p><span class="ar">ميعاد المراجعة الجاية: الخميس ٧ م · هيوصلك تذكير على واتساب.</span><span class="en">Next check-up: Thursday 7 pm · a WhatsApp reminder will be sent.</span></p>
+    </div>
+    <div class="vc">
+     <div class="vc-h"><span class="pet dog"><svg><use href="#dog"/></svg></span><div><b><span class="ar">ماكس · جولدن</span><span class="en">Max · Golden retriever</span></b><small><span class="ar">جرعة التطعيم السنوية</span><span class="en">Annual vaccine dose</span></small></div><span class="st due"><span class="ar">مستحقة الأسبوع ده</span><span class="en">Due this week</span></span></div>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section class="s" id="services" style="padding-top:20px">
+  <div class="wrap">
+   <div class="s-h"><span class="t"><span class="ar">الخدمات</span><span class="en">Services</span></span><h2 class="d"><span class="ar">كل اللي أليفك محتاجه في مكان واحد</span><span class="en">What your pet needs, in one place</span></h2><p><span class="ar">من الكشف الدوري للتطعيمات لحد حالات الطوارئ بالليل.</span><span class="en">From routine check-ups and vaccines to late-night emergencies.</span></p></div>
+   <div class="grid3">
+    <div class="card hot"><div class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M12 3l9 16H3l9-16z"/><path d="M12 10v4M12 17h.01"/></svg></div><h3><span class="ar">طوارئ</span><span class="en">Emergencies</span></h3><p><span class="ar">تسمم، حوادث، صعوبة تنفس أو ولادة متعسرة: كلّم العيادة وانت جاي.</span><span class="en">Poisoning, accidents, breathing trouble or a hard birth: call the clinic on your way.</span></p></div>
+    <div class="card"><div class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M9 3h6M12 3v4"/><circle cx="12" cy="14" r="7"/><path d="M12 11v3l2 1"/></svg></div><h3><span class="ar">كشف وتشخيص</span><span class="en">Exams &amp; diagnosis</span></h3><p><span class="ar">فحص كامل وشرح واضح للحالة وخطة العلاج.</span><span class="en">A full exam with a clear explanation of the case and the treatment plan.</span></p></div>
+    <div class="card"><div class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M18 2l4 4M15 5l4 4M7 13l4 4M3 21l3-3M14 6L6 14l4 4 8-8"/></svg></div><h3><span class="ar">تطعيمات وجدولها</span><span class="en">Vaccines &amp; schedule</span></h3><p><span class="ar">جدول تطعيم لكل قطة وكلب، وتذكير قبل كل جرعة.</span><span class="en">A vaccine plan for every cat and dog, with a reminder before each dose.</span></p></div>
+    <div class="card"><div class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M4 12h4l2-5 4 10 2-5h4"/></svg></div><h3><span class="ar">متابعة الحالات المزمنة</span><span class="en">Chronic care</span></h3><p><span class="ar">مشاكل الكلى والجلد والجهاز الهضمي، مع مواعيد مراجعة منتظمة.</span><span class="en">Kidney, skin and digestive problems, with regular check-up visits.</span></p></div>
+    <div class="card"><div class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M6 3v6a6 6 0 0 0 12 0V3M12 15v6M9 21h6"/></svg></div><h3><span class="ar">عمليات وتعقيم</span><span class="en">Surgery &amp; neutering</span></h3><p><span class="ar">تحضير قبل العملية ومتابعة بعدها خطوة بخطوة.</span><span class="en">Preparation before surgery and step-by-step aftercare.</span></p></div>
+    <div class="card"><div class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h16l-2 13H6L4 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg></div><h3><span class="ar">أكل وأدوية</span><span class="en">Food &amp; medicine</span></h3><p><span class="ar">نصيحة في الأكل المناسب، وصرف الأدوية من العيادة.</span><span class="en">Advice on the right food, and medicines dispensed at the clinic.</span></p></div>
+   </div>
+   <p class="small-note"><span class="ar">قائمة الخدمات توضيحية، والعيادة بتعدّلها من لوحة التحكم.</span><span class="en">The service list is illustrative; the clinic edits it from its panel.</span></p>
+  </div>
+ </section>
+
+ <section class="s" id="booking" style="padding-top:0">
+  <div class="wrap">
+   <div class="s-h"><span class="t"><span class="ar">الحجز</span><span class="en">Booking</span></span><h2 class="d"><span class="ar">احجز كشف من غير مكالمات ولا انتظار</span><span class="en">Book a visit without calls or waiting</span></h2><p><span class="ar">اختار الأليف وسبب الزيارة والميعاد، والطلب يوصل للعيادة على واتساب جاهز.</span><span class="en">Choose your pet, the reason and a time; the request reaches the clinic on WhatsApp, ready to confirm.</span></p></div>
+   <div class="book-g">
+    <form class="panel" id="book" novalidate>
+     <h3><span class="ar">طلب حجز</span><span class="en">Booking request</span></h3>
+     <p class="sub"><span class="ar">العيادة بتأكد الميعاد معاك على واتساب.</span><span class="en">The clinic confirms the time with you on WhatsApp.</span></p>
+     <span class="lbl"><span class="ar">الأليف</span><span class="en">Pet</span></span>
+     <div class="chips" id="pet">
+      <button type="button" class="chip" aria-pressed="true" data-en="cat" data-ar="قطة"><svg class="i"><use href="#cat"/></svg><span class="ar">قطة</span><span class="en">Cat</span></button><button type="button" class="chip" aria-pressed="false" data-en="dog" data-ar="كلب"><svg class="i"><use href="#dog"/></svg><span class="ar">كلب</span><span class="en">Dog</span></button><button type="button" class="chip" aria-pressed="false" data-en="other pet" data-ar="أليف تاني"><span class="ar">غير كده</span><span class="en">Other</span></button>
+     </div>
+     <span class="lbl"><span class="ar">سبب الزيارة</span><span class="en">Reason</span></span>
+     <div class="chips" id="why">
+      <button type="button" class="chip" aria-pressed="true" data-en="a check-up" data-ar="كشف"><span class="ar">كشف</span><span class="en">Check-up</span></button><button type="button" class="chip" aria-pressed="false" data-en="a vaccine" data-ar="تطعيم"><span class="ar">تطعيم</span><span class="en">Vaccine</span></button><button type="button" class="chip" aria-pressed="false" data-en="a follow-up" data-ar="متابعة"><span class="ar">متابعة</span><span class="en">Follow-up</span></button><button type="button" class="chip" aria-pressed="false" data-en="a surgery consultation" data-ar="استشارة عملية"><span class="ar">استشارة عملية</span><span class="en">Surgery consult</span></button><button type="button" class="chip urg" aria-pressed="false" data-en="an urgent case" data-ar="حالة طارئة" data-urg="1"><span class="ar">حالة طارئة</span><span class="en">Urgent</span></button>
+     </div>
+     <div class="urgbox" id="urgbox"><span class="ar">لو الحالة طارئة متستناش الرد: <a href="tel:+201022771218">اتصل على 01022771218</a> وانت جاي.</span><span class="en">If it's urgent, don't wait for a reply: <a href="tel:+201022771218">call 01022771218</a> on your way.</span></div>
+     <span class="lbl"><span class="ar">اليوم</span><span class="en">Day</span></span>
+     <div class="chips" id="day"></div>
+     <span class="lbl"><span class="ar">الفترة</span><span class="en">Time of day</span></span>
+     <div class="chips" id="per">
+      <button type="button" class="chip" aria-pressed="false" data-en="morning" data-ar="الصبح"><span class="ar">الصبح</span><span class="en">Morning</span></button><button type="button" class="chip" aria-pressed="false" data-en="afternoon" data-ar="بعد الضهر"><span class="ar">بعد الضهر</span><span class="en">Afternoon</span></button><button type="button" class="chip" aria-pressed="true" data-en="evening" data-ar="بالليل"><span class="ar">بالليل</span><span class="en">Evening</span></button>
+     </div>
+     <div class="two">
+      <div><label class="lbl" for="owner"><span class="ar">اسمك</span><span class="en">Your name</span></label><input class="f" id="owner" autocomplete="name"></div>
+      <div><label class="lbl" for="petname"><span class="ar">اسم الأليف</span><span class="en">Pet's name</span></label><input class="f" id="petname"></div>
+     </div>
+     <p class="err" id="err" role="alert"></p>
+     <button class="btn btn-teal" type="submit"><svg class="i" viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/></svg><span class="ar">ابعت الحجز على واتساب</span><span class="en">Send on WhatsApp</span></button>
+     <p class="fine"><span class="ar">بيفتح واتساب برسالة جاهزة للرقم 01022771218.</span><span class="en">Opens WhatsApp with a ready message to 01022771218.</span></p>
+    </form>
+    <div class="side">
+     <div class="card"><h3><svg class="i" viewBox="0 0 24 24" style="color:var(--teal)"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span class="ar">تذكير التطعيمات</span><span class="en">Vaccine reminders</span></h3><p style="color:var(--ink-2);font-size:15px;margin-top:6px"><span class="ar">بعد كل زيارة، الجرعة الجاية بتتسجل، وصاحب الأليف بيوصله تذكير على واتساب قبلها بيومين.</span><span class="en">After each visit the next dose is logged, and the owner gets a WhatsApp reminder two days before.</span></p>
+      <ul class="vlist"><li><span><span class="ar">قطط: الجرعة الأولى</span><span class="en">Kittens: first dose</span></span><span><span class="ar">مثال</span><span class="en">example</span></span></li><li><span><span class="ar">جرعة منشطة</span><span class="en">Booster</span></span><span><span class="ar">بعد ٣–٤ أسابيع</span><span class="en">3–4 weeks later</span></span></li><li><span><span class="ar">سعار وسنوي</span><span class="en">Rabies &amp; annual</span></span><span><span class="ar">كل سنة</span><span class="en">yearly</span></span></li></ul>
+      <p class="small-note"><span class="ar">الجدول الفعلي بيحدده الدكتور لكل حالة.</span><span class="en">The actual schedule is set by the vet for each pet.</span></p>
+     </div>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section class="s" id="visit" style="padding-top:0">
+  <div class="wrap visit">
+   <div class="card">
+    <span class="t" style="font-size:13.5px;font-weight:600;color:var(--teal)"><span class="ar">العنوان</span><span class="en">Find us</span></span>
+    <p class="addr"><span class="ar">٢٥ ش أحمد البراد متفرع من خلوصي، أمام حامد الإسكندراني فرع خلوصي، بجوار The Lion Cafe، شبرا مصر</span><span class="en">25 Ahmed El-Barad St, off Kholosi, opposite Hamed El-Iskandarani (Kholosi branch), next to The Lion Cafe, Shubra Masr</span></p>
+    <div class="row"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span class="ar">مفتوح ٢٤ ساعة</span><span class="en">Open 24 hours</span></div>
+    <div class="row"><svg class="i" viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><bdi class="num">010 22771218</bdi></div>
+    <div class="cta" style="margin-top:20px"><a class="btn btn-teal" href="https://wa.me/201022771218" target="_blank" rel="noopener"><span class="ar">كلّمنا واتساب</span><span class="en">WhatsApp us</span></a><a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&query=37H2%2BV4+Shubra+Cairo" target="_blank" rel="noopener"><span class="ar">الاتجاهات</span><span class="en">Directions</span></a></div>
+   </div>
+   <div class="map" aria-hidden="true">
+    <div class="road" style="left:-5%;right:-5%;top:58%;height:22px;transform:rotate(-4deg)"></div>
+    <div class="road" style="top:-5%;bottom:-5%;left:34%;width:16px;transform:rotate(10deg)"></div>
+    <span class="lm" style="left:8%;top:70%"><span class="ar">ش خلوصي</span><span class="en">Kholosi St</span></span>
+    <span class="lm" style="right:8%;top:16%">The Lion Cafe</span>
+    <div class="pin">Save Pets Clinic</div>
+   </div>
+  </div>
+ </section>
+</main>
+
+<main id="dash" hidden>
+ <div class="wrap">
+  <div class="dh"><div><h1 class="d"><span class="ar">لوحة العيادة</span><span class="en">Clinic panel</span></h1><p id="today"></p></div><span class="pill"><span class="ar">بيانات توضيحية</span><span class="en">Illustrative data</span></span></div>
+  <div class="kpis">
+   <div class="kpi"><small><span class="ar">حجوزات النهارده</span><span class="en">Today's bookings</span></small><b class="num">14</b></div>
+   <div class="kpi hot"><small><span class="ar">حالات طارئة</span><span class="en">Emergency cases</span></small><b class="num">2</b></div>
+   <div class="kpi"><small><span class="ar">تطعيمات مستحقة الأسبوع ده</span><span class="en">Vaccines due this week</span></small><b class="num">23</b></div>
+   <div class="kpi"><small><span class="ar">مراجعات متأخرة</span><span class="en">Overdue follow-ups</span></small><b class="num">5</b></div>
+  </div>
+  <div class="dg">
+   <div class="card tbl"><h3 style="margin-bottom:10px"><span class="ar">مواعيد النهارده</span><span class="en">Today's visits</span></h3>
+    <table><thead><tr><th><span class="ar">الوقت</span><span class="en">Time</span></th><th><span class="ar">الأليف</span><span class="en">Pet</span></th><th><span class="ar">السبب</span><span class="en">Reason</span></th><th><span class="ar">الحالة</span><span class="en">Status</span></th></tr></thead>
+    <tbody id="visits"></tbody></table>
+   </div>
+   <div class="card"><h3 style="margin-bottom:4px"><span class="ar">تذكيرات التطعيم</span><span class="en">Vaccine reminders to send</span></h3>
+    <div id="rem"></div>
+   </div>
+  </div>
+ </div>
+</main>
+
+<footer><div class="wrap"><span>© Save Pets Clinic · <span class="ar">د. كيرلس أنسى</span><span class="en">Dr. Kirollos Ansy</span></span><span><span class="ar">تصوّر من</span><span class="en">Concept by</span> <a href="https://otwoslabs.com" target="_blank" rel="noopener"><b>O2S Labs</b></a></span></div></footer>
+<a class="fab" href="https://wa.me/201022771218" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="i" viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5"/></svg></a>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const WA = "201022771218";
+const html = document.documentElement;
+const L = () => html.lang;
+const t = (en, ar) => L() === "en" ? en : ar;
+const sel = id => document.querySelector(`#${id} .chip[aria-pressed=true]`);
+let dayIdx = 0;
+function renderDays(){
+  const box = document.getElementById("day"); box.innerHTML = "";
+  for (let i = 0; i < 4; i++) {
+    const d = new Date(); d.setDate(d.getDate() + i);
+    const lab = i === 0 ? t("Today","النهارده") : i === 1 ? t("Tomorrow","بكرة") : d.toLocaleDateString(L() === "en" ? "en-GB" : "ar-EG", {weekday:"long"});
+    const b = document.createElement("button"); b.type = "button"; b.className = "chip";
+    b.setAttribute("aria-pressed", i === dayIdx); b.dataset.i = i; b.textContent = lab;
+    box.appendChild(b);
+  }
+}
+document.querySelectorAll(".chips").forEach(g => g.addEventListener("click", e => {
+  const c = e.target.closest(".chip"); if (!c) return;
+  g.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x === c));
+  if (g.id === "day") dayIdx = +c.dataset.i;
+  if (g.id === "why") document.getElementById("urgbox").classList.toggle("on", !!c.dataset.urg);
+}));
+document.getElementById("book").addEventListener("submit", e => {
+  e.preventDefault();
+  const owner = document.getElementById("owner").value.trim();
+  const pn = document.getElementById("petname").value.trim();
+  const err = document.getElementById("err");
+  if (!owner) { err.textContent = t("Add your name first.", "اكتب اسمك الأول."); return; }
+  err.textContent = "";
+  const p = sel("pet"), w = sel("why"), pr = sel("per"), dy = sel("day").textContent;
+  const msg = L() === "en"
+    ? `Hello Save Pets Clinic, I'm ${owner}. I'd like to book ${w.dataset.en} for my ${p.dataset.en}${pn ? " " + pn : ""}: ${dy}, ${pr.dataset.en}. What time is available?`
+    : `أهلاً Save Pets Clinic، أنا ${owner}. حابب أحجز ${w.dataset.ar} لـ${p.dataset.ar}${pn ? " (" + pn + ")" : ""}: ${dy}، ${pr.dataset.ar}. إيه الميعاد المتاح؟`;
+  window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+});
+/* dashboard (illustrative) */
+const VISITS = [["4:00","Simba","سيمبا","cat","Check-up","كشف","done"],["5:30","Rocky","روكي","dog","Vaccine","تطعيم","done"],["6:15","Mishmish","مشمش","cat","Follow-up · kidneys","متابعة · كلى","now"],["7:00","Bella","بيلا","dog","Urgent · not eating","طارئ · مش بتاكل","er"],["8:30","Loz","لوز","cat","Surgery consult","استشارة عملية","wait"],["9:45","Rex","ريكس","dog","Skin follow-up","متابعة جلدية","wait"]];
+const REM = [["Mimi","ميمي","cat","Booster · Saturday","جرعة منشطة · السبت"],["Leo","ليو","dog","Rabies · Sunday","سعار · الأحد"],["Coco","كوكو","cat","Annual · Monday","سنوي · الاثنين"],["Bobby","بوبي","dog","Booster · Tuesday","جرعة منشطة · الثلاثاء"]];
+const ST = {done:["Done","خلص",""],now:["In clinic","في العيادة",""],er:["Emergency","طوارئ","er2"],wait:["Booked","محجوز","wait"]};
+function renderDash(){
+  document.getElementById("visits").innerHTML = VISITS.map(v => `<tr><td class="num"><bdi>${v[0]}</bdi></td><td><b>${t(v[1], v[2])}</b> <small style="color:var(--ink-3)">${v[3] === "cat" ? t("cat","قطة") : t("dog","كلب")}</small></td><td>${t(v[4], v[5])}</td><td><span class="pill ${ST[v[6]][2]}">${t(ST[v[6]][0], ST[v[6]][1])}</span></td></tr>`).join("");
+  document.getElementById("rem").innerHTML = REM.map(r => `<div class="lead-i"><span class="av"><svg><use href="#${r[2]}"/></svg></span><div><b>${t(r[0], r[1])}</b><small>${t(r[3], r[4])}</small></div><button type="button">${t("Send reminder","ابعت تذكير")}</button></div>`).join("");
+}
+const toastEl = document.getElementById("toast"); let tt;
+function toast(m){ toastEl.textContent = m; toastEl.classList.add("on"); clearTimeout(tt); tt = setTimeout(() => toastEl.classList.remove("on"), 2800); }
+document.getElementById("rem").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b || b.disabled) return;
+  b.disabled = true; b.textContent = t("Sent ✓","اتبعت ✓");
+  toast(t("In the real system, the owner gets the dose date on WhatsApp automatically.","في النسخة الحقيقية، صاحب الأليف بيوصله ميعاد الجرعة على واتساب أوتوماتيك."));
+});
+document.querySelectorAll(".seg button").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll(".seg button").forEach(x => x.setAttribute("aria-selected", x === b));
+  document.getElementById("site").hidden = b.dataset.view !== "site";
+  document.getElementById("dash").hidden = b.dataset.view !== "dash";
+  window.scrollTo({top:0});
+}));
+document.getElementById("lang").addEventListener("click", () => {
+  const en = L() !== "en";
+  html.lang = en ? "en" : "ar"; html.dir = en ? "ltr" : "rtl";
+  document.title = en ? "Save Pets Clinic · Dr. Kirollos Ansy veterinary clinic · Shubra" : "Save Pets Clinic · عيادة د. كيرلس أنسى البيطرية · شبرا مصر";
+  refresh();
+});
+function refresh(){
+  document.getElementById("lang").textContent = L() === "en" ? "ع" : "EN";
+  document.getElementById("owner").placeholder = t("Your name","اسمك");
+  document.getElementById("petname").placeholder = t("e.g. Lola","مثلاً: لولا");
+  document.getElementById("today").textContent = new Date().toLocaleDateString(L() === "en" ? "en-GB" : "ar-EG", {weekday:"long", day:"numeric", month:"long"});
+  renderDays(); renderDash();
+}
+refresh();
+</script>
+<!-- o2s-beacon --><script>(function(){try{if(/[?&]team=1/.test(location.search))localStorage.setItem("o2s_team","1");if(localStorage.getItem("o2s_team")||navigator.webdriver||/Headless/i.test(navigator.userAgent)||location.protocol==="file:"||/^(localhost|127\.)/.test(location.hostname))return;navigator.sendBeacon("https://o2s-hooks.otwoslabs.workers.dev/t",JSON.stringify({d:"save-pets-clinic",p:location.pathname,r:document.referrer}))}catch(e){}})();</script></body>
+</html>

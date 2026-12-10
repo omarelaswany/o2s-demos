@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LTS English Courses · كورسات محادثة إنجليزي · مدينة نصر وأونلاين</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600&family=Baloo+Bhaijaan+2:wght@600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0B1F3A; --ink-2:#36506F; --ink-3:#6A7F98; --sky:#EAF5FD; --paper:#F6FAFE; --card:#fff; --line:rgba(11,31,58,.10);
+  --blue:#1A8FE3; --blue-d:#0F6FC0; --blue-soft:#DDEFFC; --orange:#FF5A1F; --orange-soft:#FFE6DB; --sun:#FFB21A; --green:#1FA855; --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Inter",system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html[lang=ar] body{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;line-height:1.85}
+html[lang=ar] .en, html[lang=en] .ar{display:none !important}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--blue-d);outline-offset:3px;border-radius:8px}
+bdi{unicode-bidi:isolate}
+.num{font-variant-numeric:tabular-nums}
+svg.i{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{max-width:1160px;margin:auto;padding-inline:20px}
+.d{font-family:"Montserrat",sans-serif;font-weight:800;letter-spacing:-.02em}
+html[lang=ar] .d{font-family:"Baloo Bhaijaan 2",sans-serif;font-weight:800;letter-spacing:0}
+.note{background:var(--ink);color:#CFE3F6;font-size:13px;text-align:center;padding:8px 16px}
+header{position:sticky;top:0;z-index:20;background:rgba(246,250,254,.93);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{height:68px;display:flex;align-items:center;gap:24px}
+.logo{display:flex;align-items:baseline;gap:6px;direction:ltr;white-space:nowrap}
+.logo b{font:900 30px/1 "Montserrat",sans-serif;color:var(--blue);letter-spacing:-.02em}
+.logo small{font:700 12px/1 "Montserrat",sans-serif;color:var(--blue)}
+.links{display:flex;gap:22px;font-size:15px;color:var(--ink-2)}
+.links a:hover{color:var(--ink)}
+.tools{margin-inline-start:auto;display:flex;align-items:center;gap:8px}
+.seg{display:flex;gap:3px;padding:4px;background:var(--blue-soft);border-radius:999px}
+.seg button{height:36px;padding-inline:14px;border-radius:999px;border:0;background:transparent;font-size:14px;color:var(--ink-2);cursor:pointer;white-space:nowrap}
+.seg button[aria-selected=true]{background:var(--ink);color:#fff}
+.lang{height:44px;min-width:44px;padding-inline:12px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-weight:600;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding-inline:24px;border-radius:16px;border:0;font-size:15.5px;font-weight:600;cursor:pointer;transition:background-color .15s var(--ease),transform .12s var(--ease)}
+.btn:active{transform:scale(.98)}
+.btn-or{background:var(--orange);color:#fff}.btn-or:hover{background:#E94C13}
+.btn-ink{background:var(--ink);color:#fff}.btn-ink:hover{background:#061428}
+.btn-line{background:#fff;border:1.5px solid var(--ink);color:var(--ink)}
+/* hero */
+.hero{padding:52px 0 36px}
+.hero-g{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;color:var(--blue-d);background:var(--blue-soft);padding:6px 12px;border-radius:999px}
+.kick i{width:8px;height:8px;border-radius:50%;background:var(--orange)}
+.hero h1{font-size:clamp(38px,5.2vw,66px);line-height:1.04;margin:18px 0}
+html[lang=ar] .hero h1{line-height:1.3}
+.hero h1 mark{background:none;color:var(--orange)}
+.lead{font-size:18px;color:var(--ink-2);max-width:33em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:10px 28px;margin-top:30px}
+.facts div b{display:block;font:800 26px/1.1 "Montserrat",sans-serif;color:var(--ink)}
+.facts div small{font-size:13.5px;color:var(--ink-3)}
+/* chat visual */
+.chat{background:var(--blue);border-radius:28px;padding:26px;position:relative;overflow:hidden;color:#fff}
+.chat::before{content:"";position:absolute;inset-inline-end:-60px;top:-60px;width:200px;height:200px;border-radius:50%;background:var(--sun);opacity:.9}
+.chat::after{content:"";position:absolute;inset-inline-start:-40px;bottom:-50px;width:150px;height:150px;border-radius:50%;background:var(--orange)}
+.chat-h{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:16px;font-size:13.5px;font-weight:600}
+.chat-h span.live{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.18);padding:4px 10px;border-radius:999px}
+.chat-h span.live i{width:8px;height:8px;border-radius:50%;background:#7CF0A8}
+.bub{position:relative;z-index:1;max-width:86%;padding:12px 16px;border-radius:18px;font-size:15px;line-height:1.5;margin-bottom:10px;direction:ltr;text-align:left}
+.bub.t{background:#fff;color:var(--ink);border-end-start-radius:6px}
+.bub.me{background:var(--ink);color:#fff;margin-inline-start:auto;border-end-end-radius:6px}
+html[lang=ar] .bub.t{margin-inline-start:auto;border-end-start-radius:18px;border-end-end-radius:6px}
+html[lang=ar] .bub.me{margin-inline-start:0;border-end-end-radius:18px;border-end-start-radius:6px}
+.bub small{display:block;font-size:12px;opacity:.65;margin-bottom:2px}
+.fix{text-decoration:line-through;opacity:.55}
+.ok{background:var(--sun);color:var(--ink);padding:0 4px;border-radius:4px;font-weight:600}
+.seats{position:relative;z-index:1;display:flex;gap:8px;align-items:center;margin-top:16px;font-size:13.5px}
+.seats i{width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.22);display:grid;place-items:center;font-style:normal;font-weight:700;font-size:12px}
+.seats i.on{background:#fff;color:var(--blue-d)}
+/* sections */
+.s{padding:68px 0}
+.s-h{max-width:660px;margin-bottom:32px}
+.s-h .t{font-size:13.5px;font-weight:600;color:var(--orange)}
+.s h2{font-size:clamp(28px,3.6vw,44px);line-height:1.12;margin:8px 0 12px}
+html[lang=ar] .s h2{line-height:1.35}
+.s-h p{color:var(--ink-2);font-size:17px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px}
+.card .ic{width:46px;height:46px;border-radius:14px;background:var(--orange-soft);color:var(--orange);display:grid;place-items:center;margin-bottom:14px}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p{color:var(--ink-2);font-size:15px}
+/* levels */
+.lvls{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.lv{border-radius:22px;padding:22px;background:#fff;border:1px solid var(--line);position:relative}
+.lv .n{font:900 40px/1 "Montserrat",sans-serif;color:var(--blue);direction:ltr;display:block}
+.lv:nth-child(2) .n{color:#1479C4}.lv:nth-child(3) .n{color:#0F5E9C}.lv:nth-child(4) .n{color:var(--ink)}
+.lv b{display:block;margin:10px 0 4px;font-size:16.5px}
+.lv p{color:var(--ink-2);font-size:14.5px}
+.lv .tag{display:inline-block;margin-top:10px;font-size:12.5px;padding:3px 10px;border-radius:999px;background:var(--blue-soft);color:var(--blue-d)}
+.lv .tag.on{background:var(--orange-soft);color:#C2400F}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.step{display:flex;gap:14px;align-items:flex-start;background:var(--sky);border-radius:18px;padding:18px}
+.step i{flex:none;width:34px;height:34px;border-radius:10px;background:var(--ink);color:#fff;display:grid;place-items:center;font:800 15px/1 "Montserrat",sans-serif;font-style:normal}
+.step b{display:block;font-size:15.5px}
+.step small{display:block;color:var(--ink-2);font-size:14px}
+/* booking */
+.book-g{display:grid;grid-template-columns:1.25fr .75fr;gap:20px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px}
+.panel h3{font-size:20px;margin-bottom:4px}
+.panel .sub{color:var(--ink-3);font-size:14.5px;margin-bottom:6px}
+.lbl{display:block;font-size:14px;font-weight:600;margin:18px 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:8px 16px;border-radius:12px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-size:15px;text-align:start}
+.chip small{display:block;font-size:12.5px;color:var(--ink-3)}
+.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip[aria-pressed=true] small{color:#B9CCE2}
+.chip:disabled{opacity:.4;cursor:not-allowed}
+.lvpick{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:6px}
+.lvpick .chip{padding:8px 0;text-align:center;font-weight:700}
+.lvpick .chip.wide{grid-column:span 9;font-weight:600}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+input.f{width:100%;height:50px;border-radius:14px;border:1.5px solid var(--line);padding-inline:16px;background:#fff;font-size:16px}
+input.f:focus{outline:none;border-color:var(--ink)}
+.err{color:#C2400F;font-size:14px;min-height:1.6em;margin-top:8px}
+.panel .btn{width:100%;margin-top:4px}
+.fine{font-size:13px;color:var(--ink-3);margin-top:10px}
+.sum{background:var(--ink);color:#fff;border-radius:24px;padding:24px;position:sticky;top:90px}
+.sum h3{font-size:17px;margin-bottom:12px;color:#CFE3F6}
+.sum dl{display:grid;gap:10px;font-size:15px}
+.sum dl div{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid rgba(255,255,255,.12);padding-bottom:10px}
+.sum dt{color:#9DB4CE}
+.sum dd{font-weight:600;text-align:end}
+.price{margin-top:16px;background:rgba(255,255,255,.08);border-radius:16px;padding:14px}
+.price b{font:800 26px/1.2 "Montserrat",sans-serif;color:var(--sun)}
+.price small{display:block;color:#B9CCE2;font-size:13px}
+.pay{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.pay span{font-size:12.5px;background:rgba(255,255,255,.12);padding:4px 10px;border-radius:999px}
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.addr{font-size:18px;font-weight:600;margin:6px 0 14px}
+.row{display:flex;gap:10px;align-items:flex-start;color:var(--ink-2);margin-top:10px;font-size:15.5px}
+.row svg{margin-top:4px;color:var(--blue-d)}
+.map{border-radius:24px;background:repeating-linear-gradient(0deg,transparent 0 40px,rgba(11,31,58,.05) 40px 41px),repeating-linear-gradient(90deg,transparent 0 40px,rgba(11,31,58,.05) 40px 41px),var(--blue-soft);min-height:280px;position:relative;overflow:hidden;border:1px solid var(--line)}
+.map .road{position:absolute;background:#fff;border:1px solid var(--line)}
+.map .rd-l{position:absolute;font-size:12.5px;font-weight:600;color:var(--ink-3);background:rgba(255,255,255,.8);padding:2px 8px;border-radius:6px}
+.map .pin{position:absolute;inset-inline-start:44%;top:30%;background:var(--orange);color:#fff;border-radius:14px;padding:8px 12px;font-size:13.5px;font-weight:600;white-space:nowrap}
+.map .pin::after{content:"";position:absolute;bottom:-7px;inset-inline-start:16px;border:7px solid transparent;border-top-color:var(--orange);border-bottom:0}
+footer{padding:40px 0 60px;border-top:1px solid var(--line);color:var(--ink-3);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+.fab{position:fixed;inset-inline-end:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.fab svg{width:26px;height:26px}
+/* dashboard */
+#dash{padding:34px 0 80px}
+.dh{display:flex;flex-wrap:wrap;align-items:end;gap:12px;justify-content:space-between;margin-bottom:22px}
+.dh h1{font-size:30px}
+.dh p{color:var(--ink-3)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:18px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px}
+.kpi small{color:var(--ink-3);font-size:13.5px}
+.kpi b{display:block;font:800 30px/1.2 "Montserrat",sans-serif;margin-top:4px}
+.kpi.hot{background:var(--orange-soft);border-color:transparent}
+.dg{display:grid;grid-template-columns:1.35fr 1fr;gap:18px}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th{font-weight:600;color:var(--ink-3);text-align:start;padding:10px 8px;border-bottom:1px solid var(--line);font-size:13px}
+td{padding:11px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
+.dots{display:flex;gap:4px}
+.dots i{width:12px;height:12px;border-radius:50%;background:var(--blue-soft)}
+.dots i.on{background:var(--blue)}
+.pill{display:inline-block;font-size:12.5px;padding:3px 10px;border-radius:999px;background:var(--blue-soft);color:var(--blue-d);white-space:nowrap}
+.pill.full{background:var(--orange-soft);color:#C2400F}
+.lead-i{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.lead-i:last-child{border-bottom:0}
+.av{width:38px;height:38px;border-radius:50%;background:var(--blue-soft);display:grid;place-items:center;font-weight:700;color:var(--blue-d);flex:none}
+.lead-i b{display:block;font-size:15px}
+.lead-i small{color:var(--ink-3);font-size:13px}
+.lead-i button{margin-inline-start:auto;height:38px;padding-inline:14px;border-radius:12px;border:1.5px solid var(--ink);background:#fff;cursor:pointer;font-size:13.5px;white-space:nowrap}
+.lead-i button:disabled{border-color:var(--line);color:var(--ink-3);cursor:default}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--ink);color:#fff;padding:12px 18px;border-radius:14px;font-size:14.5px;max-width:min(92vw,480px);transition:.25s var(--ease);z-index:40;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (max-width:980px){
+  .links{display:none}
+  .hero-g,.book-g,.visit,.dg{grid-template-columns:minmax(0,1fr)}
+  .grid4,.lvls{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps{grid-template-columns:1fr}
+  .kpis{grid-template-columns:repeat(2,1fr)}
+  .sum{position:static}
+}
+@media (max-width:560px){
+  .logo small{display:none}
+  .seg button{padding-inline:10px;font-size:13px}
+  .nav{gap:10px}
+  .hero{padding-top:34px}
+  .s{padding:50px 0}
+  .facts{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 14px}
+  .facts div b{font-size:22px}
+  .grid4,.lvls{grid-template-columns:minmax(0,1fr)}
+  .lvpick{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .lvpick .chip.wide{grid-column:span 4}
+  .two{grid-template-columns:minmax(0,1fr)}
+  .panel,.chat{padding:20px}
+  .tbl{overflow-x:auto}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none !important;scroll-behavior:auto !important}}
+</style>
+</head>
+<body>
+<div class="note"><span class="ar">تصوّر مقترح من O2S Labs لـ LTS English Courses. المواعيد والأرقام والأسماء في لوحة التسجيل توضيحية.</span><span class="en">A concept by O2S Labs for LTS English Courses. Names and figures in the admissions board are illustrative.</span></div>
+<header>
+ <div class="wrap nav">
+  <a class="logo" href="#top" aria-label="LTS English Courses"><b>LTS</b><small>English Courses</small></a>
+  <nav class="links" aria-label="Sections">
+   <a href="#how"><span class="ar">الكورس</span><span class="en">The course</span></a>
+   <a href="#levels"><span class="ar">المستويات</span><span class="en">Levels</span></a>
+   <a href="#book"><span class="ar">المواعيد والحجز</span><span class="en">Schedule</span></a>
+   <a href="#visit"><span class="ar">العنوان</span><span class="en">Location</span></a>
+  </nav>
+  <div class="tools">
+   <div class="seg" role="tablist"><button role="tab" aria-selected="true" data-view="site"><span class="ar">الموقع</span><span class="en">Website</span></button><button role="tab" aria-selected="false" data-view="dash"><span class="ar">لوحة التسجيل</span><span class="en">Admissions</span></button></div>
+   <button class="lang" id="lang" type="button" aria-label="Switch language">EN</button>
+  </div>
+ </div>
+</header>
+
+<main id="site">
+ <section class="hero" id="top">
+  <div class="wrap hero-g">
+   <div>
+    <span class="kick"><i></i><span class="ar">مستويات يناير · في مدينة نصر أو أونلاين</span><span class="en">January levels · Nasr City or online</span></span>
+    <h1 class="d"><span class="ar">اتكلم إنجليزي <mark>من غير ما تترجم</mark> في دماغك</span><span class="en">Speak English <mark>without translating</mark> in your head</span></h1>
+    <p class="lead"><span class="ar">كورس محادثة بس: مفيش شرح قواعد ولا حفظ كلمات. انت اللي بتتكلم، والمحاضر بيصحح أخطاءك ويديك فيدباك على الطلاقة والنطق. اختار ميعادك واحجز في دقيقة.</span><span class="en">A conversation-only course: no grammar lectures, no word lists. You do the talking; your instructor corrects your mistakes and gives feedback on fluency and pronunciation. Pick your slot and book in a minute.</span></p>
+    <div class="cta">
+     <a class="btn btn-or" href="#book"><span class="ar">اختار ميعادك</span><span class="en">Choose your slot</span></a>
+     <a class="btn btn-line" href="#book" id="heroTest"><span class="ar">مش عارف مستواك؟</span><span class="en">Not sure of your level?</span></a>
+    </div>
+    <div class="facts">
+     <div><b class="num">8</b><small><span class="ar">سيشنز في المستوى</span><span class="en">sessions per level</span></small></div>
+     <div><b class="num">1:45</b><small><span class="ar">مدة السيشن</span><span class="en">per session</span></small></div>
+     <div><b class="num"><bdi dir="ltr">4–5</bdi></b><small><span class="ar">طلاب في الكلاس</span><span class="en">students per class</span></small></div>
+    </div>
+   </div>
+   <div class="chat" aria-label="Example of in-class feedback">
+    <div class="chat-h"><span><span class="ar">سيشن محادثة · ليفل 4</span><span class="en">Conversation session · Level 4</span></span><span class="live"><i></i><span class="ar">لايف</span><span class="en">Live</span></span></div>
+    <div class="bub me"><small>Student</small>Yesterday I <span class="fix">go</span> to the club and I <span class="fix">was very enjoy</span>.</div>
+    <div class="bub t"><small>Instructor</small>Nice! Yesterday I <span class="ok">went</span> to the club and I <span class="ok">really enjoyed it</span>. What did you do there?</div>
+    <div class="bub me"><small>Student</small>I played squash with my friends. I really enjoyed it!</div>
+    <div class="seats"><i class="on">1</i><i class="on">2</i><i class="on">3</i><i class="on">4</i><i>5</i><span><span class="ar">مكان واحد فاضي في الكلاس ده</span><span class="en">One seat left in this class</span></span></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="s" id="how" style="padding-top:20px">
+  <div class="wrap">
+   <div class="s-h"><span class="t"><span class="ar">الكورس لمين</span><span class="en">Who it's for</span></span><h2 class="d"><span class="ar">لو عارف إنجليزي بس الكلام بيقف عند لسانك</span><span class="en">If you know English but the words get stuck</span></h2><p><span class="ar">الكورس مش أكاديمي ومش للمبتدئين أو الأطفال. معمول للي محتاج يتكلم بثقة في الشغل والسفر والانترفيوهات.</span><span class="en">It isn't academic and isn't for beginners or kids. It's built for people who need to speak with confidence at work, when travelling and in interviews.</span></p></div>
+   <div class="grid4">
+    <div class="card"><div class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M4 12h4l3-8 3 16 3-8h3"/></svg></div><h3><span class="ar">طلاقة أسرع</span><span class="en">Faster fluency</span></h3><p><span class="ar">وقت تفكير أقل، وكسوف وقلة ثقة أقل.</span><span class="en">Less thinking time, less shyness, more confidence.</span></p></div>
+    <div class="card"><div class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M12 3a3 3 0 0 1 3 3v6a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3z"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></div><h3><span class="ar">نطق أوضح</span><span class="en">Clearer pronunciation</span></h3><p><span class="ar">تظبيط النطق والتخلص من النطق المصري.</span><span class="en">Polish your pronunciation and soften the Egyptian accent.</span></p></div>
+    <div class="card"><div class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16l-1 4z"/><path d="M14 6l3 3"/></svg></div><h3><span class="ar">تصحيح وقت الكلام</span><span class="en">Corrected as you speak</span></h3><p><span class="ar">الجرامر والمفردات بتتصحح جوه سياق الكلام نفسه.</span><span class="en">Grammar and vocabulary corrected in the flow of conversation.</span></p></div>
+    <div class="card"><div class="ic"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div><h3><span class="ar">حضوري أو أونلاين</span><span class="en">In person or online</span></h3><p><span class="ar">في الفرع بمدينة نصر، أو لايف أونلاين من أي مكان.</span><span class="en">At the Nasr City branch, or live online from anywhere.</span></p></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="s" id="levels" style="padding-top:0">
+  <div class="wrap">
+   <div class="s-h"><span class="t"><span class="ar">٨ مستويات</span><span class="en">8 levels</span></span><h2 class="d"><span class="ar">كل مستوى شهر، وكل شهر خطوة</span><span class="en">One month per level, one step a month</span></h2><p><span class="ar">مكالمة تحديد المستوى في البداية بتحدد تبدأ منين. تحديد المستوى بيتدفع مرة واحدة بس.</span><span class="en">A placement call at the start decides where you begin. You pay for placement only once.</span></p></div>
+   <div class="lvls">
+    <div class="lv"><span class="n">1–2</span><b>Barely capable</b><p><span class="ar">بتفهم وبتقول جمل بسيطة، بس محتاج وقت كتير عشان ترد.</span><span class="en">You understand and form simple sentences, but answering takes time.</span></p><span class="tag"><span class="ar">حضوري · أونلاين</span><span class="en">In person · online</span></span></div>
+    <div class="lv"><span class="n">3–4</span><b>Somewhat comfortable</b><p><span class="ar">بتتكلم في مواضيع يومية، والهدف تكسر التردد وتظبط الأخطاء المتكررة.</span><span class="en">You handle everyday topics; the aim is to break hesitation and fix repeat mistakes.</span></p><span class="tag"><span class="ar">حضوري · أونلاين</span><span class="en">In person · online</span></span></div>
+    <div class="lv"><span class="n">5–6</span><b><span class="ar">متقدم</span><span class="en">Advanced</span></b><p><span class="ar">نقاشات أطول وآراء ومواقف شغل، مع تعبيرات أدق.</span><span class="en">Longer discussions, opinions and work situations, with more precise expressions.</span></p><span class="tag on"><span class="ar">بعض المستويات أونلاين بس</span><span class="en">Some levels online only</span></span></div>
+    <div class="lv"><span class="n">7–8</span><b><span class="ar">آخر المشوار</span><span class="en">The final stretch</span></b><p><span class="ar">برزنتيشنز ونقاشات مفتوحة لحد ما الكلام يطلع لوحده.</span><span class="en">Presentations and open debate until speaking comes naturally.</span></p><span class="tag on"><span class="ar">بعض المستويات أونلاين بس</span><span class="en">Some levels online only</span></span></div>
+   </div>
+   <div class="steps">
+    <div class="step"><i>1</i><div><b><span class="ar">بتحضر الـ8 سيشنز لايف</span><span class="en">Attend all 8 live sessions</span></b><small><span class="ar">في الميعاد اللي اخترته، مرتين في الأسبوع.</span><span class="en">At the slot you chose, twice a week.</span></small></div></div>
+    <div class="step"><i>2</i><div><b><span class="ar">بتبعت فيديو تاسك</span><span class="en">Send a video task</span></b><small><span class="ar">بعد كل محاضرة، للمحاضر بتاعك.</span><span class="en">After every session, to your instructor.</span></small></div></div>
+    <div class="step"><i>3</i><div><b><span class="ar">بتحضّر برزنتيشن</span><span class="en">Prepare a presentation</span></b><small><span class="ar">لكل سيشن، والتسجيلات والسلايدز بتوصلك على تليجرام.</span><span class="en">For each session; recordings and slides arrive on Telegram.</span></small></div></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="s" id="schedule" style="padding-top:0">
+  <div class="wrap">
+   <div class="s-h"><span class="t"><span class="ar">الحجز</span><span class="en">Booking</span></span><h2 class="d"><span class="ar">اختار مستواك وميعادك، والطلب يوصلنا جاهز</span><span class="en">Pick your level and slot; your request arrives ready</span></h2><p><span class="ar">بدل الفورم ورسايل "السعر كام؟": اختار كل حاجة هنا، والطلب يتبعت على واتساب LTS برسالة فيها كل التفاصيل.</span><span class="en">Instead of a form and "how much?" messages: choose everything here and the request goes to LTS on WhatsApp with every detail filled in.</span></p></div>
+   <div class="book-g">
+    <form class="panel" id="book" novalidate>
+     <h3><span class="ar">احجز مكانك في مستويات يناير</span><span class="en">Reserve a seat in the January levels</span></h3>
+     <p class="sub"><span class="ar">الكلاس ٤–٥ طلاب، فالأماكن في كل ميعاد محدودة.</span><span class="en">Classes are 4–5 students, so each slot has few seats.</span></p>
+     <span class="lbl"><span class="ar">المستوى</span><span class="en">Level</span></span>
+     <div class="chips lvpick" id="lvl">
+      <button type="button" class="chip wide" aria-pressed="true" data-v="0"><span class="ar">مش عارف مستواي، عايز مكالمة تحديد مستوى</span><span class="en">I don't know my level, book a placement call</span></button>
+      <button type="button" class="chip" aria-pressed="false" data-v="1">1</button><button type="button" class="chip" aria-pressed="false" data-v="2">2</button><button type="button" class="chip" aria-pressed="false" data-v="3">3</button><button type="button" class="chip" aria-pressed="false" data-v="4">4</button><button type="button" class="chip" aria-pressed="false" data-v="5">5</button><button type="button" class="chip" aria-pressed="false" data-v="6">6</button><button type="button" class="chip" aria-pressed="false" data-v="7">7</button><button type="button" class="chip" aria-pressed="false" data-v="8">8</button>
+     </div>
+     <span class="lbl"><span class="ar">النظام</span><span class="en">Format</span></span>
+     <div class="chips" id="fmt">
+      <button type="button" class="chip" aria-pressed="true" data-k="center"><span class="ar">في الفرع · مدينة نصر</span><span class="en">At the branch · Nasr City</span></button><button type="button" class="chip" aria-pressed="false" data-k="online"><span class="ar">أونلاين لايف</span><span class="en">Live online</span></button>
+     </div>
+     <span class="lbl"><span class="ar">الأيام</span><span class="en">Days</span></span>
+     <div class="chips" id="days">
+      <button type="button" class="chip" aria-pressed="true" data-k="0"><span class="ar">سبت وتلات</span><span class="en">Sat &amp; Tue</span></button><button type="button" class="chip" aria-pressed="false" data-k="1"><span class="ar">حد وأربع</span><span class="en">Sun &amp; Wed</span></button><button type="button" class="chip" aria-pressed="false" data-k="2"><span class="ar">اتنين وخميس</span><span class="en">Mon &amp; Thu</span></button>
+     </div>
+     <span class="lbl"><span class="ar">الميعاد</span><span class="en">Time</span></span>
+     <div class="chips" id="time">
+      <button type="button" class="chip" aria-pressed="false" data-k="0"><bdi class="num">5:00 – 6:45</bdi></button><button type="button" class="chip" aria-pressed="true" data-k="1"><bdi class="num">7:00 – 8:45</bdi></button><button type="button" class="chip" aria-pressed="false" data-k="2"><bdi class="num">9:00 – 10:45</bdi></button>
+     </div>
+     <div class="two">
+      <div><label class="lbl" for="name"><span class="ar">اسمك بالإنجليزي</span><span class="en">Your name in English</span></label><input class="f" id="name" autocomplete="name" dir="ltr"></div>
+      <div><label class="lbl" for="city"><span class="ar">بتتكلم من</span><span class="en">Joining from</span></label><input class="f" id="city"></div>
+     </div>
+     <p class="err" id="err" role="alert"></p>
+     <button class="btn btn-or" type="submit"><svg class="i" viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/></svg><span class="ar">ابعت الحجز على واتساب</span><span class="en">Send booking on WhatsApp</span></button>
+     <p class="fine"><span class="ar">بيفتح واتساب برسالة جاهزة للرقم 01065689778.</span><span class="en">Opens WhatsApp with a ready message to 01065689778.</span></p>
+    </form>
+    <aside class="sum" aria-live="polite">
+     <h3><span class="ar">ملخص الحجز</span><span class="en">Your booking</span></h3>
+     <dl>
+      <div><dt><span class="ar">المستوى</span><span class="en">Level</span></dt><dd id="sLv"></dd></div>
+      <div><dt><span class="ar">النظام</span><span class="en">Format</span></dt><dd id="sFm"></dd></div>
+      <div><dt><span class="ar">المواعيد</span><span class="en">Schedule</span></dt><dd id="sTm"></dd></div>
+     </dl>
+     <div class="price">
+      <small><span class="ar">سعر المستوى، شامل كتاب المحادثات</span><span class="en">Price per level, conversation book included</span></small>
+      <b class="num"><span class="ar">من 1,399 ج.م</span><span class="en">from EGP 1,399</span></b>
+      <small><span class="ar">+ تحديد المستوى مرة واحدة · 60 دولار للمقيمين برا مصر</span><span class="en">+ one-time placement · USD 60 if you live outside Egypt</span></small>
+      <div class="pay"><span><span class="ar">فودافون كاش</span><span class="en">Vodafone Cash</span></span><span><span class="ar">كارت أونلاين</span><span class="en">Card online</span></span></div>
+     </div>
+     <p class="fine" style="color:#9DB4CE"><span class="ar">الأسعار كما على lts-english.com حالياً، وبتتحدث من لوحة التسجيل.</span><span class="en">Prices as currently shown on lts-english.com; updated from the admissions board.</span></p>
+    </aside>
+   </div>
+  </div>
+ </section>
+
+ <section class="s" id="visit" style="padding-top:0">
+  <div class="wrap visit">
+   <div class="card">
+    <span class="t" style="font-size:13.5px;font-weight:600;color:var(--orange)"><span class="ar">الفرع</span><span class="en">The branch</span></span>
+    <p class="addr"><span class="ar">٢١ ش محمد يوسف موسى، من امتداد مصطفى النحاس (علي أمين)، الدور التاني، عمارة تيتانيوم جيم، مدينة نصر</span><span class="en">21 Mohamed Youssef Moussa St, off Mostafa El-Nahhas extension (Ali Amin), 2nd floor, Titanium Gym building, Nasr City</span></p>
+    <div class="row"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span class="ar">مواعيد الكلاسات بالليل: من ٥ لحد ١٠:٤٥</span><span class="en">Evening classes from 5:00 to 10:45 pm</span></div>
+    <div class="row"><svg class="i" viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><bdi class="num">010 65689778</bdi></div>
+    <div class="cta" style="margin-top:20px"><a class="btn btn-ink" href="https://wa.me/201065689778" target="_blank" rel="noopener"><span class="ar">كلمنا واتساب</span><span class="en">WhatsApp us</span></a><a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&query=LTS+English+Courses+Nasr+City" target="_blank" rel="noopener"><span class="ar">الاتجاهات</span><span class="en">Directions</span></a></div>
+   </div>
+   <div class="map" aria-hidden="true">
+    <div class="road" style="left:-5%;right:-5%;top:56%;height:24px;transform:rotate(-6deg)"></div>
+    <div class="road" style="top:-5%;bottom:-5%;left:30%;width:18px;transform:rotate(14deg)"></div>
+    <span class="rd-l" style="left:8%;top:66%"><span class="ar">امتداد مصطفى النحاس</span><span class="en">Mostafa El-Nahhas ext.</span></span>
+    <div class="pin">LTS English Courses</div>
+   </div>
+  </div>
+ </section>
+</main>
+
+<main id="dash" hidden>
+ <div class="wrap">
+  <div class="dh"><div><h1 class="d"><span class="ar">لوحة التسجيل · يناير</span><span class="en">Admissions board · January</span></h1><p id="today"></p></div><span class="pill"><span class="ar">بيانات توضيحية</span><span class="en">Illustrative data</span></span></div>
+  <div class="kpis">
+   <div class="kpi hot"><small><span class="ar">حجوزات جديدة من الموقع</span><span class="en">New bookings from the site</span></small><b class="num">37</b></div>
+   <div class="kpi"><small><span class="ar">مكالمات تحديد مستوى مستنية</span><span class="en">Placement calls waiting</span></small><b class="num">12</b></div>
+   <div class="kpi"><small><span class="ar">كلاسات يناير</span><span class="en">January classes</span></small><b class="num">18</b></div>
+   <div class="kpi"><small><span class="ar">أماكن فاضية</span><span class="en">Open seats</span></small><b class="num">21</b></div>
+  </div>
+  <div class="dg">
+   <div class="card tbl"><h3 style="margin-bottom:10px"><span class="ar">الكلاسات وأماكنها</span><span class="en">Classes and seats</span></h3>
+    <table><thead><tr><th><span class="ar">المستوى</span><span class="en">Level</span></th><th><span class="ar">الأيام</span><span class="en">Days</span></th><th><span class="ar">الميعاد</span><span class="en">Time</span></th><th><span class="ar">النظام</span><span class="en">Format</span></th><th><span class="ar">الأماكن</span><span class="en">Seats</span></th></tr></thead>
+    <tbody id="classes"></tbody></table>
+   </div>
+   <div class="card"><h3 style="margin-bottom:4px"><span class="ar">مكالمات تحديد المستوى</span><span class="en">Placement calls to make</span></h3>
+    <div id="leads"></div>
+   </div>
+  </div>
+ </div>
+</main>
+
+<footer><div class="wrap"><span>© LTS English Courses</span><span><span class="ar">تصوّر من</span><span class="en">Concept by</span> <a href="https://otwoslabs.com" target="_blank" rel="noopener"><b>O2S Labs</b></a></span></div></footer>
+<a class="fab" href="https://wa.me/201065689778" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="i" viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5"/></svg></a>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const WA = "201065689778";
+const html = document.documentElement;
+const L = () => html.lang;
+const t = (en, ar) => L() === "en" ? en : ar;
+const DAYS = [["Sat & Tue","سبت وتلات"],["Sun & Wed","حد وأربع"],["Mon & Thu","اتنين وخميس"]];
+const TIMES = ["5:00–6:45","7:00–8:45","9:00–10:45"];
+const sel = id => document.querySelector(`#${id} .chip[aria-pressed=true]`);
+document.querySelectorAll(".chips").forEach(g => g.addEventListener("click", e => {
+  const c = e.target.closest(".chip"); if (!c || c.disabled) return;
+  g.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x === c));
+  syncOnline(); summary();
+}));
+function syncOnline(){
+  const lv = +sel("lvl").dataset.v;
+  const center = document.querySelector('#fmt [data-k="center"]');
+  const adv = lv >= 5;
+  center.disabled = adv;
+  if (adv && center.getAttribute("aria-pressed") === "true") {
+    center.setAttribute("aria-pressed","false");
+    document.querySelector('#fmt [data-k="online"]').setAttribute("aria-pressed","true");
+  }
+}
+function summary(){
+  const lv = +sel("lvl").dataset.v;
+  document.getElementById("sLv").textContent = lv ? t(`Level ${lv}`, `ليفل ${lv}`) : t("Placement call first","مكالمة تحديد مستوى الأول");
+  document.getElementById("sFm").textContent = sel("fmt").dataset.k === "online" ? t("Live online","أونلاين لايف") : t("Nasr City branch","فرع مدينة نصر");
+  const d = DAYS[+sel("days").dataset.k], tm = TIMES[+sel("time").dataset.k];
+  document.getElementById("sTm").innerHTML = `${t(d[0], d[1])} · <bdi dir="ltr">${tm}</bdi>`;
+}
+document.getElementById("heroTest").addEventListener("click", () => {
+  document.querySelectorAll("#lvl .chip").forEach(c => c.setAttribute("aria-pressed", c.dataset.v === "0"));
+  syncOnline(); summary();
+});
+document.getElementById("book").addEventListener("submit", e => {
+  e.preventDefault();
+  const nm = document.getElementById("name").value.trim();
+  const city = document.getElementById("city").value.trim();
+  const err = document.getElementById("err");
+  if (!nm) { err.textContent = t("Add your name first.", "اكتب اسمك الأول."); return; }
+  err.textContent = "";
+  const lv = +sel("lvl").dataset.v, on = sel("fmt").dataset.k === "online";
+  const d = DAYS[+sel("days").dataset.k], tm = TIMES[+sel("time").dataset.k];
+  const msg = L() === "en"
+    ? `Hello LTS, I'm ${nm}${city ? " from " + city : ""}. I'd like to join the January conversation levels: ${lv ? "Level " + lv : "I need a placement call first"}, ${on ? "online" : "at the Nasr City branch"}, ${d[0]}, ${tm}. Is there a seat?`
+    : `أهلاً LTS، أنا ${nm}${city ? " من " + city : ""}. حابب أحجز في مستويات محادثة يناير: ${lv ? "ليفل " + lv : "محتاج مكالمة تحديد مستوى الأول"}، ${on ? "أونلاين" : "في فرع مدينة نصر"}، ${d[1]} ${tm}. فيه مكان؟`;
+  window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+});
+/* dashboard (illustrative) */
+const CLASSES = [[2,0,1,"c",4],[3,1,1,"c",5],[4,0,2,"c",3],[4,2,0,"o",2],[5,1,2,"o",5],[6,2,1,"o",4],[7,0,2,"o",1],[8,1,0,"o",3]];
+const LEADS = [["Mostafa","مصطفى","Booked Sun & Wed 7:00","حجز حد وأربع ٧:٠٠","4 min","من ٤ دقايق"],["Habiba","حبيبة","Online · from Alexandria","أونلاين · من إسكندرية","22 min","من ٢٢ دقيقة"],["Omar","عمر","Wants level 5, online","عايز ليفل ٥ أونلاين","1 h","من ساعة"],["Salma","سلمى","From Riyadh · USD","من الرياض · بالدولار","2 h","من ساعتين"]];
+function renderDash(){
+  document.getElementById("classes").innerHTML = CLASSES.map(c => {
+    const full = c[4] >= 5;
+    const dots = Array.from({length:5}, (_, i) => `<i class="${i < c[4] ? "on" : ""}"></i>`).join("");
+    return `<tr><td><b>${t("Level","ليفل")} ${c[0]}</b></td><td>${t(DAYS[c[1]][0], DAYS[c[1]][1])}</td><td class="num"><bdi>${TIMES[c[2]]}</bdi></td><td>${c[3] === "o" ? t("Online","أونلاين") : t("Branch","الفرع")}</td><td><div class="dots" title="${c[4]}/5">${dots}</div>${full ? ` <span class="pill full">${t("Full","مكتمل")}</span>` : ""}</td></tr>`;
+  }).join("");
+  document.getElementById("leads").innerHTML = LEADS.map(l => `<div class="lead-i"><span class="av">${t(l[0], l[1])[0]}</span><div><b>${t(l[0], l[1])}</b><small>${t(l[2], l[3])} · ${t(l[4], l[5])}</small></div><button type="button">${t("Schedule call","حدد المكالمة")}</button></div>`).join("");
+}
+const toastEl = document.getElementById("toast"); let tt;
+function toast(m){ toastEl.textContent = m; toastEl.classList.add("on"); clearTimeout(tt); tt = setTimeout(() => toastEl.classList.remove("on"), 2800); }
+document.getElementById("leads").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b || b.disabled) return;
+  b.disabled = true; b.textContent = t("Sent ✓","اتبعت ✓");
+  toast(t("In the real system, the student gets the call time on WhatsApp and the class seat is held.","في النسخة الحقيقية، الطالب بيوصله ميعاد المكالمة على واتساب ومكانه في الكلاس بيتحجز."));
+});
+document.querySelectorAll(".seg button").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll(".seg button").forEach(x => x.setAttribute("aria-selected", x === b));
+  document.getElementById("site").hidden = b.dataset.view !== "site";
+  document.getElementById("dash").hidden = b.dataset.view !== "dash";
+  window.scrollTo({top:0});
+}));
+document.getElementById("lang").addEventListener("click", () => {
+  const en = L() !== "en";
+  html.lang = en ? "en" : "ar"; html.dir = en ? "ltr" : "rtl";
+  document.title = en ? "LTS English Courses · English conversation courses · Nasr City & online" : "LTS English Courses · كورسات محادثة إنجليزي · مدينة نصر وأونلاين";
+  refresh();
+});
+function refresh(){
+  document.getElementById("lang").textContent = L() === "en" ? "ع" : "EN";
+  document.getElementById("name").placeholder = "Ahmed Ali";
+  document.getElementById("city").placeholder = t("Cairo, Giza, abroad…","القاهرة، الجيزة، برا مصر…");
+  document.getElementById("today").textContent = new Date().toLocaleDateString(L() === "en" ? "en-GB" : "ar-EG", {weekday:"long", day:"numeric", month:"long"});
+  summary(); renderDash();
+}
+const qs = new URLSearchParams(location.search);
+if (qs.get("lang") === "en") { html.lang = "en"; html.dir = "ltr"; }
+if (qs.get("view") === "dash") document.querySelector('.seg [data-view="dash"]').click();
+refresh();
+</script>
+<!-- o2s-beacon --><script>(function(){try{if(/[?&]team=1/.test(location.search))localStorage.setItem("o2s_team","1");if(localStorage.getItem("o2s_team")||navigator.webdriver||/Headless/i.test(navigator.userAgent)||location.protocol==="file:"||/^(localhost|127\.)/.test(location.hostname))return;navigator.sendBeacon("https://o2s-hooks.otwoslabs.workers.dev/t",JSON.stringify({d:"lts-english-courses",p:location.pathname,r:document.referrer}))}catch(e){}})();</script></body>
+</html>
