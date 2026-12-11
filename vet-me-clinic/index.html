@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vet Me · العيادة البيطرية الحديثة · العباسية وعزبة النخل</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@600;700;800&family=Cairo:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#1747A6; --blue-d:#0F3279; --blue-s:#E7EEFB; --sun:#FFC529; --sun-d:#E0A800; --sun-s:#FFF6D9;
+  --bg:#FFFCF4; --ink:#14213D; --ink-2:#4A556E; --ink-3:#808AA0; --line:rgba(20,33,61,.12);
+  --coral:#E8553D; --mint:#1F9E6E; --mint-s:#E3F5EC; --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Nunito",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html[lang=ar] body{font-family:"Cairo",system-ui,sans-serif;line-height:1.8}
+html[lang=ar] .en, html[lang=en] .ar{display:none !important}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:8px}
+.num{font-variant-numeric:tabular-nums lining-nums;direction:ltr;unicode-bidi:isolate}
+html[lang=ar] .tm.num,html[lang=ar] .slot.num,html[lang=ar] .when.num{direction:rtl}
+svg.i{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{max-width:1160px;margin:auto;padding-inline:20px}
+.d{font-family:"Nunito",sans-serif;font-weight:800;letter-spacing:-.02em}
+html[lang=ar] .d{font-family:"Baloo Bhaijaan 2","Cairo",sans-serif;font-weight:800;letter-spacing:0}
+.note{background:var(--blue-d);color:#D6E0F7;font-size:13px;text-align:center;padding:8px 16px}
+.note b{color:var(--sun)}
+header{position:sticky;top:0;z-index:20;background:rgba(255,252,244,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{height:70px;display:flex;align-items:center;gap:22px}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.logo{width:46px;height:46px;border-radius:14px;background:var(--sun);display:grid;place-items:center;flex:none;color:var(--blue-d)}
+.logo svg{width:28px;height:28px}
+.brand b{display:block;font:800 21px/1 "Nunito",sans-serif;color:var(--blue)}
+.brand small{display:block;color:var(--ink-3);font-size:12.5px;line-height:1.4;white-space:nowrap}
+.links{display:flex;gap:22px;font-size:15px;color:var(--ink-2);font-weight:600}
+.tools{margin-inline-start:auto;display:flex;align-items:center;gap:8px}
+.seg{display:flex;gap:3px;padding:4px;background:var(--blue-s);border-radius:999px}
+.seg button{height:36px;padding-inline:14px;border-radius:999px;border:0;background:transparent;font-size:14px;color:var(--ink-2);cursor:pointer;white-space:nowrap;font-weight:600}
+.seg button[aria-selected=true]{background:var(--blue);color:#fff}
+.lang{height:44px;min-width:44px;padding-inline:12px;border:1px solid var(--line);border-radius:999px;background:#fff;font-weight:800;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:0 24px;border-radius:16px;border:0;cursor:pointer;font-weight:700;font-size:16px;transition:transform .2s var(--ease),background .2s}
+.btn:active{transform:scale(.98)}
+.btn.y{background:var(--sun);color:var(--blue-d)}
+.btn.y:hover{background:#FFD34F}
+.btn.b{background:var(--blue);color:#fff}
+.btn.b:hover{background:var(--blue-d)}
+.btn.w{background:#1FA855;color:#fff}
+.btn.l{background:#fff;color:var(--blue);border:1.5px solid var(--blue)}
+/* hero */
+.hero{padding:56px 0 64px}
+.hero-g{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--blue);background:var(--blue-s);padding:6px 14px;border-radius:999px}
+.hero h1{font-size:clamp(40px,5.6vw,70px);line-height:1.02;margin:16px 0;color:var(--blue-d)}
+html[lang=ar] .hero h1{line-height:1.25}
+.hero h1 mark{background:linear-gradient(transparent 58%,var(--sun) 58%);color:inherit;padding-inline:4px}
+.lead{font-size:18px;color:var(--ink-2);max-width:31em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.open{display:grid;gap:12px}
+.oc{background:#fff;border:1.5px solid var(--line);border-radius:24px;padding:20px 22px;display:grid;grid-template-columns:1fr auto;gap:6px 14px;align-items:center}
+.oc h3{font-size:20px;color:var(--blue-d)}
+.oc p{font-size:14.5px;color:var(--ink-2);grid-column:1/-1}
+.badge{font-size:13px;font-weight:700;padding:4px 12px;border-radius:999px;white-space:nowrap}
+.badge.on{background:var(--mint-s);color:var(--mint)}
+.badge.off{background:#FDE9E5;color:var(--coral)}
+.oc .row{grid-column:1/-1;display:flex;gap:8px;margin-top:8px}
+.oc .btn{min-height:44px;padding:0 16px;font-size:14.5px;flex:1;border-radius:12px}
+.paws{background:var(--sun);border-radius:28px;padding:22px 24px;color:var(--blue-d);display:flex;gap:14px;align-items:center}
+.paws svg{width:46px;height:46px;flex:none}
+.paws b{display:block;font-size:18px}
+.paws span{font-size:14.5px}
+/* sections */
+.s{padding:72px 0}
+.s-h{max-width:640px;margin-bottom:30px}
+.s-h .t{font-size:14px;font-weight:800;color:var(--sun-d)}
+.s h2{font-size:clamp(30px,3.8vw,46px);line-height:1.12;margin:4px 0 10px;color:var(--blue-d)}
+html[lang=ar] .s h2{line-height:1.35}
+.s-h p{color:var(--ink-2);font-size:17px}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.sv{background:#fff;border:1.5px solid var(--line);border-radius:22px;padding:22px;display:flex;flex-direction:column}
+.sv .ic{width:50px;height:50px;border-radius:16px;background:var(--blue-s);color:var(--blue);display:grid;place-items:center;margin-bottom:14px}
+.sv:nth-child(3n+2) .ic{background:var(--sun-s);color:#9A6B00}
+.sv h3{font-size:18px;color:var(--blue-d);margin-bottom:4px}
+.sv p{font-size:15px;color:var(--ink-2);flex:1}
+.sv button{margin-top:12px;align-self:flex-start;background:none;border:0;color:var(--blue);font-weight:800;cursor:pointer;min-height:44px;padding:0;display:inline-flex;gap:6px;align-items:center}
+html[dir=rtl] .sv button svg{transform:scaleX(-1)}
+/* vaccine */
+.vax{background:var(--blue);color:#fff;border-radius:30px;padding:36px;display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+.vax h2{color:#fff}
+.vax .s-h p{color:#C9D6F5}
+.vax .s-h .t{color:var(--sun)}
+.vcard{background:#fff;color:var(--ink);border-radius:22px;padding:22px}
+.vcard .lbl{color:var(--blue-d)}
+.vres{margin-top:14px;background:var(--sun-s);border-radius:14px;padding:14px;font-size:15px;color:var(--ink);min-height:3.2em}
+.vres b{color:var(--blue-d)}
+/* booking */
+.bk{background:#fff;border:1.5px solid var(--line);border-radius:30px;padding:36px;display:grid;grid-template-columns:.8fr 1.2fr;gap:36px}
+.sum{background:var(--sun-s);border-radius:20px;padding:18px;margin-top:22px;font-size:15px;color:var(--ink-2)}
+.sum div{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px dashed rgba(20,33,61,.18)}
+.sum div:last-child{border-bottom:0}
+.sum b{color:var(--blue-d);text-align:end}
+.lbl{display:block;font-size:14px;font-weight:800;margin:18px 0 8px;color:var(--blue-d)}
+.lbl:first-child{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:8px 15px;border-radius:14px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-size:15px;display:inline-flex;align-items:center;gap:7px;font-weight:600}
+.chip[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.day{min-height:62px;border-radius:14px;border:1.5px solid var(--line);background:#fff;cursor:pointer;display:grid;place-items:center;padding:6px 2px;line-height:1.25}
+.day small{display:block;font-size:12px;color:var(--ink-3)}
+.day b{font-size:17px}
+.day[aria-pressed=true]{background:var(--sun);border-color:var(--sun)}
+.slots{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.slot{min-height:44px;border-radius:12px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-size:14px}
+.slot[aria-pressed=true]{background:var(--sun);border-color:var(--sun);font-weight:800}
+.slot:disabled{opacity:.38;cursor:not-allowed;text-decoration:line-through}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.in{width:100%;height:50px;border-radius:14px;border:1.5px solid var(--line);padding-inline:14px;background:#fff;font-size:16px}
+.in:focus{outline:none;border-color:var(--blue)}
+.err{color:#B3402F;font-size:14px;min-height:1.6em;margin-top:6px}
+.bk form .btn{width:100%}
+.fine{font-size:13px;color:var(--ink-3);margin-top:10px}
+footer{padding:36px 0 56px;color:var(--ink-3);font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+/* dashboard */
+#dash{padding:34px 0 70px}
+.dh{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:14px;margin-bottom:18px}
+.dh h1{font-size:32px;color:var(--blue-d)}
+.dh p{color:var(--ink-2)}
+.ill{display:inline-block;font-size:13px;color:#8A5A00;background:var(--sun-s);border-radius:999px;padding:4px 12px;margin-top:6px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}
+.kp{background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:18px}
+.kp small{color:var(--ink-3);font-size:14px}
+.kp b{display:block;font:800 32px/1.2 "Nunito",sans-serif;color:var(--blue-d)}
+.dg{display:grid;grid-template-columns:1.35fr 1fr;gap:14px}
+.pn{background:#fff;border:1.5px solid var(--line);border-radius:22px;padding:20px}
+.pn h2{font-size:18px;color:var(--blue-d);margin-bottom:12px}
+.ap{display:grid;grid-template-columns:76px 1fr auto;gap:12px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}
+.ap:last-child{border-bottom:0}
+.ap .tm{font-weight:800;color:var(--blue-d);font-size:14.5px}
+.ap b{display:block;font-size:15px}
+.ap small{color:var(--ink-3);font-size:13.5px}
+.st{min-height:36px;padding:0 12px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font-size:13px;cursor:pointer;white-space:nowrap;font-weight:700}
+.st.in-s{background:var(--sun-s);border-color:var(--sun);color:#8A5A00}
+.st.ok{background:var(--mint-s);border-color:var(--mint);color:var(--mint)}
+.vx{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.vx:last-child{border-bottom:0}
+.vx b{display:block;font-size:15px}
+.vx small{color:var(--ink-3)}
+.vx button{min-height:38px;padding:0 12px;border-radius:12px;border:0;background:#1FA855;color:#fff;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap}
+.vx button[disabled]{background:var(--mint-s);color:var(--mint);cursor:default}
+.toast{position:fixed;inset-inline:16px;bottom:18px;margin-inline:auto;max-width:520px;background:var(--blue-d);color:#fff;padding:14px 18px;border-radius:16px;font-size:15px;transform:translateY(160%);transition:transform .35s var(--ease);z-index:50}
+.toast.on{transform:none}
+@media (max-width:980px){
+  .links{display:none}
+  .hero-g,.vax,.bk,.dg{grid-template-columns:minmax(0,1fr)}
+  .svc{grid-template-columns:1fr 1fr}
+  .kpis{grid-template-columns:1fr 1fr}
+  .bk,.vax{padding:24px}
+}
+@media (max-width:640px){
+  .nav{height:64px;gap:10px}
+  .brand small{display:none}
+  .brand b{font-size:18px}
+  .logo{width:40px;height:40px}
+  .seg button{padding-inline:10px;font-size:13px}
+  .hero{padding:36px 0 48px}
+  .svc{grid-template-columns:1fr}
+  .days{grid-template-columns:repeat(4,1fr)}
+  .slots{grid-template-columns:repeat(3,1fr)}
+  .two{grid-template-columns:1fr}
+  .s{padding:52px 0}
+  .ap{grid-template-columns:62px 1fr}
+  .ap .st{grid-column:2;justify-self:start}
+}
+@media (max-width:420px){.brand > span:not(.logo){display:none}}
+html[lang=ar] .hero h1 mark{background:none;color:#C98F00;padding:0}
+@media (prefers-reduced-motion:reduce){*{transition:none !important;scroll-behavior:auto !important}}
+</style>
+</head>
+<body>
+<div class="note"><span class="ar"><b>نموذج تجريبي من O2S Labs</b> لعيادة Vet Me. المواعيد والأرقام في لوحة العيادة توضيحية، والبيانات مأخوذة من صفحة العيادة على فيسبوك.</span><span class="en"><b>A concept by O2S Labs</b> for Vet Me clinic. Panel figures and slots are illustrative; details come from the clinic's Facebook page.</span></div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Vet Me">
+      <span class="logo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="6" cy="10" rx="2.1" ry="2.7"/><ellipse cx="10" cy="6.5" rx="2.1" ry="2.7"/><ellipse cx="14" cy="6.5" rx="2.1" ry="2.7"/><ellipse cx="18" cy="10" rx="2.1" ry="2.7"/><path d="M12 11.5c-3 0-6 3.6-6 6.2 0 1.7 1.3 2.6 3 2.6 1.2 0 2-.6 3-.6s1.8.6 3 .6c1.7 0 3-.9 3-2.6 0-2.6-3-6.2-6-6.2z"/></svg></span>
+      <span><b>Vet Me</b><small class="ar">العيادة البيطرية الحديثة</small><small class="en">Modern Veterinary Clinic</small></span>
+    </a>
+    <nav class="links"><a href="#services"><span class="ar">الخدمات</span><span class="en">Services</span></a><a href="#vaccines"><span class="ar">التطعيمات</span><span class="en">Vaccines</span></a><a href="#book"><span class="ar">احجز</span><span class="en">Book</span></a></nav>
+    <div class="tools">
+      <div class="seg" role="tablist"><button type="button" data-view="site" aria-selected="true"><span class="ar">الموقع</span><span class="en">Website</span></button><button type="button" data-view="dash" aria-selected="false"><span class="ar">لوحة العيادة</span><span class="en">Clinic panel</span></button></div>
+      <button type="button" class="lang" id="lang" aria-label="Language">EN</button>
+    </div>
+  </div>
+</header>
+
+<main id="site">
+<section class="hero" id="top">
+  <div class="wrap hero-g">
+    <div>
+      <span class="kick"><svg class="i" viewBox="0 0 24 24"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></svg><span class="ar">فرعين: العباسية وعزبة النخل</span><span class="en">Two branches: Abbaseya & Ezbet El Nakhl</span></span>
+      <h1 class="d"><span class="ar">كل اللي <mark>أليفك</mark> محتاجه، في مكان واحد.</span><span class="en">Everything <mark>your pet</mark> needs, in one place.</span></h1>
+      <p class="lead"><span class="ar">كشف وتطعيمات، حلاقة وتنظيف ودن وعين وغدة، قص ضوافر، عمليات جراحية، ومستلزمات وأدوية. احجز ميعادك في الفرع الأقرب ليك، واعرف ميعاد التطعيم الجاي من غير ما تدوّر في الكارنيه.</span><span class="en">Check-ups and vaccines, grooming, ear, eye and gland cleaning, nail trims, surgery, plus supplies and medicines. Book at your nearest branch and know when the next vaccine is due without digging for the card.</span></p>
+      <div class="cta">
+        <a class="btn y" href="#book"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg><span class="ar">احجز ميعاد</span><span class="en">Book a visit</span></a>
+        <a class="btn l" href="#vaccines"><span class="ar">ميعاد التطعيم الجاي</span><span class="en">Next vaccine date</span></a>
+      </div>
+    </div>
+    <div class="open" id="openCards"></div>
+  </div>
+</section>
+
+<section class="s" id="services" style="padding-top:20px">
+  <div class="wrap">
+    <div class="s-h"><span class="t"><span class="ar">الخدمات</span><span class="en">Services</span></span><h2 class="d"><span class="ar">من الكشف لحد الحلاقة.</span><span class="en">From check-up to grooming.</span></h2><p><span class="ar">نفس الخدمات اللي العيادة بتقدمها، والأسعار بتتأكد مع الفرع.</span><span class="en">The services the clinic already offers; prices are confirmed with the branch.</span></p></div>
+    <div class="svc" id="svcGrid"></div>
+  </div>
+</section>
+
+<section class="s" id="vaccines" style="padding-top:0">
+  <div class="wrap">
+    <div class="vax">
+      <div class="s-h" style="margin-bottom:0"><span class="t"><span class="ar">كارنيه التطعيم</span><span class="en">Vaccine card</span></span><h2 class="d"><span class="ar">متنساش ميعاد التطعيم تاني.</span><span class="en">Never miss a vaccine again.</span></h2><p><span class="ar">اكتب آخر تطعيم، والعيادة تفكرك قبلها بأسبوع على واتساب. في النسخة الحقيقية التذكير بيتبعت تلقائي من لوحة العيادة.</span><span class="en">Enter the last vaccine and the clinic reminds you a week before on WhatsApp. In the real version, reminders go out automatically from the clinic panel.</span></p></div>
+      <div class="vcard">
+        <div class="two">
+          <div><label class="lbl" for="vpet" style="margin-top:0"><span class="ar">اسم الأليف</span><span class="en">Pet's name</span></label><input class="in" id="vpet"></div>
+          <div><label class="lbl" for="vdate" style="margin-top:0"><span class="ar">تاريخ آخر تطعيم</span><span class="en">Last vaccine date</span></label><input class="in" id="vdate" type="date"></div>
+        </div>
+        <span class="lbl"><span class="ar">نوع التطعيم</span><span class="en">Vaccine</span></span>
+        <div class="chips" id="vtype"></div>
+        <div class="vres" id="vres"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="book" style="padding-top:0">
+  <div class="wrap">
+    <div class="bk">
+      <div>
+        <div class="s-h" style="margin-bottom:0"><span class="t"><span class="ar">الحجز</span><span class="en">Booking</span></span><h2 class="d"><span class="ar">احجز في دقيقة.</span><span class="en">Book in a minute.</span></h2><p><span class="ar">الطلب بيروح على واتساب الفرع اللي اخترته بكل التفاصيل، والفرع بيأكد معاك.</span><span class="en">Your request goes to the WhatsApp of the branch you pick, with every detail, and they confirm.</span></p></div>
+        <div class="sum" id="sum"></div>
+      </div>
+      <form id="bform" novalidate>
+        <span class="lbl"><span class="ar">الأليف</span><span class="en">Pet</span></span>
+        <div class="chips" id="petChips"></div>
+        <span class="lbl"><span class="ar">الخدمة</span><span class="en">Service</span></span>
+        <div class="chips" id="svcChips"></div>
+        <span class="lbl"><span class="ar">الفرع</span><span class="en">Branch</span></span>
+        <div class="chips" id="brChips"></div>
+        <span class="lbl"><span class="ar">اليوم</span><span class="en">Day</span></span>
+        <div class="days" id="days"></div>
+        <span class="lbl"><span class="ar">الساعة</span><span class="en">Time</span></span>
+        <div class="slots" id="slots"></div>
+        <div class="two" style="margin-top:18px">
+          <div><label class="lbl" for="nm" style="margin-top:0"><span class="ar">اسمك</span><span class="en">Your name</span></label><input class="in" id="nm" autocomplete="name"></div>
+          <div><label class="lbl" for="pet" style="margin-top:0"><span class="ar">اسم الأليف (اختياري)</span><span class="en">Pet's name (optional)</span></label><input class="in" id="pet"></div>
+        </div>
+        <div class="err" id="err" role="alert"></div>
+        <button class="btn w" type="submit"><svg class="i" viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/></svg><span class="ar">ابعت الحجز على واتساب</span><span class="en">Send on WhatsApp</span></button>
+        <p class="fine"><span class="ar">في النسخة الحقيقية، المواعيد المحجوزة بتتقفل تلقائي، والحالات الطارئة بتتصل بالفرع مباشرة.</span><span class="en">In the real version, taken slots close automatically; emergencies call the branch directly.</span></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="s" style="padding-top:0">
+  <div class="wrap">
+    <div class="paws"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="6" cy="10" rx="2.1" ry="2.7"/><ellipse cx="10" cy="6.5" rx="2.1" ry="2.7"/><ellipse cx="14" cy="6.5" rx="2.1" ry="2.7"/><ellipse cx="18" cy="10" rx="2.1" ry="2.7"/><path d="M12 11.5c-3 0-6 3.6-6 6.2 0 1.7 1.3 2.6 3 2.6 1.2 0 2-.6 3-.6s1.8.6 3 .6c1.7 0 3-.9 3-2.6 0-2.6-3-6.2-6-6.2z"/></svg><div><b><span class="ar">للحجز والاستفسار</span><span class="en">Bookings & questions</span></b><span><span class="ar">الرقم العام: </span><span class="en">Main line: </span><a class="num" href="tel:+201200526141">012 0052 6141</a></span></div></div>
+  </div>
+</section>
+<footer><div class="wrap"><span>© Vet Me · <span class="ar">العيادة البيطرية الحديثة</span><span class="en">Modern Veterinary Clinic</span></span><span><span class="ar">نموذج تصميم من O2S Labs · otwoslabs.com</span><span class="en">Design concept by O2S Labs · otwoslabs.com</span></span></div></footer>
+</main>
+
+<main id="dash" hidden>
+  <div class="wrap">
+    <div class="dh">
+      <div><h1 class="d"><span class="ar">لوحة العيادة</span><span class="en">Clinic panel</span></h1><p id="today"></p><span class="ill"><span class="ar">بيانات توضيحية بأسماء وهمية</span><span class="en">Illustrative data, placeholder names</span></span></div>
+      <a href="#" id="back" class="btn b" style="min-height:44px"><span class="ar">رجوع للموقع</span><span class="en">Back to site</span></a>
+    </div>
+    <div class="chips" id="dbranch"></div>
+    <div class="kpis">
+      <div class="kp"><small><span class="ar">مواعيد النهارده</span><span class="en">Today's visits</span></small><b class="num" id="k1">0</b></div>
+      <div class="kp"><small><span class="ar">لسه ماجوش</span><span class="en">Still to come</span></small><b class="num" id="k2">0</b></div>
+      <div class="kp"><small><span class="ar">حلاقة وجرومنج</span><span class="en">Grooming</span></small><b class="num" id="k3">0</b></div>
+      <div class="kp"><small><span class="ar">تطعيمات مستحقة الأسبوع ده</span><span class="en">Vaccines due this week</span></small><b class="num" id="k4">0</b></div>
+    </div>
+    <div class="dg">
+      <div class="pn"><h2><span class="ar">جدول النهارده</span><span class="en">Today's schedule</span></h2><div id="appts"></div></div>
+      <div class="pn" style="align-self:start"><h2><span class="ar">تذكيرات التطعيم</span><span class="en">Vaccine reminders</span></h2><div id="vlist"></div></div>
+    </div>
+  </div>
+</main>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const html = document.documentElement;
+const L = () => html.lang;
+const t = (en, ar) => L() === "en" ? en : ar;
+const BR = [
+  ["abb","Abbaseya","العباسية","010 2544 6331","201025446331",14,22,"30 Madraset Wali El Ahd St, off Abbaseya St, opposite St Mark's Cathedral, next to the Faculty of Specific Education","30 ش مدرسة ولي العهد، متفرع من ش العباسية، أمام الكاتدرائية المرقسية، بجانب كلية التربية النوعية"],
+  ["ezb","Ezbet El Nakhl","عزبة النخل","012 1152 3825","201211523825",13,23,"El Farid St / Ahmed Ragab St, opposite Pizza El Mohandes, West Ezbet El Nakhl","ش الفريد / ش أحمد رجب، أمام بيتزا المهندس، عزبة النخل الغربية"]
+];
+const IC = {
+  check:'<path d="M9 4h6v3H9zM6 6H5v15h14V6h-1"/><path d="M12 11v6M9 14h6"/>',
+  vax:'<path d="M18 2l4 4M15 5l4 4M17 7l-9 9-3 1 1-3 9-9M5 19l-3 3"/>',
+  groom:'<circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.6 7.6L20 18M8.6 16.4L20 6"/>',
+  clean:'<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
+  nails:'<path d="M7 20V9a5 5 0 0 1 10 0v11"/><path d="M7 13h10"/>',
+  surg:'<path d="M3 21l9-9M14 4l6 6-8 8-6-6z"/>',
+  supp:'<path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>',
+  home:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/>'
+};
+const SV = [
+  ["check","Check-up","كشف","A full check by the vet, with advice on food and care.","كشف كامل مع الدكتور ونصايح للأكل والرعاية."],
+  ["vax","Vaccines","تطعيمات","Vaccines on schedule, recorded on your pet's card.","التطعيمات في مواعيدها ومتسجلة في كارنيه الأليف."],
+  ["groom","Grooming","حلاقة وجرومنج","Haircut and grooming for cats and dogs.","حلاقة وجرومنج للقطط والكلاب."],
+  ["clean","Ear, eye & gland cleaning","تنظيف ودن وعين وغدة","Gentle cleaning that keeps infections away.","تنظيف بيحمي من الالتهابات."],
+  ["nails","Nail trim","قص ضوافر","Quick and safe, no stress.","بسرعة وبأمان ومن غير توتر."],
+  ["surg","Surgery","عمليات جراحية","All surgical operations, with a pre-op check first.","جميع العمليات الجراحية، بعد كشف قبل العملية."],
+  ["supp","Supplies & medicines","مستلزمات وأدوية","Food, medicines and accessories at both branches.","أكل وأدوية ومستلزمات في الفرعين."],
+  ["home","Home visit","زيارة منزلية","Ask the branch whether a home visit is available for your area.","اسأل الفرع لو الزيارة المنزلية متاحة لمنطقتك."]
+];
+const PETS = [["cat","Cat","قطة"],["dog","Dog","كلب"],["other","Other","حيوان تاني"]];
+const VX = [["rabies","Rabies","السعار",365],["combo","Combined (yearly)","المركّب (سنوي)",365],["kitten","Puppy/kitten booster","جرعة منشطة للصغار",28]];
+const D_EN = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"], D_AR = ["الأحد","الاثنين","الثلاثاء","الأربعاء","الخميس","الجمعة","السبت"];
+const hr = h => { const p = h >= 12 ? t("PM","م") : t("AM","ص"); const x = h % 12 || 12; return `${x}:00 ${p}`; };
+const icon = k => `<svg class="i" viewBox="0 0 24 24">${IC[k]}</svg>`;
+
+/* open now */
+function renderOpen(){
+  const now = new Date(), h = now.getHours() + now.getMinutes() / 60;
+  document.getElementById("openCards").innerHTML = BR.map(b => { const on = h >= b[5] && h < b[6]; return `<div class="oc"><h3>${t(b[1] + " branch","فرع " + b[2])}</h3><span class="badge ${on ? "on" : "off"}">${on ? t("Open now","مفتوح دلوقتي") : t("Opens at " + hr(b[5]),"بيفتح " + hr(b[5]))}</span><p>${t(b[7], b[8])}<br><span>${t("Every day","طول الأسبوع")} <span class="num when">${hr(b[5])} – ${hr(b[6])}</span></span></p><div class="row"><a class="btn l" href="tel:+${b[4]}"><span class="num">${b[3]}</span></a><a class="btn w" href="https://wa.me/${b[4]}" target="_blank" rel="noopener">${t("WhatsApp","واتساب")}</a></div></div>`; }).join("");
+}
+
+/* services */
+function renderSvc(){
+  document.getElementById("svcGrid").innerHTML = SV.map((s, i) => `<div class="sv"><span class="ic">${icon(s[0])}</span><h3>${t(s[1], s[2])}</h3><p>${t(s[3], s[4])}</p><button type="button" data-i="${i}">${t("Book","احجز")} <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>`).join("");
+}
+document.getElementById("svcGrid").addEventListener("click", e => { const b = e.target.closest("[data-i]"); if (!b) return; sv = +b.dataset.i; renderForm(); document.getElementById("book").scrollIntoView({behavior:"smooth"}); });
+
+/* vaccine card */
+let vt = 0;
+function renderVax(){
+  document.getElementById("vtype").innerHTML = VX.map((v, i) => `<button type="button" class="chip" aria-pressed="${i === vt}" data-i="${i}">${t(v[1], v[2])}</button>`).join("");
+  const dv = document.getElementById("vdate").value, pn = document.getElementById("vpet").value.trim() || t("your pet","أليفك");
+  const box = document.getElementById("vres");
+  if (!dv) { box.innerHTML = t("Pick the date of the last vaccine to see the next one.","اختار تاريخ آخر تطعيم عشان تعرف الجاي."); return; }
+  const d = new Date(dv + "T12:00"); d.setDate(d.getDate() + VX[vt][3]);
+  const r = new Date(d); r.setDate(r.getDate() - 7);
+  const f = x => x.toLocaleDateString(L() === "en" ? "en-GB" : "ar-EG-u-nu-latn", {day:"numeric", month:"long", year:"numeric"});
+  box.innerHTML = t(`Next ${VX[vt][1].toLowerCase()} vaccine for <b>${pn}</b>: <b>${f(d)}</b>. The clinic would remind you on WhatsApp on ${f(r)}.`, `التطعيم الجاي (${VX[vt][2]}) لـ <b>${pn}</b>: <b>${f(d)}</b>. العيادة هتفكرك على واتساب يوم ${f(r)}.`);
+}
+document.getElementById("vtype").addEventListener("click", e => { const b = e.target.closest("[data-i]"); if (!b) return; vt = +b.dataset.i; renderVax(); });
+document.getElementById("vdate").addEventListener("input", renderVax);
+document.getElementById("vpet").addEventListener("input", renderVax);
+
+/* booking */
+let pet = 0, sv = 0, br = 0, day = 0, slot = -1;
+const BOOKABLE = [0,1,2,3,4,5,6,7];
+const dates = (() => { const out = []; const d = new Date(); d.setHours(12); for (let i = 0; i < 7; i++){ out.push(new Date(d)); d.setDate(d.getDate() + 1); } return out; })();
+const slotsFor = b => { const a = []; for (let h = BR[b][5]; h < BR[b][6]; h++) a.push(h); return a; };
+const taken = (di, si) => ((di * 5 + si * 3 + br * 2) % 7) === 0;
+function renderForm(){
+  document.getElementById("petChips").innerHTML = PETS.map((p, i) => `<button type="button" class="chip" aria-pressed="${i === pet}" data-i="${i}">${t(p[1], p[2])}</button>`).join("");
+  document.getElementById("svcChips").innerHTML = BOOKABLE.map(i => `<button type="button" class="chip" aria-pressed="${i === sv}" data-i="${i}">${t(SV[i][1], SV[i][2])}</button>`).join("");
+  document.getElementById("brChips").innerHTML = BR.map((b, i) => `<button type="button" class="chip" aria-pressed="${i === br}" data-i="${i}">${t(b[1], b[2])}</button>`).join("");
+  document.getElementById("days").innerHTML = dates.map((d, i) => `<button type="button" class="day" aria-pressed="${i === day}" data-i="${i}"><span><small>${i === 0 ? t("Today","النهارده") : (L() === "en" ? D_EN : D_AR)[d.getDay()]}</small><b class="num">${d.getDate()}/${d.getMonth() + 1}</b></span></button>`).join("");
+  const now = new Date(), isToday = day === 0, S = slotsFor(br);
+  if (slot >= S.length) slot = -1;
+  document.getElementById("slots").innerHTML = S.map((h, i) => { const off = taken(day, i) || (isToday && h <= now.getHours()); if (off && slot === i) slot = -1; return `<button type="button" class="slot num" aria-pressed="${i === slot}" data-i="${i}" ${off ? "disabled" : ""}>${hr(h)}</button>`; }).join("");
+  renderSum();
+}
+function renderSum(){
+  const d = dates[day], S = slotsFor(br);
+  document.getElementById("sum").innerHTML = `<div><span>${t("Pet","الأليف")}</span><b>${t(PETS[pet][1], PETS[pet][2])}</b></div><div><span>${t("Service","الخدمة")}</span><b>${t(SV[sv][1], SV[sv][2])}</b></div><div><span>${t("Branch","الفرع")}</span><b>${t(BR[br][1], BR[br][2])}</b></div><div><span>${t("When","الميعاد")}</span><b>${(L() === "en" ? D_EN : D_AR)[d.getDay()]} <span class="num">${d.getDate()}/${d.getMonth() + 1}</span>${slot >= 0 ? ` · <span class="num when">${hr(S[slot])}</span>` : ""}</b></div><div><span>${t("Goes to","هيتبعت لـ")}</span><b class="num">${BR[br][3]}</b></div>`;
+}
+const pick = (id, fn) => document.getElementById(id).addEventListener("click", e => { const b = e.target.closest("[data-i]"); if (!b || b.disabled) return; fn(+b.dataset.i); renderForm(); });
+pick("petChips", i => pet = i);
+pick("svcChips", i => sv = i);
+pick("brChips", i => { br = i; slot = -1; });
+pick("days", i => { day = i; slot = -1; });
+pick("slots", i => slot = i);
+document.getElementById("bform").addEventListener("submit", e => {
+  e.preventDefault();
+  const nm = document.getElementById("nm").value.trim(), pn = document.getElementById("pet").value.trim();
+  const err = document.getElementById("err");
+  if (slot < 0) { err.textContent = t("Pick a time first.","اختار الساعة الأول."); return; }
+  if (!nm) { err.textContent = t("Add your name so the branch knows who's booking.","اكتب اسمك عشان الفرع يعرف مين بيحجز."); return; }
+  err.textContent = "";
+  const d = dates[day], h = slotsFor(br)[slot];
+  const msg = L() === "en"
+    ? `Hi Vet Me, I'm ${nm}. I'd like to book ${SV[sv][1].toLowerCase()} for my ${PETS[pet][1].toLowerCase()}${pn ? ` (${pn})` : ""} at the ${BR[br][1]} branch, ${D_EN[d.getDay()]} ${d.getDate()}/${d.getMonth() + 1} at ${hr(h)}. Can you confirm?`
+    : `أهلاً Vet Me، أنا ${nm}. حابب أحجز ${SV[sv][2]} لـ${PETS[pet][2]}${pn ? ` (${pn})` : ""} في فرع ${BR[br][2]}، يوم ${D_AR[d.getDay()]} ${d.getDate()}/${d.getMonth() + 1} الساعة ${hr(h)}. ممكن تأكدوا الميعاد؟`;
+  window.open(`https://wa.me/${BR[br][4]}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+});
+
+/* panel */
+const ST = [["Booked","محجوز",""],["With the vet","مع الدكتور","in-s"],["Done","خلص","ok"]];
+const APPTS = [
+ [1,13,"Cat · Pet A","قطة · أليف أ","Vaccine · rabies","تطعيم · سعار",2],
+ [0,14,"Dog · Pet B","كلب · أليف ب","Check-up","كشف",2],
+ [1,15,"Cat · Pet C","قطة · أليف ج","Grooming + nail trim","حلاقة + قص ضوافر",1],
+ [0,16,"Cat · Pet D","قطة · أليف د","Ear & eye cleaning","تنظيف ودن وعين",1],
+ [0,17,"Dog · Pet E","كلب · أليف هـ","Pre-op check","كشف قبل عملية",0],
+ [1,18,"Cat · Pet F","قطة · أليف و","Spay surgery","عملية تعقيم",0],
+ [0,19,"Cat · Pet G","قطة · أليف ز","Kitten booster","جرعة منشطة",0],
+ [1,20,"Dog · Pet H","كلب · أليف ح","Grooming","حلاقة وجرومنج",0],
+ [0,21,"Cat · Pet I","قطة · أليف ط","Check-up","كشف",0]
+];
+const VDUE = [[0,"Pet J · cat","أليف ي · قطة","Combined vaccine · Monday","المركّب · الاثنين"],[1,"Pet K · dog","أليف ك · كلب","Rabies · Tuesday","السعار · الثلاثاء"],[0,"Pet L · cat","أليف ل · قطة","Kitten booster · Thursday","جرعة منشطة · الخميس"],[1,"Pet M · cat","أليف م · قطة","Rabies · Saturday","السعار · السبت"]];
+const sent = new Set();
+let dbr = -1;
+function renderDash(){
+  document.getElementById("dbranch").innerHTML = [[t("Both branches","الفرعين"), -1], ...BR.map((b, i) => [t(b[1], b[2]), i])].map(b => `<button type="button" class="chip" aria-pressed="${b[1] === dbr}" data-i="${b[1]}">${b[0]}</button>`).join("");
+  const list = APPTS.map((a, i) => [a, i]).filter(x => dbr < 0 || x[0][0] === dbr).sort((x, y) => x[0][1] - y[0][1]);
+  document.getElementById("appts").innerHTML = list.map(([a, i]) => `<div class="ap"><span class="tm num">${hr(a[1])}</span><div><b>${t(a[2], a[3])}</b><small>${t(BR[a[0]][1], BR[a[0]][2])} · ${t(a[4], a[5])}</small></div><button type="button" class="st ${ST[a[6]][2]}" data-i="${i}">${t(ST[a[6]][0], ST[a[6]][1])}</button></div>`).join("");
+  const vd = VDUE.map((v, i) => [v, i]).filter(x => dbr < 0 || x[0][0] === dbr);
+  document.getElementById("vlist").innerHTML = vd.map(([v, i]) => `<div class="vx"><div><b>${t(v[1], v[2])}</b><small>${t(BR[v[0]][1], BR[v[0]][2])} · ${t(v[3], v[4])}</small></div><button type="button" data-i="${i}" ${sent.has(i) ? "disabled" : ""}>${sent.has(i) ? t("Sent","اتبعت") : t("Send reminder","ابعت تذكير")}</button></div>`).join("");
+  document.getElementById("k1").textContent = list.length;
+  document.getElementById("k2").textContent = list.filter(x => x[0][6] === 0).length;
+  document.getElementById("k3").textContent = list.filter(x => /groom|حلاقة/i.test(x[0][4] + x[0][5])).length;
+  document.getElementById("k4").textContent = vd.length;
+}
+document.getElementById("dbranch").addEventListener("click", e => { const b = e.target.closest("[data-i]"); if (!b) return; dbr = +b.dataset.i; renderDash(); });
+const toastEl = document.getElementById("toast"); let tt;
+function toast(m){ toastEl.textContent = m; toastEl.classList.add("on"); clearTimeout(tt); tt = setTimeout(() => toastEl.classList.remove("on"), 3200); }
+document.getElementById("appts").addEventListener("click", e => {
+  const b = e.target.closest(".st"); if (!b) return;
+  const a = APPTS[+b.dataset.i]; if (a[6] >= 2) return;
+  a[6]++; renderDash();
+  if (a[6] === 2) toast(t("In the real system, the visit is saved on the pet's file and the next vaccine date is set automatically.","في النسخة الحقيقية، الزيارة بتتسجل في ملف الأليف وميعاد التطعيم الجاي بيتحدد تلقائي."));
+});
+document.getElementById("vlist").addEventListener("click", e => {
+  const b = e.target.closest("[data-i]"); if (!b || b.disabled) return;
+  sent.add(+b.dataset.i); renderDash();
+  toast(t("In the real system, this sends a WhatsApp reminder to the owner with a link to book.","في النسخة الحقيقية، ده بيبعت تذكير واتساب لصاحب الأليف مع لينك للحجز."));
+});
+function show(v){
+  document.querySelectorAll(".seg button").forEach(x => x.setAttribute("aria-selected", x.dataset.view === v));
+  document.getElementById("site").hidden = v !== "site";
+  document.getElementById("dash").hidden = v !== "dash";
+  window.scrollTo({top:0});
+}
+document.querySelectorAll(".seg button").forEach(b => b.addEventListener("click", () => show(b.dataset.view)));
+document.getElementById("back").addEventListener("click", e => { e.preventDefault(); show("site"); });
+document.getElementById("lang").addEventListener("click", () => {
+  const en = L() !== "en";
+  html.lang = en ? "en" : "ar"; html.dir = en ? "ltr" : "rtl";
+  document.title = en ? "Vet Me · Modern Veterinary Clinic · Abbaseya & Ezbet El Nakhl" : "Vet Me · العيادة البيطرية الحديثة · العباسية وعزبة النخل";
+  refresh();
+});
+function refresh(){
+  document.getElementById("lang").textContent = L() === "en" ? "ع" : "EN";
+  document.getElementById("nm").placeholder = t("Your name","اسمك");
+  document.getElementById("pet").placeholder = t("e.g. Mishmish","مثلاً: مشمش");
+  document.getElementById("vpet").placeholder = t("e.g. Mishmish","مثلاً: مشمش");
+  document.getElementById("today").textContent = new Date().toLocaleDateString(L() === "en" ? "en-GB" : "ar-EG-u-nu-latn", {weekday:"long", day:"numeric", month:"long"});
+  renderOpen(); renderSvc(); renderVax(); renderForm(); renderDash();
+}
+refresh();
+</script>
+<!-- o2s-beacon --><script>(function(){try{if(/[?&]team=1/.test(location.search))localStorage.setItem("o2s_team","1");if(localStorage.getItem("o2s_team")||navigator.webdriver||/Headless/i.test(navigator.userAgent)||location.protocol==="file:"||/^(localhost|127\.)/.test(location.hostname))return;navigator.sendBeacon("https://o2s-hooks.otwoslabs.workers.dev/t",JSON.stringify({d:"vet-me-clinic",p:location.pathname,r:document.referrer}))}catch(e){}})();</script></body>
+</html>
