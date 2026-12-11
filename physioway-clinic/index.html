@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Physioway · مركز علاج طبيعي بالمعادي · د. أحمد عنتر</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0d2440;--blue:#1565a8;--teal:#16a2b3;--sky:#e8f5f8;--bg:#f7fafc;--line:#dbe6ee;--mute:#5a6b7d;--lime:#c6f06a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:Cairo,Manrope,system-ui,sans-serif;color:var(--navy);background:#fff;line-height:1.65;font-size:16px}
+html[lang=en] body{font-family:Manrope,Cairo,system-ui,sans-serif}
+html[lang=ar] .en,html[lang=en] .ar{display:none!important}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+a{color:inherit}button,input,select{font:inherit;color:inherit}
+.num{font-family:Manrope,sans-serif;direction:ltr;unicode-bidi:isolate;display:inline-block}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:12px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;direction:ltr}
+.logo svg{width:34px;height:34px;flex:none}
+.wm{font:800 19px Manrope,sans-serif;letter-spacing:.5px;color:var(--blue)}
+.wm i{font-style:normal;color:var(--teal)}
+.sp{flex:1}
+.seg{display:flex;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:3px}
+.seg button{border:0;background:none;padding:6px 12px;border-radius:999px;font-size:13px;cursor:pointer;white-space:nowrap;font-weight:600}
+.seg button[aria-selected=true]{background:var(--navy);color:#fff}
+#lang{border:1px solid var(--line);background:#fff;border-radius:10px;width:40px;height:36px;cursor:pointer;font-weight:700;flex:none}
+.hero{background:linear-gradient(180deg,var(--sky),#fff);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:54px;padding-bottom:60px}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:13px;color:var(--mute);font-weight:600}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--teal)}
+h1{font-size:clamp(32px,5vw,54px);line-height:1.15;margin:16px 0 14px;font-weight:800;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--blue)}
+.lead{color:var(--mute);font-size:17px;max-width:540px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:12px;padding:12px 18px;font-weight:700;text-decoration:none;border:1px solid transparent;cursor:pointer;font-size:15px}
+.btn.pri{background:var(--blue);color:#fff}.btn.pri:hover{background:#0f548d}
+.btn.ghost{background:#fff;border-color:var(--line)}
+.btn svg{width:18px;height:18px;flex:none}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.tags span{font-size:13px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:4px 10px;color:var(--mute)}
+.body{background:#fff;border:1px solid var(--line);border-radius:24px;padding:22px;box-shadow:0 24px 50px -34px rgba(13,36,64,.5)}
+.body h3{font-size:16px}
+.body p{font-size:13.5px;color:var(--mute);margin-bottom:8px}
+.bm{display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:center}
+.bm svg{width:100%;height:auto}
+.bm .z{fill:#e6eef4;stroke:#b9cbd8;stroke-width:1.5;cursor:pointer;transition:.15s}
+.bm .z:hover{fill:#cdeef2}
+.bm .z.on{fill:var(--teal);stroke:var(--teal)}
+.zl{display:grid;gap:6px}
+.zl button{text-align:start;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 10px;cursor:pointer;font-size:13.5px;font-weight:600}
+.zl button[aria-pressed=true]{border-color:var(--teal);background:var(--sky);color:#0b6f7b}
+.res{margin-top:14px;background:var(--navy);color:#dbe8f5;border-radius:14px;padding:14px;font-size:14px}
+.res b{color:#fff;display:block;font-size:15px}
+.res a{color:var(--lime);font-weight:700;text-decoration:none;display:inline-block;margin-top:6px}
+section{padding:66px 0}
+.k{color:var(--teal);font-weight:800;font-size:14px}
+h2{font-size:clamp(25px,3.4vw,36px);line-height:1.25;margin:6px 0 10px;font-weight:800}
+.sub{color:var(--mute);max-width:640px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
+.c{border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:8px;background:#fff}
+.c .ic{width:44px;height:44px;border-radius:12px;background:var(--sky);display:grid;place-items:center;color:var(--blue)}
+.c .ic svg{width:22px;height:22px}
+.c h4{font-size:18px}
+.c p{color:var(--mute);font-size:14.5px;flex:1}
+.c button{align-self:flex-start;border:0;background:none;color:var(--blue);font-weight:700;cursor:pointer;padding:0}
+.steps{background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}
+.s{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
+.s b{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;font:700 15px Manrope,sans-serif;margin-bottom:10px}
+.s h4{font-size:16px}
+.s p{font-size:14px;color:var(--mute)}
+.doc{display:grid;grid-template-columns:.8fr 1.2fr;gap:36px;align-items:center}
+.ph{aspect-ratio:4/5;border-radius:24px;background:linear-gradient(160deg,var(--sky),#cfe4ef);border:1px solid var(--line);display:grid;place-items:center;color:#7f9bb3;font-size:13px;text-align:center;padding:20px;max-width:360px}
+.ph svg{width:90px;height:90px;margin:0 auto 10px;display:block;color:#9ab6cc}
+.doc ul{list-style:none;display:grid;gap:10px;margin-top:16px}
+.doc li{display:flex;gap:10px;font-size:15.5px}
+.doc li svg{width:20px;height:20px;color:var(--teal);flex:none;margin-top:4px}
+.book{background:var(--navy);color:#cfdeee}
+.book h2{color:#fff}.book .sub{color:#9fb6cf}.book .k{color:var(--lime)}
+.bgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;margin-top:28px;align-items:start}
+.panel{background:#fff;color:var(--navy);border-radius:18px;padding:22px}
+label.l{display:block;font-size:13px;font-weight:700;margin:14px 0 6px}
+label.l:first-child{margin-top:0}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;cursor:pointer;font-size:14px;font-weight:600}
+.opt[aria-pressed=true]{border-color:var(--blue);background:#e7f0f9;color:var(--blue)}
+.opt:disabled{opacity:.35;cursor:not-allowed;text-decoration:line-through}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.day{border:1px solid var(--line);background:#fff;border-radius:10px;padding:7px 2px;text-align:center;cursor:pointer;font-size:12px;line-height:1.3}
+.day b{display:block;font:700 16px Manrope,sans-serif}
+.day[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.times{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.times .opt{text-align:center;padding:8px 2px;font-family:Manrope,sans-serif;font-size:13.5px}
+input.f{width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:#fff}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sum{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:22px}
+.sum h3{color:#fff;font-size:17px;margin-bottom:12px}
+.sum dl{display:grid;grid-template-columns:auto 1fr;gap:8px 14px;font-size:14.5px}
+.sum dt{color:#8ea7c2}.sum dd{color:#fff;font-weight:600}
+.msg{margin-top:16px;background:#081a30;border-radius:12px;padding:12px;font-size:13.5px;white-space:pre-wrap;color:#cfe0f0;max-height:190px;overflow:auto}
+.btn.wa{background:#25d366;color:#08311b;width:100%;margin-top:14px}
+.hint{font-size:12.5px;color:#8ea7c2;margin-top:10px}
+.visit .vg{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:24px}
+.ct{display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:14px;padding:16px;text-decoration:none;background:#fff}
+.ct svg{width:22px;height:22px;color:var(--teal);flex:none}
+.ct span{display:block;color:var(--mute);font-size:13px}
+.note{background:#fff8e8;border:1px dashed #e4c88d;color:#6b5a3a;font-size:13px;padding:10px 14px;border-radius:12px;margin:0 auto 22px;max-width:1100px}
+footer{border-top:1px solid var(--line);padding:22px 0;font-size:13px;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+/* dashboard */
+#dash{background:var(--bg);min-height:100vh;padding:28px 0 60px}
+.dh{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.dh h2{margin:0}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+.kpi span{display:block;color:var(--mute);font-size:13px}
+.kpi b{font:800 28px Manrope,sans-serif}
+.dg{display:grid;grid-template-columns:1.3fr 1fr;gap:16px}
+.box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;min-width:0}
+.box h3{font-size:16px;margin-bottom:12px;display:flex;justify-content:space-between;gap:8px}
+.box h3 small{color:var(--mute);font-weight:400;font-size:12.5px}
+.se{display:grid;grid-template-columns:74px 1fr auto;gap:12px;align-items:center;padding:10px 0;border-top:1px solid #edf2f6}
+.se:first-of-type{border-top:0}
+.se .tm{font:700 14px Manrope,sans-serif;color:var(--blue)}
+.se .who b{display:block;font-size:14.5px}
+.se .who span{font-size:13px;color:var(--mute)}
+.st{border:0;border-radius:999px;padding:5px 11px;font-size:12.5px;cursor:pointer;font-weight:700;white-space:nowrap}
+.st.s0{background:#eef1f7;color:#3b4a7a}.st.s1{background:#fff2d9;color:#8a5a00}.st.s2{background:#e3f3ea;color:#1d6a45}
+.pg{padding:10px 0;border-top:1px solid #edf2f6;font-size:14px}
+.pg:first-of-type{border-top:0}
+.pg .top{display:flex;justify-content:space-between;gap:8px}
+.pg .top span{color:var(--mute);font-size:13px;white-space:nowrap}
+.trk{height:8px;border-radius:9px;background:#e6eef4;margin-top:6px;overflow:hidden}
+.trk i{display:block;height:100%;background:var(--teal);border-radius:9px}
+.pg button{margin-top:6px;border:1px solid var(--line);background:#fff;border-radius:9px;padding:4px 10px;font-size:12.5px;cursor:pointer}
+.pg button:disabled{color:#1d6a45;border-color:#bfe1cd;background:#eef8f2}
+#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--navy);color:#fff;padding:12px 18px;border-radius:12px;font-size:14px;opacity:0;transition:.25s;pointer-events:none;max-width:90vw;z-index:50;text-align:center}
+#toast.on{opacity:1;transform:translateX(-50%)}
+@media (max-width:900px){.hero .wrap,.bgrid,.doc,.visit .vg,.dg{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.sgrid,.kpis{grid-template-columns:1fr 1fr}.ph{max-width:none;aspect-ratio:16/9}}
+@media (max-width:560px){.wrap{padding:0 16px}.wm{font-size:16px}.logo svg{width:28px;height:28px}.seg button{padding:6px 9px;font-size:12px}.hero .wrap{padding-top:34px;padding-bottom:40px}.cards{grid-template-columns:1fr}section{padding:48px 0}.times{grid-template-columns:repeat(3,1fr)}.day{font-size:11px}.day b{font-size:14px}.row2{grid-template-columns:1fr}.bm{grid-template-columns:110px 1fr}}
+@media (max-width:400px){.wm{display:none}.sgrid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+ <a class="logo" href="#top" aria-label="Physioway"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="#e8f5f8"/><circle cx="21" cy="9.5" r="3.4" fill="#16a2b3"/><path d="M12 30c3-4 5-9 6-14 4 1 7 3 10 6M18 16l-5 3" stroke="#1565a8" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="wm">PHYSIO<i>WAY</i></span></a>
+ <span class="sp"></span>
+ <div class="seg"><button data-view="site" aria-selected="true"><span class="ar">الموقع</span><span class="en">Website</span></button><button data-view="dash" aria-selected="false"><span class="ar">لوحة المركز</span><span class="en">Clinic panel</span></button></div>
+ <button id="lang" aria-label="Language">EN</button>
+</div></header>
+
+<main id="site">
+<div class="hero" id="top"><div class="wrap">
+ <div>
+  <span class="pill"><i></i><span class="ar">علاج طبيعي وتأهيل · المعراج، المعادي</span><span class="en">Physical therapy &amp; rehab · El Merag, Maadi</span></span>
+  <h1><span class="ar">ارجع تتحرك <em>من غير وجع</em></span><span class="en">Get moving again, <em>without the pain</em></span></h1>
+  <p class="lead"><span class="ar">إصابات الملاعب، آلام الضهر والرقبة، خشونة المفاصل، والتأهيل بعد العمليات، مع د. أحمد عنتر. حدد مكان الوجع واحجز جلستك على واتساب في دقيقة.</span><span class="en">Sports injuries, back and neck pain, joint osteoarthritis and post-surgery rehab, with Dr. Ahmed Antar. Point to where it hurts and book your session on WhatsApp in a minute.</span></p>
+  <div class="cta">
+   <a class="btn pri" href="#book"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span class="ar">احجز جلسة</span><span class="en">Book a session</span></a>
+   <a class="btn ghost" href="tel:+201557740078"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span class="num">0155 774 0078</span></a>
+  </div>
+  <div class="tags"><span class="ar">إصابات ملاعب</span><span class="ar">تأهيل بعد العمليات</span><span class="ar">تغذية علاجية</span><span class="en">Sports injuries</span><span class="en">Post-op rehab</span><span class="en">Clinical nutrition</span></div>
+ </div>
+ <div class="body">
+  <h3><span class="ar">بيوجعك فين؟</span><span class="en">Where does it hurt?</span></h3>
+  <p><span class="ar">اضغط على مكان الوجع ونقولك نبدأ إزاي.</span><span class="en">Tap the area and we'll show you where we start.</span></p>
+  <div class="bm">
+   <svg viewBox="0 0 120 260" aria-hidden="true">
+    <circle cx="60" cy="24" r="16" fill="#e6eef4" stroke="#b9cbd8" stroke-width="1.5"/>
+    <rect class="z" data-z="neck" x="51" y="40" width="18" height="12" rx="4"/>
+    <rect class="z" data-z="shoulder" x="22" y="52" width="76" height="18" rx="9"/>
+    <rect class="z" data-z="back" x="38" y="72" width="44" height="64" rx="10"/>
+    <rect class="z" data-z="shoulder" x="14" y="72" width="16" height="66" rx="8"/>
+    <rect class="z" data-z="shoulder" x="90" y="72" width="16" height="66" rx="8"/>
+    <rect class="z" data-z="hip" x="38" y="138" width="44" height="22" rx="8"/>
+    <rect class="z" data-z="knee" x="39" y="162" width="18" height="44" rx="8"/>
+    <rect class="z" data-z="knee" x="63" y="162" width="18" height="44" rx="8"/>
+    <rect class="z" data-z="ankle" x="39" y="208" width="18" height="40" rx="8"/>
+    <rect class="z" data-z="ankle" x="63" y="208" width="18" height="40" rx="8"/>
+   </svg>
+   <div class="zl" id="zl"></div>
+  </div>
+  <div class="res" id="res"></div>
+ </div>
+</div></div>
+
+<section id="services"><div class="wrap">
+ <div class="k"><span class="ar">بنعالج إيه</span><span class="en">What we treat</span></div>
+ <h2><span class="ar">خطة علاج على حالتك انت</span><span class="en">A treatment plan built around you</span></h2>
+ <p class="sub"><span class="ar">كل حالة بتبدأ بتقييم، وبعدها برنامج جلسات وتمارين تكمّلها في البيت.</span><span class="en">Every case starts with an assessment, then a programme of sessions and exercises you continue at home.</span></p>
+ <div class="cards" id="cards"></div>
+</div></section>
+
+<section class="steps"><div class="wrap">
+ <div class="k"><span class="ar">إزاي بنشتغل</span><span class="en">How it works</span></div>
+ <h2><span class="ar">من أول جلسة لحد ما ترجع لحياتك</span><span class="en">From the first session back to normal life</span></h2>
+ <div class="sgrid">
+  <div class="s"><b>1</b><h4><span class="ar">تقييم</span><span class="en">Assessment</span></h4><p><span class="ar">نفهم الإصابة وحركتك وأشعتك لو موجودة.</span><span class="en">We look at the injury, how you move, and any scans you have.</span></p></div>
+  <div class="s"><b>2</b><h4><span class="ar">خطة</span><span class="en">Plan</span></h4><p><span class="ar">عدد جلسات وهدف واضح لكل مرحلة.</span><span class="en">A set number of sessions and a clear goal for each stage.</span></p></div>
+  <div class="s"><b>3</b><h4><span class="ar">جلسات</span><span class="en">Sessions</span></h4><p><span class="ar">علاج يدوي وأجهزة وتمارين في المركز.</span><span class="en">Manual therapy, devices and exercise at the centre.</span></p></div>
+  <div class="s"><b>4</b><h4><span class="ar">متابعة</span><span class="en">Follow-up</span></h4><p><span class="ar">تمارين للبيت ومتابعة لحد ما ترجع لنشاطك.</span><span class="en">Home exercises and follow-up until you're back to your activity.</span></p></div>
+ </div>
+</div></section>
+
+<section id="doctor"><div class="wrap doc">
+ <div class="ph"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg><span class="ar">مكان صورة د. أحمد عنتر</span><span class="en">Dr. Ahmed Antar's photo goes here</span></div></div>
+ <div>
+  <div class="k"><span class="ar">الدكتور</span><span class="en">Your doctor</span></div>
+  <h2><span class="ar">د. أحمد عنتر</span><span class="en">Dr. Ahmed Antar</span></h2>
+  <p class="sub"><span class="ar">استشاري علاج طبيعي، ودبلومة في الطب الرياضي.</span><span class="en">Physical therapy consultant, with a diploma in sports medicine.</span></p>
+  <ul>
+   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5 9-10"/></svg><span class="ar">إصابات الملاعب والرجوع للتمرين</span><span class="en">Sports injuries and return to training</span></li>
+   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5 9-10"/></svg><span class="ar">تأهيل بعد العمليات</span><span class="en">Rehabilitation after surgery</span></li>
+   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5 9-10"/></svg><span class="ar">تغذية علاجية جوه نفس البرنامج</span><span class="en">Clinical nutrition within the same programme</span></li>
+  </ul>
+ </div>
+</div></section>
+
+<section class="book" id="book"><div class="wrap">
+ <div class="k"><span class="ar">الحجز</span><span class="en">Booking</span></div>
+ <h2><span class="ar">احجز جلستك</span><span class="en">Book your session</span></h2>
+ <p class="sub"><span class="ar">اختار الحالة واليوم والساعة، والطلب بيوصل المركز على واتساب جاهز.</span><span class="en">Choose the case, day and time, and the request reaches the centre on WhatsApp, ready to confirm.</span></p>
+ <div class="bgrid">
+  <div class="panel">
+   <label class="l"><span class="ar">الحالة</span><span class="en">Case</span></label>
+   <div class="opts" id="cpick"></div>
+   <label class="l"><span class="ar">نوع الزيارة</span><span class="en">Visit</span></label>
+   <div class="opts" id="vpick"></div>
+   <label class="l"><span class="ar">اليوم</span><span class="en">Day</span></label>
+   <div class="days" id="days"></div>
+   <label class="l"><span class="ar">الساعة</span><span class="en">Time</span></label>
+   <div class="times" id="times"></div>
+   <div class="row2">
+    <div><label class="l" for="nm"><span class="ar">اسمك</span><span class="en">Your name</span></label><input class="f" id="nm"></div>
+    <div><label class="l" for="ph"><span class="ar">ملاحظة (اختياري)</span><span class="en">Note (optional)</span></label><input class="f" id="ph"></div>
+   </div>
+  </div>
+  <div class="sum">
+   <h3><span class="ar">ملخص الحجز</span><span class="en">Your booking</span></h3>
+   <dl id="sumdl"></dl>
+   <div class="msg" id="msg"></div>
+   <a class="btn wa" id="wa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.1.2.6 1.1 1.4 1.8 1 .9 1.8 1.1 2 1.3.3.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg><span class="ar">ابعت الحجز على واتساب</span><span class="en">Send on WhatsApp</span></a>
+   <p class="hint"><span class="ar">بيفتح واتساب على رقم المركز <span class="num">0155 774 0078</span>. المواعيد بعد الضهر وبالليل، والمركز بيأكد.</span><span class="en">Opens WhatsApp to the centre's number <span class="num">0155 774 0078</span>. Afternoon and evening slots; the centre confirms.</span></p>
+  </div>
+ </div>
+</div></section>
+
+<section class="visit"><div class="wrap">
+ <div class="k"><span class="ar">العنوان</span><span class="en">Find us</span></div>
+ <h2><span class="ar">في المعراج، المعادي</span><span class="en">In El Merag, Maadi</span></h2>
+ <div class="vg">
+  <a class="ct" href="https://www.google.com/maps/search/?api=1&query=Physioway+Clinic+El+Merag+Maadi" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><div><span class="ar">العنوان</span><span class="en">Address</span><b class="ar">2120 المعراج، المعادي، القاهرة</b><b class="en">2120 El Merag, Maadi, Cairo</b></div></a>
+  <a class="ct" href="https://wa.me/201557740078" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20l1.4-4A8 8 0 1 1 8 18.6z"/></svg><div><span class="ar">واتساب واستفسارات</span><span class="en">WhatsApp &amp; enquiries</span><b class="num">0155 774 0078</b></div></a>
+ </div>
+</div></section>
+<div class="wrap"><div class="note"><span class="ar"><b>نموذج تجريبي من O2S Labs</b> لمركز Physioway. الخطط والأسماء والأرقام في لوحة المركز توضيحية، والبيانات مأخوذة من صفحات المركز على إنستجرام وفيسبوك. مش بديل عن تشخيص الدكتور.</span><span class="en"><b>A concept by O2S Labs</b> for Physioway. Plans, names and figures in the clinic panel are illustrative; details come from the centre's Instagram and Facebook. Not a substitute for the doctor's assessment.</span></div></div>
+<footer><div class="wrap"><span>© Physioway · <span class="ar">مركز علاج طبيعي بالمعادي</span><span class="en">Physical therapy centre, Maadi</span></span><span><span class="ar">نموذج تصميم من O2S Labs · otwoslabs.com</span><span class="en">Design concept by O2S Labs · otwoslabs.com</span></span></div></footer>
+</main>
+
+<main id="dash" hidden><div class="wrap">
+ <div class="dh"><div><div class="k"><span class="ar">لوحة المركز · توضيحي</span><span class="en">Clinic panel · illustrative</span></div><h2><span class="ar">جلسات النهارده</span><span class="en">Today's sessions</span></h2><div class="sub" id="today"></div></div><a href="#" class="btn ghost" id="back"><span class="ar">رجوع للموقع</span><span class="en">Back to website</span></a></div>
+ <div class="kpis">
+  <div class="kpi"><span class="ar">جلسات النهارده</span><span class="en">Sessions today</span><b id="k1"></b></div>
+  <div class="kpi"><span class="ar">تقييمات جديدة</span><span class="en">New assessments</span><b id="k2"></b></div>
+  <div class="kpi"><span class="ar">حالات في برنامج</span><span class="en">Patients in a programme</span><b id="k3"></b></div>
+  <div class="kpi"><span class="ar">باقات قربت تخلص</span><span class="en">Packages ending soon</span><b id="k4"></b></div>
+ </div>
+ <div class="dg">
+  <div class="box"><h3><span><span class="ar">الجدول</span><span class="en">Schedule</span></span><small><span class="ar">اضغط الحالة لتحديثها</span><span class="en">Tap a status to update it</span></small></h3><div id="sess"></div></div>
+  <div class="box"><h3><span><span class="ar">تقدّم الحالات</span><span class="en">Patient progress</span></span><small><span class="ar">الجلسات من الباقة</span><span class="en">Sessions used</span></small></h3><div id="prog"></div></div>
+ </div>
+</div></main>
+<div id="toast" role="status"></div>
+
+<script>
+const html=document.documentElement,L=()=>html.lang,t=(en,ar)=>L()==="en"?en:ar;
+const WA="201557740078";
+const fmt=(d,o)=>d.toLocaleDateString(L()==="en"?"en-GB":"ar-EG-u-nu-latn",o);
+const C=[
+ {k:"sport",en:"Sports injuries",ar:"إصابات الملاعب",den:"Sprains, ligament and muscle injuries, and a safe return to training.",dar:"التواء، أربطة وعضلات، ورجوع آمن للتمرين.",ic:'<circle cx="12" cy="12" r="9"/><path d="M12 3l3 5-3 4-3-4zM3.5 10l5.5 2M20.5 10l-5.5 2M8 20l1-8M16 20l-1-8"/>'},
+ {k:"back",en:"Back & neck pain",ar:"آلام الضهر والرقبة",den:"Disc problems, stiffness and pain from long hours at a desk.",dar:"الغضروف، التيبّس، ووجع القعدة الطويلة على المكتب.",ic:'<path d="M12 3v18M9 6h6M8 10h8M9 14h6M10 18h4"/>'},
+ {k:"knee",en:"Knee & joint OA",ar:"خشونة الركبة والمفاصل",den:"Less pain and stronger muscles around the joint.",dar:"وجع أقل وعضلات أقوى حوالين المفصل.",ic:'<path d="M9 3v7l-2 4 3 7M15 3v7l2 4-3 7"/><circle cx="12" cy="12" r="2"/>'},
+ {k:"postop",en:"Post-surgery rehab",ar:"تأهيل بعد العمليات",den:"Ligament repair, fractures and joint replacement, step by step.",dar:"رباط صليبي، كسور، وتغيير مفاصل، خطوة بخطوة.",ic:'<path d="M4 20l6-6M14 4l6 6-8 8-6-6zM14 10l-4 4"/>'},
+ {k:"posture",en:"Posture correction",ar:"تصحيح القوام",den:"Rounded shoulders, flat feet and posture habits for adults and kids.",dar:"تحدّب الكتف، الفلات فوت، وعادات القعدة للكبار والأطفال.",ic:'<circle cx="12" cy="4.5" r="2"/><path d="M12 7v8M8 10h8M12 15l-3 6M12 15l3 6"/>'},
+ {k:"nutri",en:"Clinical nutrition",ar:"تغذية علاجية",den:"A nutrition plan that supports your recovery and weight.",dar:"نظام أكل يساعد في التعافي والوزن.",ic:'<path d="M12 21c-5 0-8-4-8-9 0-3 2-5 4-5 1.5 0 2.5 1 4 1s2.5-1 4-1c2 0 4 2 4 5 0 5-3 9-8 9zM12 8c0-3 1-5 3-5"/>'}
+];
+const Z={neck:["back","Neck","الرقبة"],shoulder:["sport","Shoulder & arm","الكتف والدراع"],back:["back","Lower & upper back","الضهر"],hip:["posture","Hip & pelvis","الحوض"],knee:["knee","Knee","الركبة"],ankle:["sport","Ankle & foot","الكاحل والقدم"]};
+const ZT={neck:["Neck pain usually starts with posture and stiffness. We begin with an assessment, then manual therapy and exercises.","وجع الرقبة غالباً بيبدأ من القعدة والتيبّس. بنبدأ بتقييم، وبعدها علاج يدوي وتمارين."],shoulder:["Shoulder pain after training or a fall: we check the joint and muscles, then build strength back.","وجع الكتف بعد تمرين أو وقعة: بنفحص المفصل والعضلات، وبعدها نرجّع القوة."],back:["Back pain: assessment first, then sessions to ease pain and a home routine so it doesn't come back.","وجع الضهر: تقييم الأول، بعدها جلسات تخفف الوجع وتمارين للبيت عشان ميرجعش."],hip:["Hip and pelvis: we look at how you walk and sit, then correct posture and strengthen.","الحوض: بنشوف مشيتك وقعدتك، وبعدها نصحح القوام ونقوّي."],knee:["Knee pain or OA: exercises and sessions to reduce pain and strengthen the muscles around the joint.","وجع أو خشونة الركبة: جلسات وتمارين تقلل الوجع وتقوّي العضلات حوالين المفصل."],ankle:["Ankle sprain or foot pain: reduce swelling, restore movement, then balance work before you go back to sport.","التواء الكاحل أو وجع القدم: نقلل التورم، نرجّع الحركة، وبعدها تمارين توازن قبل ما ترجع للرياضة."]};
+const V=[{k:"first",en:"First assessment",ar:"تقييم أول مرة"},{k:"follow",en:"Follow-up session",ar:"جلسة متابعة"}];
+const TIMES=["15:00","16:00","17:00","18:00","19:00","20:00","21:00","22:00"];
+const st={z:"back",c:"back",v:"first",day:0,time:null};
+const days=[...Array(7)].map((_,i)=>{const d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()+i);return d});
+const busy=(i,tm)=>((i*5+TIMES.indexOf(tm)*3)%4)===0;
+function to12(tm){const h=+tm.slice(0,2);return ((h+11)%12+1)+":00 "+(h>=12?t("PM","م"):t("AM","ص"))}
+const ico=p=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+p+'</svg>';
+function renderZone(){
+ document.querySelectorAll(".bm .z").forEach(r=>r.classList.toggle("on",r.dataset.z===st.z));
+ document.getElementById("zl").innerHTML=Object.keys(Z).map(k=>`<button data-z="${k}" aria-pressed="${st.z===k}">${t(Z[k][1],Z[k][2])}</button>`).join("");
+ const c=C.find(x=>x.k===Z[st.z][0]);
+ document.getElementById("res").innerHTML=`<b>${t(Z[st.z][1],Z[st.z][2])} · ${t(c.en,c.ar)}</b>${t(ZT[st.z][0],ZT[st.z][1])}<br><a href="#book" data-go="${c.k}">${t("Book an assessment","احجز تقييم")} ${L()==="en"?"→":"←"}</a>`;
+}
+function renderCards(){document.getElementById("cards").innerHTML=C.map(c=>`<div class="c"><div class="ic">${ico(c.ic)}</div><h4>${t(c.en,c.ar)}</h4><p>${t(c.den,c.dar)}</p><button data-go="${c.k}">${t("Book for this","احجز للحالة دي")} ${L()==="en"?"→":"←"}</button></div>`).join("")}
+function renderForm(){
+ document.getElementById("cpick").innerHTML=C.map(c=>`<button class="opt" data-c="${c.k}" aria-pressed="${st.c===c.k}">${t(c.en,c.ar)}</button>`).join("");
+ document.getElementById("vpick").innerHTML=V.map(v=>`<button class="opt" data-v="${v.k}" aria-pressed="${st.v===v.k}">${t(v.en,v.ar)}</button>`).join("");
+ document.getElementById("days").innerHTML=days.map((d,i)=>`<button class="day" data-day="${i}" aria-pressed="${st.day===i}">${i===0?t("Today","النهارده"):fmt(d,{weekday:"short"})}<b>${d.getDate()}</b></button>`).join("");
+ const h=new Date().getHours();
+ document.getElementById("times").innerHTML=TIMES.map(tm=>{const dis=(st.day===0&&+tm.slice(0,2)<=h)||busy(st.day,tm);if(dis&&st.time===tm)st.time=null;return `<button class="opt" data-tm="${tm}" aria-pressed="${st.time===tm}" ${dis?"disabled":""}>${to12(tm)}</button>`}).join("");
+ renderSum();
+}
+function renderSum(){
+ const nm=document.getElementById("nm").value.trim(),nt=document.getElementById("ph").value.trim();
+ const c=C.find(x=>x.k===st.c),v=V.find(x=>x.k===st.v),d=fmt(days[st.day],{weekday:"long",day:"numeric",month:"long"});
+ const rows=[[t("Case","الحالة"),t(c.en,c.ar)],[t("Visit","الزيارة"),t(v.en,v.ar)],[t("Day","اليوم"),d],[t("Time","الساعة"),st.time?to12(st.time):t("pick a time","اختار ساعة")]];
+ const msg=t(`Hello Physioway, I'd like to book a ${v.en.toLowerCase()} for ${c.en.toLowerCase()} on ${d}${st.time?" at "+to12(st.time):""}.${nm?"\nName: "+nm:""}${nt?"\nNote: "+nt:""}\nPlease confirm. Thank you.`,`أهلاً Physioway، عايز أحجز ${v.ar} لـ${c.ar} يوم ${d}${st.time?" الساعة "+to12(st.time):""}.${nm?"\nالاسم: "+nm:""}${nt?"\nملاحظة: "+nt:""}\nياريت تأكدولي الميعاد. شكراً`);
+ document.getElementById("sumdl").innerHTML=rows.map(r=>`<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join("");
+ document.getElementById("msg").textContent=msg;
+ document.getElementById("wa").href="https://wa.me/"+WA+"?text="+encodeURIComponent(msg);
+}
+/* dashboard (illustrative) */
+const SESS=[["15:00","Karim M.","كريم م.","sport","follow",2],["16:00","Nadia S.","نادية س.","back","follow",2],["17:00","Omar H.","عمر ح.","postop","follow",1],["18:00","Mona A.","منى ع.","knee","first",0],["19:00","Youssef T.","يوسف ط.","sport","first",0],["20:00","Hala R.","هالة ر.","posture","follow",0],["21:00","Tarek F.","طارق ف.","back","follow",0]];
+const PROG=[["Omar H.","عمر ح.","postop",9,12],["Nadia S.","نادية س.","back",7,8],["Karim M.","كريم م.","sport",5,10],["Hala R.","هالة ر.","posture",3,6],["Sherif K.","شريف ك.","knee",11,12]];
+const sent=new Set();
+function renderDash(){
+ const S=[t("Booked","محجوز"),t("In session","في الجلسة"),t("Done","خلص")];
+ document.getElementById("sess").innerHTML=SESS.map((s,i)=>{const c=C.find(x=>x.k===s[3]),v=V.find(x=>x.k===s[4]);return `<div class="se"><span class="tm">${to12(s[0])}</span><div class="who"><b>${t(s[1],s[2])}</b><span>${t(c.en,c.ar)} · ${t(v.en,v.ar)}</span></div><button class="st s${s[5]}" data-i="${i}">${S[s[5]]}</button></div>`}).join("");
+ document.getElementById("prog").innerHTML=PROG.map((p,i)=>{const c=C.find(x=>x.k===p[2]),end=p[4]-p[3]<=1;return `<div class="pg"><div class="top"><b>${t(p[0],p[1])}</b><span><span class="num">${p[3]} / ${p[4]}</span></span></div><div style="font-size:13px;color:var(--mute)">${t(c.en,c.ar)}</div><div class="trk"><i style="width:${Math.round(p[3]/p[4]*100)}%"></i></div>${end?`<button data-i="${i}" ${sent.has(i)?"disabled":""}>${sent.has(i)?t("Sent ✓","اتبعت ✓"):t("Offer a renewal on WhatsApp","اعرض تجديد على واتساب")}</button>`:""}</div>`}).join("");
+ document.getElementById("k1").textContent=SESS.length;
+ document.getElementById("k2").textContent=SESS.filter(s=>s[4]==="first").length;
+ document.getElementById("k3").textContent=PROG.length;
+ document.getElementById("k4").textContent=PROG.filter(p=>p[4]-p[3]<=1).length;
+}
+const toastEl=document.getElementById("toast");let tt;
+function toast(m){toastEl.textContent=m;toastEl.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>toastEl.classList.remove("on"),3200)}
+document.getElementById("sess").addEventListener("click",e=>{const b=e.target.closest(".st");if(!b)return;const s=SESS[+b.dataset.i];if(s[5]>=2)return;s[5]++;renderDash();if(s[5]===2)toast(t("In the real system, the session is counted on the patient's package and the next one is suggested.","في النسخة الحقيقية، الجلسة بتتخصم من باقة المريض والجلسة الجاية بتتقترح."))});
+document.getElementById("prog").addEventListener("click",e=>{const b=e.target.closest("[data-i]");if(!b||b.disabled)return;sent.add(+b.dataset.i);renderDash();toast(t("In the real system, this sends the patient a WhatsApp message to renew their package.","في النسخة الحقيقية، ده بيبعت للمريض رسالة واتساب لتجديد الباقة."))});
+document.querySelector(".bm").addEventListener("click",e=>{const z=e.target.closest("[data-z]");if(!z)return;st.z=z.dataset.z;renderZone()});
+document.addEventListener("click",e=>{const g=e.target.closest("[data-go]");if(!g)return;e.preventDefault();st.c=g.dataset.go;st.v="first";renderForm();document.getElementById("book").scrollIntoView({behavior:"smooth"})});
+document.querySelector(".bgrid").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.c)st.c=b.dataset.c;else if(b.dataset.v)st.v=b.dataset.v;else if(b.dataset.day)st.day=+b.dataset.day;else if(b.dataset.tm)st.time=b.dataset.tm;else return;renderForm()});
+["nm","ph"].forEach(id=>document.getElementById(id).addEventListener("input",renderSum));
+function show(v){document.querySelectorAll(".seg button").forEach(x=>x.setAttribute("aria-selected",x.dataset.view===v));document.getElementById("site").hidden=v!=="site";document.getElementById("dash").hidden=v!=="dash";window.scrollTo({top:0})}
+document.querySelectorAll(".seg button").forEach(b=>b.addEventListener("click",()=>show(b.dataset.view)));
+document.getElementById("back").addEventListener("click",e=>{e.preventDefault();show("site")});
+document.getElementById("lang").addEventListener("click",()=>{const en=L()!=="en";html.lang=en?"en":"ar";html.dir=en?"ltr":"rtl";document.title=en?"Physioway · Physical therapy centre in Maadi · Dr. Ahmed Antar":"Physioway · مركز علاج طبيعي بالمعادي · د. أحمد عنتر";refresh()});
+function refresh(){
+ document.getElementById("lang").textContent=L()==="en"?"ع":"EN";
+ document.getElementById("nm").placeholder=t("Your name","اسمك");
+ document.getElementById("ph").placeholder=t("e.g. knee surgery 3 weeks ago","مثلاً: عملية رباط من 3 أسابيع");
+ document.getElementById("today").textContent=fmt(new Date(),{weekday:"long",day:"numeric",month:"long"});
+ renderZone();renderCards();renderForm();renderDash();
+}
+refresh();
+</script>
+<!-- o2s-beacon --><script>(function(){try{if(/[?&]team=1/.test(location.search))localStorage.setItem("o2s_team","1");if(localStorage.getItem("o2s_team")||navigator.webdriver||/Headless/i.test(navigator.userAgent)||location.protocol==="file:"||/^(localhost|127\.)/.test(location.hostname))return;navigator.sendBeacon("https://o2s-hooks.otwoslabs.workers.dev/t",JSON.stringify({d:"physioway-clinic",p:location.pathname,r:document.referrer}))}catch(e){}})();</script></body>
+</html>
