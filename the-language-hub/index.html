@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Language HUB · أكاديمية اللغات الأجنبية بمعايير CEFR</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=Reem+Kufi:wght@600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0E2A5C; --navy-d:#08193A; --navy-2:#24427A; --ink:#14213D; --ink-2:#4A5670; --ink-3:#7A8499;
+  --gold:#F2B705; --gold-d:#C79400; --gold-soft:#FFF3C9; --paper:#FBF8F1; --card:#fff; --line:rgba(20,33,61,.11);
+  --wa:#1C8C4E; --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Inter",system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html[lang=ar] body{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;line-height:1.85}
+html[lang=ar] .en, html[lang=en] .ar{display:none !important}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold-d);outline-offset:3px;border-radius:8px}
+bdi{unicode-bidi:isolate}
+.num{font-variant-numeric:tabular-nums}
+svg.i{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{max-width:1160px;margin:auto;padding-inline:20px}
+.d{font-family:"Fraunces",Georgia,serif;font-weight:700;letter-spacing:-.015em}
+html[lang=ar] .d{font-family:"Reem Kufi",sans-serif;font-weight:700;letter-spacing:0}
+.note{background:var(--navy-d);color:#C9D5EC;font-size:13px;text-align:center;padding:8px 16px}
+header{position:sticky;top:0;z-index:20;background:rgba(251,248,241,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{height:68px;display:flex;align-items:center;gap:22px}
+.logo{display:flex;align-items:center;gap:10px;white-space:nowrap}
+.mono{width:40px;height:40px;border-radius:50%;background:var(--navy);display:grid;place-items:center;color:#fff;font:700 15px/1 "Fraunces",serif;letter-spacing:-.04em;position:relative;direction:ltr}
+.mono i{position:absolute;bottom:9px;left:11px;right:11px;height:2px;background:var(--gold)}
+.logo b{font:700 17px/1.1 "Inter",sans-serif;color:var(--navy);direction:ltr}
+.logo b span{color:var(--gold-d)}
+.links{display:flex;gap:20px;font-size:15px;color:var(--ink-2)}
+.links a:hover{color:var(--ink)}
+.tools{margin-inline-start:auto;display:flex;align-items:center;gap:8px}
+.seg{display:flex;gap:3px;padding:4px;background:#EFE9DA;border-radius:999px}
+.seg button{height:36px;padding-inline:14px;border-radius:999px;border:0;background:transparent;font-size:14px;color:var(--ink-2);cursor:pointer;white-space:nowrap}
+.seg button[aria-selected=true]{background:var(--navy);color:#fff}
+.lang{height:44px;min-width:44px;padding-inline:12px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-weight:600;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding-inline:24px;border-radius:14px;border:0;font-size:15.5px;font-weight:600;cursor:pointer;transition:background-color .15s var(--ease),transform .12s var(--ease)}
+.btn:active{transform:scale(.98)}
+.btn-gold{background:var(--gold);color:var(--navy-d)}.btn-gold:hover{background:#FFC61A}
+.btn-navy{background:var(--navy);color:#fff}.btn-navy:hover{background:var(--navy-d)}
+.btn-line{background:transparent;border:1.5px solid currentColor}
+/* hero */
+.hero{background:var(--navy);color:#fff;padding:60px 0 0;overflow:hidden}
+.hero-g{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:end}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;color:var(--gold);border:1px solid rgba(242,183,5,.45);padding:5px 12px;border-radius:999px}
+.hero h1{font-size:clamp(38px,5vw,64px);line-height:1.06;margin:18px 0 16px}
+html[lang=ar] .hero h1{line-height:1.35}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero .lead{font-size:18px;color:#C9D5EC;max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero .btn-line{color:#fff}
+.langs-row{display:flex;flex-wrap:wrap;gap:8px;margin:30px 0 52px}
+.langs-row span{font-size:14px;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.08);color:#E2E8F5}
+/* CEFR ladder */
+.ladder{background:var(--paper);color:var(--ink);border-radius:24px 24px 0 0;padding:26px 26px 30px}
+.ladder h3{font-size:15px;font-weight:600;color:var(--ink-2);margin-bottom:16px}
+.steps{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;align-items:end;height:200px;direction:ltr}
+.steps div{background:var(--navy);border-radius:10px 10px 4px 4px;color:#fff;display:flex;flex-direction:column;justify-content:flex-start;align-items:center;padding-top:10px;font:700 17px/1 "Inter",sans-serif}
+.steps div small{font:500 11px/1.2 "Inter",sans-serif;color:#AFC0E0;margin-top:6px;text-align:center;padding-inline:2px}
+.steps div.on{background:var(--gold);color:var(--navy-d)}
+.steps div.on small{color:var(--navy-2)}
+.ladder p{font-size:14px;color:var(--ink-2);margin-top:14px}
+/* sections */
+section{padding:72px 0}
+.sh{max-width:640px;margin-bottom:34px}
+.sh small{font-size:13.5px;font-weight:600;color:var(--gold-d)}
+.sh h2{font-size:clamp(28px,3.4vw,42px);line-height:1.15;margin:6px 0 10px;color:var(--navy)}
+html[lang=ar] .sh h2{line-height:1.45}
+.sh p{color:var(--ink-2);font-size:17px}
+.lg{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.lc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:10px;transition:border-color .15s}
+.lc:hover{border-color:var(--navy-2)}
+.lc-top{display:flex;align-items:center;gap:12px}
+.code{width:46px;height:46px;border-radius:12px;background:var(--gold-soft);color:var(--navy);display:grid;place-items:center;font:700 16px/1 "Inter",sans-serif;direction:ltr}
+.lc h3{font-size:19px;color:var(--navy)}
+.lc p{font-size:15px;color:var(--ink-2)}
+.lc .lv{display:flex;gap:4px;direction:ltr;margin-top:auto}
+.lc .lv i{flex:1;height:6px;border-radius:3px;background:#E5E1D5}
+.lc .lv i.on{background:var(--navy)}
+.lc button{align-self:flex-start;background:none;border:0;color:var(--navy);font-weight:600;font-size:14.5px;cursor:pointer;display:inline-flex;gap:6px;align-items:center;padding:4px 0}
+.lc button svg{width:16px;height:16px}
+html[dir=rtl] .lc button svg{transform:scaleX(-1)}
+/* conversation */
+.conv{background:#F2EDE0}
+.cv-g{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.cv-list{display:grid;gap:12px;counter-reset:s}
+.cv-list li{list-style:none;background:var(--card);border-radius:16px;padding:16px 18px;display:flex;gap:14px;align-items:flex-start;border:1px solid var(--line)}
+.cv-list li::before{counter-increment:s;content:counter(s);flex:none;width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font:600 14px/1 "Inter",sans-serif}
+.cv-list b{display:block;color:var(--navy)}
+.cv-list span{font-size:14.5px;color:var(--ink-2)}
+.bubble-card{background:var(--navy);border-radius:24px;padding:26px;color:#fff;display:grid;gap:12px}
+.bub{max-width:85%;padding:11px 15px;border-radius:16px;font-size:15px;line-height:1.55}
+.bub.t{background:var(--gold);color:var(--navy-d);border-end-start-radius:4px}
+.bub.s{background:rgba(255,255,255,.12);justify-self:end;border-end-end-radius:4px}
+.bubble-card small{color:#AFC0E0;font-size:13px}
+/* booking */
+.bk{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:start}
+.form{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;display:grid;gap:22px}
+.fl{font-weight:600;font-size:15px;color:var(--navy);margin-bottom:10px;display:block}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:44px;padding:8px 16px;border-radius:12px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-size:15px;transition:border-color .15s,background-color .15s}
+.chips button:hover{border-color:var(--navy-2)}
+.chips button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+input[type=text]{width:100%;height:50px;border-radius:12px;border:1.5px solid var(--line);padding-inline:14px;background:#fff;font-size:16px}
+input[type=text]:focus{border-color:var(--navy-2);outline:none}
+.sum{background:var(--navy);color:#fff;border-radius:22px;padding:24px;position:sticky;top:90px;display:grid;gap:14px}
+.sum h3{font-size:20px}
+.sum dl{display:grid;gap:9px}
+.sum dl div{display:flex;justify-content:space-between;gap:14px;border-bottom:1px dashed rgba(255,255,255,.15);padding-bottom:8px;font-size:15px}
+.sum dt{color:#AFC0E0}
+.sum dd{font-weight:600;text-align:end}
+.sum .btn{width:100%;background:var(--wa);color:#fff}
+.sum .btn:hover{background:#167A43}
+.sum small{color:#AFC0E0;font-size:13px}
+/* branches */
+.br{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.bc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;gap:8px;align-content:start}
+.bc .tag{justify-self:start;font-size:12.5px;font-weight:600;color:var(--navy);background:var(--gold-soft);padding:3px 10px;border-radius:999px}
+.bc h3{color:var(--navy);font-size:19px}
+.bc p{font-size:15px;color:var(--ink-2)}
+.bc a{color:var(--navy);font-weight:600;font-size:14.5px;display:inline-flex;gap:6px;align-items:center}
+footer{background:var(--navy-d);color:#C9D5EC;padding:40px 0;font-size:14.5px}
+.ft{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.ft a{color:#fff;font-weight:600}
+.fab{position:fixed;inset-inline-end:18px;bottom:18px;z-index:30;width:56px;height:56px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 8px 22px rgba(14,42,92,.25)}
+.fab svg{width:26px;height:26px}
+/* dashboard */
+#dash{padding:36px 0 70px}
+.dh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px;margin-bottom:24px}
+.dh h2{font-size:30px;color:var(--navy)}
+.dh p{color:var(--ink-2)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:22px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.kpi small{color:var(--ink-3);font-size:13.5px}
+.kpi b{display:block;font:700 30px/1.2 "Inter",sans-serif;color:var(--navy);margin-top:4px}
+.kpi>span{font-size:13px;color:var(--wa);font-weight:600}
+.dg{display:grid;grid-template-columns:1.3fr 1fr;gap:18px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;min-width:0}
+.panel h3{font-size:17px;color:var(--navy);margin-bottom:14px}
+.tbl{width:100%;border-collapse:collapse;font-size:14.5px}
+.tbl th{text-align:start;font-weight:600;color:var(--ink-3);font-size:13px;padding:8px 6px;border-bottom:1px solid var(--line)}
+.tbl td:nth-child(2){white-space:nowrap}
+.tbl td{padding:11px 6px;border-bottom:1px solid var(--line);vertical-align:middle}
+.seats{display:flex;align-items:center;gap:8px;direction:ltr;justify-content:flex-end}
+html[dir=ltr] .seats{justify-content:flex-start}
+.bar{width:80px;height:7px;border-radius:4px;background:#ECE7DA;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--navy)}
+.bar i.full{background:var(--gold-d)}
+.pill{font-size:12px;font-weight:600;padding:2px 9px;border-radius:999px;background:var(--gold-soft);color:var(--navy);white-space:nowrap}
+.lead-i{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}
+.lead-i:last-child{border:0}
+.av{width:38px;height:38px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:600;flex:none}
+.lead-i div{flex:1;min-width:0}
+.lead-i b{display:block;font-size:15px}
+.lead-i small{color:var(--ink-3);font-size:13px}
+.lead-i button{height:38px;padding-inline:12px;border-radius:10px;border:1.5px solid var(--navy);background:#fff;color:var(--navy);font-weight:600;font-size:13.5px;cursor:pointer;white-space:nowrap}
+.lead-i button:disabled{border-color:var(--line);color:var(--ink-3);cursor:default}
+.mix{display:grid;gap:10px;margin-top:6px}
+.mix div{display:grid;grid-template-columns:90px 1fr 40px;gap:10px;align-items:center;font-size:14px}
+.mix .bar{width:100%}
+.mix b{text-align:end;font-variant-numeric:tabular-nums}
+.toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,20px);background:var(--navy-d);color:#fff;padding:12px 18px;border-radius:12px;font-size:14.5px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;max-width:min(92vw,520px);text-align:center;z-index:40}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (max-width:960px){
+  .links{display:none}
+  .hero-g,.cv-g,.bk,.dg{grid-template-columns:1fr}
+  .lg,.br{grid-template-columns:1fr 1fr}
+  .kpis{grid-template-columns:1fr 1fr}
+  .sum{position:static}
+}
+@media (max-width:620px){
+  .nav{gap:10px;height:62px}
+  .logo b{display:none}
+  .seg button{padding-inline:10px;font-size:13px}
+  .hero{padding-top:40px}
+  .lg,.br,.row2{grid-template-columns:1fr}
+  .steps{height:170px;gap:5px}
+  .steps div small{display:none}
+  section{padding:56px 0}
+  .tbl th:nth-child(3),.tbl td:nth-child(3){display:none}
+  .bar{width:54px}
+  .lead-i{flex-wrap:wrap}
+  .lead-i div{flex-basis:calc(100% - 50px)}
+  .lead-i button{margin-inline-start:50px}
+}
+</style>
+</head>
+<body>
+<div class="note"><span class="ar">تصوّر مقترح من O2S Labs لـ The Language HUB. المستويات المتاحة لكل لغة والمواعيد والأرقام والأسماء توضيحية، وبتتظبط من الأكاديمية.</span><span class="en">A concept by O2S Labs for The Language HUB. Levels per language, schedules, figures and names are illustrative and would come from the academy.</span></div>
+<header>
+ <div class="wrap nav">
+  <a class="logo" href="#top" aria-label="The Language HUB"><span class="mono">TLH<i></i></span><b>The Language <span>HUB</span></b></a>
+  <nav class="links" aria-label="Sections">
+   <a href="#languages"><span class="ar">اللغات</span><span class="en">Languages</span></a>
+   <a href="#conversation"><span class="ar">كورس المحادثة</span><span class="en">Conversation</span></a>
+   <a href="#book"><span class="ar">احجز مكانك</span><span class="en">Book a seat</span></a>
+   <a href="#branches"><span class="ar">الفروع</span><span class="en">Branches</span></a>
+  </nav>
+  <div class="tools">
+   <div class="seg" role="tablist"><button role="tab" aria-selected="true" data-view="site"><span class="ar">الموقع</span><span class="en">Website</span></button><button role="tab" aria-selected="false" data-view="dash"><span class="ar">لوحة التسجيل</span><span class="en">Admissions</span></button></div>
+   <button class="lang" id="lang" type="button" aria-label="Switch language">EN</button>
+  </div>
+ </div>
+</header>
+
+<main id="site">
+ <div class="hero" id="top">
+  <div class="wrap hero-g">
+   <div>
+    <span class="kick"><span class="ar">بمعايير CEFR الدولية · بمنهج المركز الثقافي</span><span class="en">CEFR international standards · cultural-centre curriculum</span></span>
+    <h1 class="d"><span class="ar">اتعلّم اللغة <em>وانت بتتكلمها</em>، مش وانت بتحفظها</span><span class="en">Learn a language <em>by speaking it</em>, not memorising it</span></h1>
+    <p class="lead"><span class="ar">أكاديمية متخصصة في اللغات الأجنبية: إنجليزي، فرنساوي، ألماني، إيطالي، إسباني وتركي. اعرف مستواك، اختار مجموعتك، واحجز مكانك في دقيقة.</span><span class="en">A specialised academy for foreign languages: English, French, German, Italian, Spanish and Turkish. Find your level, pick your group and book your seat in a minute.</span></p>
+    <div class="cta">
+     <a class="btn btn-gold" href="#book"><span class="ar">احجز مكانك أو اختبار المستوى</span><span class="en">Book a seat or a placement test</span></a>
+     <a class="btn btn-line" href="#languages"><span class="ar">شوف اللغات</span><span class="en">See the languages</span></a>
+    </div>
+    <div class="langs-row"><span>English</span><span>Français</span><span>Deutsch</span><span>Italiano</span><span>Español</span><span>Türkçe</span></div>
+   </div>
+   <div class="ladder" aria-label="CEFR levels">
+    <h3><span class="ar">سلّم المستويات CEFR: من أول كلمة لحد الطلاقة</span><span class="en">The CEFR ladder: from your first word to fluency</span></h3>
+    <div class="steps">
+     <div style="height:28%">A1<small>Beginner</small></div>
+     <div style="height:40%">A2<small>Elementary</small></div>
+     <div class="on" style="height:54%">B1<small>Intermediate</small></div>
+     <div style="height:68%">B2<small>Upper-int.</small></div>
+     <div style="height:84%">C1<small>Advanced</small></div>
+     <div style="height:100%">C2<small>Mastery</small></div>
+    </div>
+    <p><span class="ar">مش عارف انت فين؟ اختبار المستوى بيحدد بدايتك، وكل ليفل بشهادة بنفس المعيار.</span><span class="en">Not sure where you are? A placement test sets your starting point, and every level is certified to the same standard.</span></p>
+   </div>
+  </div>
+ </div>
+
+ <section id="languages">
+  <div class="wrap">
+   <div class="sh"><small><span class="ar">اللغات</span><span class="en">Languages</span></small><h2 class="d"><span class="ar">6 لغات، نفس الطريقة: كلام من أول حصة</span><span class="en">Six languages, one method: speaking from day one</span></h2><p><span class="ar">اختار اللغة، وهنقولك المستويات المتاحة والمجموعات اللي بتبدأ قريب.</span><span class="en">Pick a language and see the levels on offer and the groups starting soon.</span></p></div>
+   <div class="lg" id="lg"></div>
+  </div>
+ </section>
+
+ <section class="conv" id="conversation">
+  <div class="wrap cv-g">
+   <div>
+    <div class="sh"><small><span class="ar">كورس المحادثة</span><span class="en">Conversation course</span></small><h2 class="d"><span class="ar">الحصة بتبدأ بموضوع مفاجئ</span><span class="en">Every class opens with a surprise topic</span></h2><p><span class="ar">نفس الطريقة اللي بتحكوا عنها في صفحتكم: نبدأ بـ open conversation من غير تحضير، عشان نقيس الاستعداد الذهني للطالب، وبعدها نبني عليه.</span><span class="en">The approach you describe on your page: we start with an unprepared open conversation to gauge how ready the student is, then build from there.</span></p></div>
+    <ol class="cv-list">
+     <li><div><b><span class="ar">Open conversation</span><span class="en">Open conversation</span></b><span><span class="ar">موضوع مفاجئ، والكل بيتكلم.</span><span class="en">A surprise topic, and everyone speaks.</span></span></div></li>
+     <li><div><b><span class="ar">تصحيح فوري</span><span class="en">Instant correction</span></b><span><span class="ar">المدرّب بيلقط الأخطاء ويصححها في وقتها.</span><span class="en">The trainer catches mistakes and fixes them on the spot.</span></span></div></li>
+     <li><div><b><span class="ar">مواقف حقيقية</span><span class="en">Real situations</span></b><span><span class="ar">انترفيو شغل، سفر، اجتماع: اللي هتحتاجه فعلًا.</span><span class="en">Job interviews, travel, meetings: what you will actually need.</span></span></div></li>
+    </ol>
+   </div>
+   <div class="bubble-card" aria-hidden="true">
+    <small><span class="ar">مثال من حصة محادثة (توضيحي)</span><span class="en">From a conversation class (illustrative)</span></small>
+    <div class="bub t" dir="ltr">Today's topic: you missed your flight. What do you say at the desk?</div>
+    <div class="bub s" dir="ltr">I… lost my flight, and I need a new one?</div>
+    <div class="bub t" dir="ltr">Good! We say "I <b>missed</b> my flight". Try again?</div>
+    <div class="bub s" dir="ltr">I missed my flight. Is there a later one today?</div>
+   </div>
+  </div>
+ </section>
+
+ <section id="book">
+  <div class="wrap">
+   <div class="sh"><small><span class="ar">احجز مكانك</span><span class="en">Book a seat</span></small><h2 class="d"><span class="ar">اختار، والحجز يوصلنا على واتساب</span><span class="en">Choose, and your booking reaches us on WhatsApp</span></h2><p><span class="ar">من غير فورم طويل ولا انتظار رد على الكومنت.</span><span class="en">No long forms, no waiting for a reply to a comment.</span></p></div>
+   <div class="bk">
+    <div class="form">
+     <div><span class="fl"><span class="ar">اللغة</span><span class="en">Language</span></span><div class="chips" data-k="lng" id="c-lng"></div></div>
+     <div><span class="fl"><span class="ar">مستواك</span><span class="en">Your level</span></span><div class="chips" data-k="lvl" id="c-lvl"></div></div>
+     <div><span class="fl"><span class="ar">نوع الكورس</span><span class="en">Course</span></span><div class="chips" data-k="crs" id="c-crs"></div></div>
+     <div><span class="fl"><span class="ar">فين</span><span class="en">Where</span></span><div class="chips" data-k="loc" id="c-loc"></div></div>
+     <div><span class="fl"><span class="ar">المواعيد اللي تناسبك</span><span class="en">Times that suit you</span></span><div class="chips" data-k="time" id="c-time"></div></div>
+     <div class="row2">
+      <label><span class="fl"><span class="ar">الاسم</span><span class="en">Name</span></span><input type="text" id="name" autocomplete="name"></label>
+      <label><span class="fl"><span class="ar">الهدف (اختياري)</span><span class="en">Goal (optional)</span></span><input type="text" id="goal"></label>
+     </div>
+    </div>
+    <aside class="sum" aria-live="polite">
+     <h3 class="d"><span class="ar">ملخص الحجز</span><span class="en">Your booking</span></h3>
+     <dl id="sum"></dl>
+     <a class="btn" id="wa" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24"><path d="M3 21l1.6-4.7A8.5 8.5 0 1 1 8 19.6z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2z"/></svg><span class="ar">ابعت الحجز على واتساب</span><span class="en">Send on WhatsApp</span></a>
+     <small><span class="ar">الرسالة بتتكتب لوحدها برقم الأكاديمية <bdi dir="ltr">010 9906 2050</bdi>، وفريق التسجيل يرد بالميعاد والسعر.</span><span class="en">The message is written for you to the academy's number <bdi dir="ltr">010 9906 2050</bdi>; admissions reply with the time and price.</span></small>
+    </aside>
+   </div>
+  </div>
+ </section>
+
+ <section id="branches" style="background:#F2EDE0">
+  <div class="wrap">
+   <div class="sh"><small><span class="ar">الفروع</span><span class="en">Branches</span></small><h2 class="d"><span class="ar">في الفرع أو من البيت</span><span class="en">In a branch or from home</span></h2></div>
+   <div class="br">
+    <div class="bc"><span class="tag"><span class="ar">المعادي</span><span class="en">Maadi</span></span><h3><span class="ar">جنب مترو ثكنات المعادي</span><span class="en">Next to Thakanat El Maadi metro</span></h3><p><span class="ar">٤٥ شارع ٩، الدور الرابع، عمارة صيدلية العزبي</span><span class="en">45 Street 9, 4th floor, El Ezaby pharmacy building</span></p><a href="https://www.google.com/maps/search/?api=1&query=Thakanat+El+Maadi+metro+Street+9" target="_blank" rel="noopener"><span class="ar">الاتجاهات</span><span class="en">Directions</span></a></div>
+    <div class="bc"><span class="tag"><span class="ar">وسط البلد</span><span class="en">Downtown</span></span><h3><span class="ar">قصاد الجامعة الأمريكية</span><span class="en">Across from the AUC</span></h3><p><span class="ar">٣١ شارع محمد محمود، عمارة سيلانترو</span><span class="en">31 Mohammed Mahmoud St, Cilantro building</span></p><a href="https://www.google.com/maps/search/?api=1&query=The+Language+Hub+31+Mohammed+Mahmoud+Cairo" target="_blank" rel="noopener"><span class="ar">الاتجاهات</span><span class="en">Directions</span></a></div>
+    <div class="bc"><span class="tag"><span class="ar">أونلاين</span><span class="en">Online</span></span><h3><span class="ar">من أي مكان</span><span class="en">From anywhere</span></h3><p><span class="ar">نفس المنهج ونفس المستويات في كلاسات لايف، لو انت برا القاهرة أو برا مصر.</span><span class="en">The same curriculum and levels in live classes, if you are outside Cairo or Egypt.</span></p></div>
+   </div>
+  </div>
+ </section>
+ <footer><div class="wrap ft"><div><b style="color:#fff">The Language HUB</b> · <span class="ar">أكاديمية اللغات الأجنبية بمعايير CEFR</span><span class="en">Foreign-language academy, CEFR standards</span></div><a href="https://wa.me/201099062050" target="_blank" rel="noopener" dir="ltr">010 9906 2050</a></div></footer>
+ <a class="fab" href="https://wa.me/201099062050" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="i" viewBox="0 0 24 24"><path d="M3 21l1.6-4.7A8.5 8.5 0 1 1 8 19.6z"/></svg></a>
+</main>
+
+<main id="dash" hidden>
+ <div class="wrap">
+  <div class="dh"><div><h2 class="d"><span class="ar">لوحة التسجيل</span><span class="en">Admissions board</span></h2><p id="today"></p></div><span class="pill"><span class="ar">بيانات توضيحية</span><span class="en">Illustrative data</span></span></div>
+  <div class="kpis">
+   <div class="kpi"><small><span class="ar">طلبات حجز جديدة (الأسبوع)</span><span class="en">New booking requests (week)</span></small><b class="num">38</b><span><span class="ar"><bdi dir="ltr">+9</bdi> عن الأسبوع اللي فات</span><span class="en">+9 vs last week</span></span></div>
+   <div class="kpi"><small><span class="ar">اختبارات مستوى النهارده</span><span class="en">Placement tests today</span></small><b class="num">7</b></div>
+   <div class="kpi"><small><span class="ar">مجموعات بتبدأ الأسبوع ده</span><span class="en">Groups starting this week</span></small><b class="num">5</b></div>
+   <div class="kpi"><small><span class="ar">لسه محتاجين رد</span><span class="en">Still need a reply</span></small><b class="num">4</b></div>
+  </div>
+  <div class="dg">
+   <div class="panel"><h3><span class="ar">المجموعات اللي بتبدأ قريب</span><span class="en">Groups starting soon</span></h3>
+    <table class="tbl"><thead><tr><th><span class="ar">المجموعة</span><span class="en">Group</span></th><th><span class="ar">البداية</span><span class="en">Starts</span></th><th><span class="ar">المكان</span><span class="en">Where</span></th><th><span class="ar">الأماكن</span><span class="en">Seats</span></th></tr></thead><tbody id="groups"></tbody></table>
+   </div>
+   <div class="panel"><h3><span class="ar">طلبات جديدة من واتساب</span><span class="en">New WhatsApp requests</span></h3><div id="leads"></div>
+    <h3 style="margin-top:20px"><span class="ar">الطلب حسب اللغة (الشهر)</span><span class="en">Demand by language (month)</span></h3><div class="mix" id="mix"></div>
+   </div>
+  </div>
+ </div>
+</main>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const html = document.documentElement;
+const L = () => html.lang === "en" ? "en" : "ar";
+const t = (en, ar) => L() === "en" ? en : ar;
+const LANGS = [
+  ["EN","English","الإنجليزي","General English and conversation, from A1 to C1, plus work and travel English.","إنجليزي عام ومحادثة من A1 لحد C1، وإنجليزي للشغل والسفر.",5],
+  ["FR","French","الفرنساوي","From your first words to DELF-style levels, with conversation in every class.","من أول كلمة لحد مستويات DELF، ومحادثة في كل حصة.",4],
+  ["DE","German","الألماني","For study, work or living in Germany, level by level to the CEFR standard.","للدراسة أو الشغل أو السفر لألمانيا، ليفل ورا ليفل بمعيار CEFR.",4],
+  ["IT","Italian","الإيطالي","Everyday Italian for travel and study, small groups.","إيطالي للحياة اليومية والسفر والدراسة، في مجموعات صغيرة.",3],
+  ["ES","Spanish","الإسباني","Spanish from scratch with lots of speaking practice.","إسباني من الصفر مع تدريب كتير على الكلام.",3],
+  ["TR","Turkish","التركي","Grow your Turkish vocabulary fast, for travel, work or series.","زوّد حصيلتك في التركي بسرعة، للسفر أو الشغل أو المسلسلات.",3]
+];
+const OPTS = {
+  lng: LANGS.map(l => [l[1], l[2]]),
+  lvl: [["Total beginner","من الصفر"],["I know some","عارف شوية"],["Intermediate","متوسط"],["Not sure: placement test","مش عارف: اختبار مستوى"]],
+  crs: [["General course","كورس عام"],["Conversation","محادثة"],["Private","برايفت"]],
+  loc: [["Maadi","المعادي"],["Downtown","وسط البلد"],["Online","أونلاين"]],
+  time: [["Weekday mornings","الصبح وسط الأسبوع"],["Weekday evenings","بالليل وسط الأسبوع"],["Weekends","الويك إند"]]
+};
+const sel = {lng:0, lvl:3, crs:0, loc:0, time:1};
+function chips(){
+  for (const k in OPTS) {
+    document.getElementById("c-" + k).innerHTML = OPTS[k].map((o, i) => `<button type="button" aria-pressed="${sel[k] === i}" data-i="${i}">${t(o[0], o[1])}</button>`).join("");
+  }
+}
+document.querySelectorAll(".chips").forEach(c => c.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  sel[c.dataset.k] = +b.dataset.i; chips(); summary();
+}));
+function renderLangs(){
+  document.getElementById("lg").innerHTML = LANGS.map((l, i) => `<article class="lc"><div class="lc-top"><span class="code">${l[0]}</span><h3>${t(l[1], l[2])}</h3></div><p>${t(l[3], l[4])}</p><div class="lv" title="CEFR">${Array.from({length:6}, (_, j) => `<i class="${j < l[5] ? "on" : ""}"></i>`).join("")}</div><button type="button" data-l="${i}">${t("Book this language","احجز اللغة دي")} <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>`).join("");
+}
+document.getElementById("lg").addEventListener("click", e => {
+  const b = e.target.closest("button[data-l]"); if (!b) return;
+  sel.lng = +b.dataset.l; chips(); summary(); document.getElementById("book").scrollIntoView();
+});
+function summary(){
+  const v = k => t(OPTS[k][sel[k]][0], OPTS[k][sel[k]][1]);
+  const name = document.getElementById("name").value.trim();
+  const goal = document.getElementById("goal").value.trim();
+  const rows = [[t("Language","اللغة"), v("lng")],[t("Level","المستوى"), v("lvl")],[t("Course","الكورس"), v("crs")],[t("Where","المكان"), v("loc")],[t("Times","المواعيد"), v("time")]];
+  if (name) rows.push([t("Name","الاسم"), name]);
+  document.getElementById("sum").innerHTML = rows.map(r => `<div><dt>${r[0]}</dt><dd>${r[1].replace(/</g,"&lt;")}</dd></div>`).join("");
+  const msg = t(
+    `Hello The Language HUB, I'd like to book: ${v("lng")}, ${v("crs")}.\nLevel: ${v("lvl")}\nWhere: ${v("loc")}\nTimes: ${v("time")}` + (goal ? `\nGoal: ${goal}` : "") + (name ? `\nName: ${name}` : ""),
+    `أهلًا The Language HUB، عايز أحجز: ${v("lng")}، ${v("crs")}.\nالمستوى: ${v("lvl")}\nالمكان: ${v("loc")}\nالمواعيد: ${v("time")}` + (goal ? `\nالهدف: ${goal}` : "") + (name ? `\nالاسم: ${name}` : "")
+  );
+  document.getElementById("wa").href = "https://wa.me/201099062050?text=" + encodeURIComponent(msg);
+}
+["name","goal"].forEach(id => document.getElementById(id).addEventListener("input", summary));
+const GROUPS = [["German","الألماني","A1",["Sat 13 Dec","السبت 13 ديسمبر"],["Maadi","المعادي"],10,12],["English","الإنجليزي","Conv. B1",["Sun 14 Dec","الأحد 14 ديسمبر"],["Online","أونلاين"],8,10],["French","الفرنساوي","A2",["Mon 15 Dec","الاتنين 15 ديسمبر"],["Downtown","وسط البلد"],6,10],["Turkish","التركي","A1",["Tue 16 Dec","التلات 16 ديسمبر"],["Maadi","المعادي"],10,10],["Italian","الإيطالي","A1",["Thu 18 Dec","الخميس 18 ديسمبر"],["Online","أونلاين"],4,8]];
+const LEADS = [["Mariam H.","مريم ح.","German A1 · Maadi","ألماني A1 · المعادي","Placement test","اختبار مستوى"],["Youssef A.","يوسف ع.","English conversation · Online","محادثة إنجليزي · أونلاين","Evenings","بالليل"],["Nour S.","نور س.","French · Downtown","فرنساوي · وسط البلد","Weekends","الويك إند"],["Karim M.","كريم م.","Turkish · Maadi","تركي · المعادي","Group full: waitlist","المجموعة كاملة: قايمة انتظار"]];
+const MIX = [["English","الإنجليزي",42],["German","الألماني",27],["French","الفرنساوي",14],["Turkish","التركي",9],["Italian","الإيطالي",5],["Spanish","الإسباني",3]];
+function renderDash(){
+  document.getElementById("groups").innerHTML = GROUPS.map(g => `<tr><td><b>${t(g[0], g[1])}</b> <span class="pill" dir="ltr">${g[2]}</span></td><td>${t(g[3][0], g[3][1])}</td><td>${t(g[4][0], g[4][1])}</td><td><div class="seats"><span class="num">${g[5]}/${g[6]}</span><span class="bar"><i class="${g[5] >= g[6] ? "full" : ""}" style="width:${g[5] / g[6] * 100}%"></i></span></div></td></tr>`).join("");
+  document.getElementById("leads").innerHTML = LEADS.map(l => `<div class="lead-i"><span class="av">${t(l[0], l[1])[0]}</span><div><b>${t(l[0], l[1])}</b><small>${t(l[2], l[3])} · ${t(l[4], l[5])}</small></div><button type="button">${t("Confirm on WhatsApp","أكّد على واتساب")}</button></div>`).join("");
+  document.getElementById("mix").innerHTML = MIX.map(m => `<div><span>${t(m[0], m[1])}</span><span class="bar"><i style="width:${m[2] / 42 * 100}%"></i></span><b>${m[2]}%</b></div>`).join("");
+}
+const toastEl = document.getElementById("toast"); let tt;
+function toast(m){ toastEl.textContent = m; toastEl.classList.add("on"); clearTimeout(tt); tt = setTimeout(() => toastEl.classList.remove("on"), 2800); }
+document.getElementById("leads").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b || b.disabled) return;
+  b.disabled = true; b.textContent = t("Sent ✓","اتبعت ✓");
+  toast(t("In the real system, the student gets the group, time and price on WhatsApp and their seat is held.","في النسخة الحقيقية، الطالب بيوصله المجموعة والميعاد والسعر على واتساب ومكانه بيتحجز."));
+});
+document.querySelectorAll(".seg button").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll(".seg button").forEach(x => x.setAttribute("aria-selected", x === b));
+  document.getElementById("site").hidden = b.dataset.view !== "site";
+  document.getElementById("dash").hidden = b.dataset.view !== "dash";
+  window.scrollTo({top:0});
+}));
+document.getElementById("lang").addEventListener("click", () => {
+  const en = L() !== "en";
+  html.lang = en ? "en" : "ar"; html.dir = en ? "ltr" : "rtl";
+  refresh();
+});
+function refresh(){
+  document.title = L() === "en" ? "The Language HUB · Foreign-language academy, CEFR standards" : "The Language HUB · أكاديمية اللغات الأجنبية بمعايير CEFR";
+  document.getElementById("lang").textContent = L() === "en" ? "ع" : "EN";
+  document.getElementById("name").placeholder = t("Your name","اسمك");
+  document.getElementById("goal").placeholder = t("Work, travel, study…","شغل، سفر، دراسة…");
+  document.getElementById("today").textContent = new Date().toLocaleDateString(L() === "en" ? "en-GB" : "ar-EG-u-nu-latn", {weekday:"long", day:"numeric", month:"long"});
+  renderLangs(); chips(); summary(); renderDash();
+}
+const qs = new URLSearchParams(location.search);
+if (qs.get("lang") === "en") { html.lang = "en"; html.dir = "ltr"; }
+if (qs.get("view") === "dash") document.querySelector('.seg [data-view="dash"]').click();
+refresh();
+</script>
+</body>
+</html>
