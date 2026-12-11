@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INTOKU · Ladies-only movement studio · New Cairo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Yellowtail&family=Figtree:wght@400;500;600;700&family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#2B1023;--ink-2:#5C4153;--ink-3:#8C7385;--paper:#FFF8FA;--card:#fff;--line:rgba(43,16,35,.1);
+  --pink:#E2307F;--pink-ink:#B81962;--pink-soft:#FDE3EE;--pink-2:#F9C6DC;--plum:#3D1533;--ok:#1E7A55;--ok-soft:#E1F3EA;--warn:#A8590A;--warn-soft:#FDF0DE;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Figtree",system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+html[lang=ar] body{font-family:"Readex Pro",system-ui,sans-serif;line-height:1.8}
+html[lang=ar] .en,html[lang=en] .ar{display:none!important}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--pink);outline-offset:3px;border-radius:8px}
+.num{font-variant-numeric:tabular-nums}
+svg.i{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{max-width:1160px;margin:auto;padding-inline:24px}
+.d{font-family:"Fraunces",serif;font-weight:700;letter-spacing:-.02em}
+html[lang=ar] .d{font-family:"Readex Pro",sans-serif;font-weight:700;letter-spacing:0}
+.note{background:var(--plum);color:#F6D9E7;font-size:13px;text-align:center;padding:8px 16px}
+header{position:sticky;top:0;z-index:20;background:rgba(255,248,250,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{height:70px;display:flex;align-items:center;gap:22px}
+.logo{display:flex;align-items:center;gap:10px}
+.badge{width:44px;height:44px;border-radius:50%;background:var(--pink);color:#fff;display:grid;place-items:center;font-family:"Yellowtail",cursive;font-size:15px;transform:rotate(-8deg)}
+.logo b{font-family:"Yellowtail",cursive;font-weight:400;font-size:28px;color:var(--pink-ink);line-height:1}
+.logo small{display:block;font-size:12px;color:var(--ink-3);line-height:1.2}
+.links{display:flex;gap:24px;font-size:15px;color:var(--ink-2)}
+.links a:hover{color:var(--ink)}
+.tools{margin-inline-start:auto;display:flex;gap:10px;align-items:center}
+.seg{display:flex;gap:4px;padding:4px;background:var(--pink-soft);border-radius:999px}
+.seg button{height:36px;padding-inline:16px;border:0;border-radius:999px;background:transparent;color:var(--ink-2);font-size:14px;cursor:pointer;white-space:nowrap}
+.seg button[aria-selected=true]{background:var(--plum);color:#fff}
+.lang{height:44px;min-width:44px;padding-inline:12px;border:1px solid var(--line);border-radius:999px;background:#fff;font-weight:600;font-size:14px;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding-inline:24px;border-radius:999px;border:0;font-size:15.5px;font-weight:600;cursor:pointer;transition:background-color .15s var(--ease),transform .12s var(--ease)}
+.btn:active{transform:scale(.98)}
+.btn-pink{background:var(--pink);color:#fff}.btn-pink:hover{background:var(--pink-ink)}
+.btn-line{box-shadow:inset 0 0 0 1.5px var(--ink);background:transparent}.btn-line:hover{background:var(--pink-soft)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.view[hidden]{display:none}
+.hero-in>*,.book>*,.pgrid>*,.visit>*{min-width:0}
+
+/* hero */
+.hero{padding-block:60px 72px;overflow:hidden}
+.hero-in{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.kick{display:inline-flex;gap:8px;align-items:center;font-size:13.5px;font-weight:600;color:var(--pink-ink);background:var(--pink-soft);padding:6px 14px;border-radius:999px}
+.hero h1{font-size:clamp(46px,6.6vw,92px);line-height:.98;margin:22px 0}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--pink)}
+html[lang=ar] .hero h1{font-size:clamp(40px,5.4vw,72px);line-height:1.25}
+html[lang=ar] .hero h1 em{font-style:normal}
+.lede{font-size:19px;color:var(--ink-2);max-width:31rem;margin-bottom:28px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:flex;gap:28px;margin-top:34px;flex-wrap:wrap;color:var(--ink-2);font-size:14.5px}
+.facts div{display:flex;gap:8px;align-items:center}
+.stage{position:relative;aspect-ratio:4/4.6;border-radius:28px;background:var(--pink);overflow:hidden}
+.stage .silk{position:absolute;top:-10%;width:14%;height:78%;border-radius:0 0 60px 60px;background:linear-gradient(180deg,#F7A9CB,#FBD3E5)}
+.stage .silk.a{inset-inline-start:22%;transform:rotate(4deg)}
+.stage .silk.b{inset-inline-start:44%;height:64%;background:linear-gradient(180deg,#fff,#FCE1EC)}
+.stage .silk.c{inset-inline-start:66%;transform:rotate(-5deg);height:72%}
+.stage .floor{position:absolute;inset-inline:0;bottom:0;height:24%;background:var(--plum)}
+.stage .mat{position:absolute;bottom:16%;height:12px;border-radius:6px;background:#FF8FC0;width:30%}
+.stage .mat.a{inset-inline-start:8%}.stage .mat.b{inset-inline-start:40%;background:#fff}.stage .mat.c{inset-inline-start:72%;width:22%}
+.stage .script{position:absolute;inset-inline-start:24px;bottom:28px;font-family:"Yellowtail",cursive;font-size:clamp(40px,5vw,64px);color:#fff;transform:rotate(-6deg);line-height:1}
+.stage .live{position:absolute;top:20px;inset-inline-end:20px;background:#fff;border-radius:18px;padding:14px 16px;min-width:200px;box-shadow:0 18px 40px rgba(43,16,35,.22)}
+.live small{display:block;color:var(--ink-3);font-size:12.5px}
+.live b{display:block;font-size:16px}
+.bar{height:6px;border-radius:3px;background:var(--pink-soft);margin-top:8px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--pink);border-radius:3px}
+
+/* sections */
+.s{padding-block:76px}
+.s h2{font-size:clamp(34px,4.2vw,54px);line-height:1.05;margin-bottom:14px}
+html[lang=ar] .s h2{line-height:1.35}
+.sub{color:var(--ink-2);font-size:17.5px;max-width:38rem}
+.lbl{font-size:13px;font-weight:700;color:var(--pink-ink);text-transform:uppercase;letter-spacing:.08em;margin-bottom:12px}
+html[lang=ar] .lbl{text-transform:none;letter-spacing:0;font-size:14px}
+.disc{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
+.dc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;min-height:178px;display:flex;flex-direction:column}
+.dc .ic{width:44px;height:44px;border-radius:14px;background:var(--pink-soft);color:var(--pink-ink);display:grid;place-items:center;margin-bottom:auto}
+.dc h3{font-size:19px;margin-top:22px;line-height:1.25}
+.dc p{color:var(--ink-3);font-size:14.5px;line-height:1.5}
+.dc.hot{background:var(--plum);color:#fff;border-color:var(--plum)}
+.dc.hot p{color:#E8C6D8}.dc.hot .ic{background:var(--pink);color:#fff}
+
+/* booking */
+.book{background:var(--plum);color:#fff;border-radius:32px;padding:48px;display:grid;grid-template-columns:1.25fr .75fr;gap:40px}
+.book h2{color:#fff}.book .sub{color:#E8C6D8}
+.days{display:flex;gap:8px;margin:28px 0 18px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.day{flex:none;width:64px;height:72px;border-radius:16px;border:1px solid rgba(255,255,255,.18);background:transparent;color:#fff;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.2}
+.day small{font-size:12px;color:#E8C6D8}.day b{font-size:20px}
+.day[aria-pressed=true]{background:var(--pink);border-color:var(--pink)}
+.day[aria-pressed=true] small{color:#fff}
+.slots{display:grid;gap:10px}
+.slot{display:grid;grid-template-columns:78px 1fr auto;gap:14px;align-items:center;padding:14px 16px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);cursor:pointer;text-align:start;color:#fff;width:100%}
+.slot:hover{background:rgba(255,255,255,.1)}
+.slot[aria-pressed=true]{background:#fff;color:var(--ink);border-color:#fff}
+.slot .t{font-weight:700;font-size:16px;white-space:nowrap}
+.slot .n{font-weight:600}
+.slot .m{font-size:13px;opacity:.75}
+.slot .sp{font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.12);white-space:nowrap}
+.slot[aria-pressed=true] .sp{background:var(--pink-soft);color:var(--pink-ink)}
+.slot .sp.low{background:#FF8FC0;color:var(--plum)}
+.side{background:#fff;color:var(--ink);border-radius:24px;padding:26px;align-self:start;position:sticky;top:96px}
+.side h3{font-size:19px;margin-bottom:14px}
+.opt{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}
+.chip{height:40px;padding-inline:14px;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:14px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--pink-soft);border-color:var(--pink);color:var(--pink-ink);font-weight:600}
+.side label{display:block;font-size:13px;color:var(--ink-3);margin-bottom:6px}
+.side input{width:100%;height:48px;border:1px solid var(--line);border-radius:12px;padding-inline:14px;font:inherit;font-size:15px;margin-bottom:16px;background:var(--paper)}
+.sum{border-top:1px dashed var(--line);padding-top:14px;margin-bottom:16px;font-size:14.5px;color:var(--ink-2);min-height:72px}
+.sum b{color:var(--ink)}
+.side .btn{width:100%}
+.hint{font-size:12.5px;color:var(--ink-3);margin-top:10px;text-align:center}
+
+/* how + visit */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+.st{border-top:2px solid var(--ink);padding-top:18px}
+.st>span{font-family:"Fraunces",serif;font-style:italic;color:var(--pink);font-size:28px}
+.st h3{font-size:19px;margin:6px 0}
+.st p{color:var(--ink-2);font-size:15px}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:36px}
+.vc{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px}
+.vc h3{font-size:20px;margin-bottom:10px}
+.vc p{color:var(--ink-2)}
+.row{display:flex;gap:10px;align-items:flex-start;margin-top:12px;color:var(--ink-2)}
+footer{background:var(--plum);color:#E8C6D8;padding-block:40px;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer b{font-family:"Yellowtail",cursive;font-weight:400;font-size:30px;color:#fff}
+
+/* panel */
+.panel{padding-block:40px 80px}
+.ph{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:24px}
+.ph h2{font-size:clamp(30px,3.6vw,44px);line-height:1.1}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:20px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.kpi small{color:var(--ink-3);font-size:13px}
+.kpi b{display:block;font-size:30px;font-family:"Fraunces",serif;line-height:1.2}
+html[lang=ar] .kpi b{font-family:"Figtree",sans-serif}
+.kpi span{font-size:13px;color:var(--ok)}
+.pgrid{display:grid;grid-template-columns:1.3fr .7fr;gap:20px}
+.box{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px}
+.box h3{font-size:17px;margin-bottom:14px;display:flex;justify-content:space-between;gap:10px}
+.box h3 small{font-weight:500;color:var(--ink-3);font-size:13px}
+.cls{display:grid;grid-template-columns:64px 1fr 120px;gap:14px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.cls:first-of-type{border-top:0}
+.cls .t{font-weight:700;white-space:nowrap}
+.cls .m{font-size:13px;color:var(--ink-3)}
+.cap{font-size:13px;color:var(--ink-2);text-align:end}
+.req{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+.req:first-of-type{border-top:0}
+.av{width:36px;height:36px;border-radius:50%;background:var(--pink-soft);color:var(--pink-ink);display:grid;place-items:center;font-weight:700;font-size:14px;flex:none}
+.req p{font-size:14px;color:var(--ink-2);line-height:1.45}
+.req b{color:var(--ink);font-size:14.5px}
+.pill{display:inline-block;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin-top:4px}
+.pill.ok{background:var(--ok-soft);color:var(--ok)}.pill.w{background:var(--warn-soft);color:var(--warn)}.pill.p{background:var(--pink-soft);color:var(--pink-ink)}
+.pk{display:flex;justify-content:space-between;gap:10px;padding:11px 0;border-top:1px solid var(--line);font-size:14.5px}
+.pk:first-of-type{border-top:0}
+.pk span{color:var(--ink-3);font-size:13px}
+
+@media (max-width:980px){
+  .links{display:none}
+  .hero-in,.book,.pgrid{grid-template-columns:1fr}
+  .disc{grid-template-columns:repeat(2,1fr)}
+  .kpis{grid-template-columns:repeat(2,1fr)}
+  .side{position:static}
+}
+@media (max-width:620px){
+  .wrap{padding-inline:16px}
+  .nav{gap:10px;height:64px}
+  .logo small,.badge{display:none}
+  .seg button{padding-inline:11px;font-size:13px}
+  .hero{padding-block:36px 48px}
+  .lede{font-size:17px}
+  .stage{aspect-ratio:4/4.2}
+  .stage .live{min-width:0;inset-inline-start:20px}
+  .s{padding-block:54px}
+  .disc{grid-template-columns:1fr 1fr;gap:10px}
+  .dc{padding:16px;min-height:150px}.dc h3{font-size:17px}.dc p{font-size:13.5px}
+  .book{padding:24px 16px;border-radius:24px}
+  .slot{grid-template-columns:76px 1fr;gap:10px}
+  .slot .sp{grid-column:2;justify-self:start}
+  .steps,.visit{grid-template-columns:1fr}
+  .cls{grid-template-columns:76px 1fr}
+  .cls .cap{grid-column:2;text-align:start}
+}
+</style>
+</head>
+<body>
+<div class="note"><span class="en">A concept by O2S Labs for INTOKU Studio. Class times, spots, members and figures are illustrative.</span><span class="ar">تصوّر مقترح من O2S Labs لاستوديو INTOKU. المواعيد والأماكن والأسماء والأرقام توضيحية.</span></div>
+<header>
+ <div class="wrap nav">
+  <a class="logo" href="#top"><span class="badge">intoku</span><span><b>Intoku</b><small><span class="en">Ladies only · New Cairo</span><span class="ar">للسيدات فقط · التجمع</span></small></span></a>
+  <nav class="links"><a href="#classes"><span class="en">Classes</span><span class="ar">الكلاسات</span></a><a href="#book"><span class="en">Schedule</span><span class="ar">الجدول</span></a><a href="#visit"><span class="en">Visit</span><span class="ar">المكان</span></a></nav>
+  <div class="tools">
+   <div class="seg" role="tablist"><button role="tab" data-view="site" aria-selected="true"><span class="en">Website</span><span class="ar">الموقع</span></button><button role="tab" data-view="dash" aria-selected="false"><span class="en">Studio panel</span><span class="ar">لوحة الاستوديو</span></button></div>
+   <button class="lang" id="lang" type="button" aria-label="Switch language">ع</button>
+  </div>
+ </div>
+</header>
+
+<main id="site" class="view">
+ <section class="hero" id="top">
+  <div class="wrap hero-in">
+   <div>
+    <span class="kick"><span class="en">Good done in secret</span><span class="ar">Good done in secret</span></span>
+    <h1 class="d"><span class="en">Stretch, fly, <em>move</em> together.</span><span class="ar">اتمطّي، اطيري، <em>اتحرّكي</em> معانا.</span></h1>
+    <p class="lede"><span class="en">A ladies-only studio in New Cairo for stretching, barre, pilates, aerial, jumping, dance and yoga. Pick a class, pick a spot, and you're on the list.</span><span class="ar">استوديو للسيدات فقط في التجمع: ستريتشينج، بار، بيلاتس، إيريال، جامبينج، رقص ويوجا. اختاري الكلاس والميعاد، ومكانك محجوز.</span></p>
+    <div class="actions"><a class="btn btn-pink" href="#book"><span class="en">See this week's classes</span><span class="ar">شوفي كلاسات الأسبوع</span></a><a class="btn btn-line" href="https://wa.me/201009097110" target="_blank" rel="noopener"><span class="en">WhatsApp us</span><span class="ar">كلّمينا واتساب</span></a></div>
+    <div class="facts">
+     <div><svg class="i" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span class="en">Hayat Heights Club House</span><span class="ar">كلوب هاوس حياة هايتس</span></div>
+     <div><svg class="i" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c.5-3.5 3-5.5 6-5.5s5.5 2 6 5.5M15 15c2.8 0 5 1.6 5.5 5"/></svg><span class="en">Group &amp; private</span><span class="ar">جروب وبرايفت</span></div>
+    </div>
+   </div>
+   <div class="stage" aria-hidden="true">
+    <i class="silk a"></i><i class="silk b"></i><i class="silk c"></i><i class="floor"></i><i class="mat a"></i><i class="mat b"></i><i class="mat c"></i>
+    <div class="script">intoku</div>
+    <div class="live"><small><span class="en">Next up · today</span><span class="ar">الكلاس الجاي · النهارده</span></small><b><span class="en">Aerial · 6:00 pm</span><span class="ar">إيريال · 6:00 م</span></b><div class="bar"><i style="width:75%"></i></div><small class="num"><span class="en">2 spots left</span><span class="ar">باقي مكانين</span></small></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="s" id="classes" style="padding-top:20px">
+  <div class="wrap">
+   <p class="lbl"><span class="en">Seven ways to move</span><span class="ar">سبع طرق للحركة</span></p>
+   <h2 class="d"><span class="en">Find the class that feels like you.</span><span class="ar">لاقي الكلاس اللي يشبهك.</span></h2>
+   <p class="sub"><span class="en">Every class page would carry the studio's own photos, level and what to bring.</span><span class="ar">كل كلاس هيبقى ليه صوره من الاستوديو، المستوى، وتجيبي معاكي إيه.</span></p>
+   <div class="disc" id="disc"></div>
+  </div>
+ </section>
+
+ <section class="s" id="book" style="padding-top:10px">
+  <div class="wrap">
+   <div class="book">
+    <div>
+     <p class="lbl" style="color:#FF8FC0"><span class="en">Weekly schedule</span><span class="ar">جدول الأسبوع</span></p>
+     <h2 class="d"><span class="en">Book your spot in two taps.</span><span class="ar">احجزي مكانك في خطوتين.</span></h2>
+     <p class="sub"><span class="en">No more digging through story highlights. The schedule lives here, spots update as they fill, and your booking lands straight in the studio's WhatsApp.</span><span class="ar">مش محتاجة تدوري في الهايلايتس. الجدول هنا، الأماكن بتتحدّث أول بأول، وحجزك بيوصل على واتساب الاستوديو على طول.</span></p>
+     <div class="days" id="days"></div>
+     <div class="slots" id="slots"></div>
+    </div>
+    <aside class="side">
+     <h3><span class="en">Your booking</span><span class="ar">حجزك</span></h3>
+     <div class="opt" id="kind">
+      <button type="button" class="chip" aria-pressed="true" data-k="group"><span class="en">Group class</span><span class="ar">كلاس جروب</span></button>
+      <button type="button" class="chip" aria-pressed="false" data-k="private"><span class="en">Private session</span><span class="ar">سيشن برايفت</span></button>
+     </div>
+     <div class="opt" id="who">
+      <button type="button" class="chip" aria-pressed="true" data-w="new"><span class="en">First time</span><span class="ar">أول مرة</span></button>
+      <button type="button" class="chip" aria-pressed="false" data-w="member"><span class="en">I have a package</span><span class="ar">معايا باكدج</span></button>
+     </div>
+     <label for="nm"><span class="en">Your name</span><span class="ar">اسمك</span></label>
+     <input id="nm" autocomplete="given-name">
+     <div class="sum" id="sum"></div>
+     <button class="btn btn-pink" id="go" type="button" disabled><svg class="i" viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/></svg><span class="en">Send booking on WhatsApp</span><span class="ar">ابعتي الحجز على واتساب</span></button>
+     <p class="hint"><span class="en">Opens WhatsApp to 010 0909 7110 with your booking filled in.</span><span class="ar">بيفتح واتساب على 010 0909 7110 والحجز مكتوب.</span></p>
+    </aside>
+   </div>
+  </div>
+ </section>
+
+ <section class="s" style="padding-top:10px">
+  <div class="wrap">
+   <p class="lbl"><span class="en">How it works</span><span class="ar">إزاي</span></p>
+   <h2 class="d"><span class="en">From scrolling to stretching.</span><span class="ar">من السكرول للستريتش.</span></h2>
+   <div class="steps">
+    <div class="st"><span>01</span><h3><span class="en">Pick a class</span><span class="ar">اختاري الكلاس</span></h3><p><span class="en">See the whole week with live spots, filter by day.</span><span class="ar">الأسبوع كله قدامك والأماكن المتاحة.</span></p></div>
+    <div class="st"><span>02</span><h3><span class="en">Send it</span><span class="ar">ابعتي</span></h3><p><span class="en">Your name, class and time go to the studio's WhatsApp in one message.</span><span class="ar">اسمك والكلاس والميعاد في رسالة واحدة على واتساب.</span></p></div>
+    <div class="st"><span>03</span><h3><span class="en">Get a reminder</span><span class="ar">يوصلك تذكير</span></h3><p><span class="en">The studio confirms, and you get a reminder before class.</span><span class="ar">الاستوديو يأكّد، ويوصلك تذكير قبل الكلاس.</span></p></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="s" id="visit" style="padding-top:10px">
+  <div class="wrap">
+   <h2 class="d"><span class="en">Come say hi.</span><span class="ar">تعالي زورينا.</span></h2>
+   <div class="visit">
+    <div class="vc"><h3><span class="en">The studio</span><span class="ar">الاستوديو</span></h3><p><span class="en">Ladies only. Group classes and private sessions, plus special events like choreography nights and women's health talks.</span><span class="ar">للسيدات فقط. كلاسات جروب وسيشنز برايفت، وإيفنتات زي كوريوجرافي وتوعية بصحة المرأة.</span></p>
+     <div class="row"><svg class="i" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span><span class="en">Hayat Heights Club House, North Teseen St, New Cairo</span><span class="ar">كلوب هاوس حياة هايتس، شارع التسعين الشمالي، التجمع</span></span></div>
+     <div class="row"><svg class="i" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span class="num" dir="ltr">010 0909 7110</span></div>
+    </div>
+    <div class="vc"><h3><span class="en">Before your first class</span><span class="ar">قبل أول كلاس</span></h3><p><span class="en">Comfortable clothes, grip socks for barre and pilates, a water bottle. Tell us about any injury when you book and the instructor will adapt.</span><span class="ar">لبس مريح، شراب جريب للبار والبيلاتس، وزجاجة مية. قوليلنا لو فيه إصابة وإنتي بتحجزي والمدرّبة هتظبط التمارين.</span></p>
+     <div class="row"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8"/></svg><a href="https://www.instagram.com/intoku_studio/" target="_blank" rel="noopener">@intoku_studio</a></div>
+    </div>
+   </div>
+  </div>
+ </section>
+</main>
+
+<main id="dash" class="view" hidden>
+ <section class="panel">
+  <div class="wrap">
+   <div class="ph"><div><p class="lbl"><span class="en">Studio panel · today</span><span class="ar">لوحة الاستوديو · النهارده</span></p><h2 class="d"><span class="en">Who's coming, what's full.</span><span class="ar">مين جاية، وإيه اللي اتملى.</span></h2></div><p class="sub" style="max-width:26rem"><span class="en">Only the team sees this. Every WhatsApp booking lands here as a spot in a class.</span><span class="ar">الفريق بس يشوف دي. كل حجز واتساب بيتسجّل هنا كمكان في كلاس.</span></p></div>
+   <div class="kpis">
+    <div class="kpi"><small><span class="en">Booked today</span><span class="ar">حجوزات النهارده</span></small><b class="num">23</b><span><span class="en">of 40 spots</span><span class="ar">من 40 مكان</span></span></div>
+    <div class="kpi"><small><span class="en">New this week</span><span class="ar">جداد الأسبوع ده</span></small><b class="num">9</b><span><span class="en">first-timers</span><span class="ar">أول مرة</span></span></div>
+    <div class="kpi"><small><span class="en">Active packages</span><span class="ar">باكدجات شغّالة</span></small><b class="num">132</b><span><span class="en">members</span><span class="ar">عضوة</span></span></div>
+    <div class="kpi"><small><span class="en">Waitlist</span><span class="ar">قائمة الانتظار</span></small><b class="num">7</b><span><span class="en">across 2 classes</span><span class="ar">على كلاسين</span></span></div>
+   </div>
+   <div class="pgrid">
+    <div class="box"><h3><span><span class="en">Today's classes</span><span class="ar">كلاسات النهارده</span></span><small><span class="en">spots filled</span><span class="ar">الأماكن</span></small></h3><div id="today"></div></div>
+    <div>
+     <div class="box" style="margin-bottom:20px"><h3><span><span class="en">New WhatsApp bookings</span><span class="ar">حجوزات واتساب جديدة</span></span></h3>
+      <div class="req"><span class="av">N</span><div><b>Nour</b><p><span class="en">Jumping · Thu 7:00 pm · first time</span><span class="ar">جامبينج · الخميس 7 م · أول مرة</span></p><span class="pill w"><span class="en">Confirm</span><span class="ar">محتاجة تأكيد</span></span></div></div>
+      <div class="req"><span class="av">L</span><div><b>Laila</b><p><span class="en">Private aerial · Sat 11:00 am</span><span class="ar">إيريال برايفت · السبت 11 ص</span></p><span class="pill p"><span class="en">Private</span><span class="ar">برايفت</span></span></div></div>
+      <div class="req"><span class="av">M</span><div><b>Mariam</b><p><span class="en">Barre · today 10:00 am · package</span><span class="ar">بار · النهارده 10 ص · باكدج</span></p><span class="pill ok"><span class="en">Confirmed</span><span class="ar">متأكد</span></span></div></div>
+     </div>
+     <div class="box"><h3><span><span class="en">Packages ending this week</span><span class="ar">باكدجات بتخلص الأسبوع ده</span></span></h3>
+      <div class="pk"><b>Salma</b><span><span class="en">1 class left</span><span class="ar">باقي كلاس</span></span></div>
+      <div class="pk"><b>Hana</b><span><span class="en">ends Sun</span><span class="ar">بتخلص الحد</span></span></div>
+      <div class="pk"><b>Yasmine</b><span><span class="en">2 classes left</span><span class="ar">باقي كلاسين</span></span></div>
+     </div>
+    </div>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer><div class="wrap"><div><b>Intoku</b><p><span class="en">Strong &amp; supportive community through movement.</span><span class="ar">مجتمع قوي وداعم من خلال الحركة.</span></p></div><p><span class="en">Concept website by O2S Labs · otwoslabs.com</span><span class="ar">تصوّر موقع من O2S Labs · otwoslabs.com</span></p></div></footer>
+
+<script>
+const WA="201009097110";
+const ICON={
+ stretch:'<path d="M12 5a2 2 0 1 0 0-.1M5 20l4-6 3 2 3-2 4 6M9 14l-2-4 5-1 5 1-2 4"/>',
+ barre:'<path d="M3 8h18M6 8v12M18 8v12M10 20l2-6 2 6M12 14v-3"/><circle cx="12" cy="5" r="1.6"/>',
+ pilates:'<path d="M3 18h18M6 18c1-4 4-6 8-6s5 2 6 6"/><circle cx="8" cy="9" r="1.8"/>',
+ aerial:'<path d="M8 2v9c0 3 2 5 4 5s4-2 4-5V2"/><circle cx="12" cy="20" r="1.8"/>',
+ jump:'<ellipse cx="12" cy="19" rx="8" ry="2"/><path d="M12 13v-4M9 11l3-2 3 2"/><circle cx="12" cy="5" r="1.8"/>',
+ dance:'<circle cx="13" cy="4" r="1.8"/><path d="M13 7l-2 6 3 3v5M11 13l-4 2M13 9l5-2M14 16l-4 5"/>',
+ yoga:'<circle cx="12" cy="5" r="1.8"/><path d="M12 8v6M5 11l7 1 7-1M8 20l4-6 4 6"/>'
+};
+const DISC=[
+ ["stretch","Stretching","ستريتشينج","Flexibility you can feel by week three.","مرونة تحسّيها من الأسبوع التالت."],
+ ["barre","Barre","بار","Ballet-inspired, small moves, big burn.","مستوحاة من الباليه، حركات صغيرة وحرق كبير."],
+ ["pilates","Pilates","بيلاتس","Core, posture and control.","كور وقوام وتحكّم."],
+ ["aerial","Aerial","إيريال","Silks and hammocks, beginners welcome.","حرير وهاموك، والمبتدئات أهلاً بيهم."],
+ ["jump","Jumping","جامبينج","Trampoline cardio that feels like play.","كارديو على الترامبولين كأنه لعب."],
+ ["dance","Dance","رقص","Choreography nights and grooves.","كوريوجرافي وليالي رقص."],
+ ["yoga","Yoga","يوجا","Slow down, breathe, reset.","هدّي وخدي نفسك."],
+ ["private","Private sessions","سيشنز برايفت","One-to-one or your own small group.","لوحدك أو مع صحابك."]
+];
+ICON.private='<circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c.5-3.5 3-5.5 6-5.5s5.5 2 6 5.5M15 15c2.8 0 5 1.6 5.5 5"/>';
+const DAYS_EN=["Sat","Sun","Mon","Tue","Wed","Thu","Fri"],DAYS_AR=["السبت","الحد","الاتنين","التلات","الأربع","الخميس","الجمعة"];
+// illustrative weekly timetable: [time24, discipline index, level, spots left, cap]
+const TT=[
+ [["10:00",1,"All levels",4,10],["12:00",3,"Beginner",2,6],["18:00",4,"All levels",5,12],["19:30",6,"Gentle",6,12]],
+ [["10:00",2,"Mat",3,10],["17:00",0,"All levels",7,12],["19:00",5,"Choreo",4,14]],
+ [["10:00",0,"All levels",6,12],["18:00",3,"Intermediate",1,6],["19:30",1,"All levels",5,10]],
+ [["11:00",6,"Morning flow",8,12],["18:00",4,"All levels",2,12],["19:30",2,"Mat",4,10]],
+ [["10:00",1,"All levels",3,10],["17:30",3,"Beginner",2,6],["19:00",0,"Deep stretch",6,12]],
+ [["11:00",2,"Mat",5,10],["18:00",5,"Choreo",6,14],["19:00",4,"All levels",3,12]],
+ [["11:00",6,"Weekend flow",9,12],["13:00",3,"Open aerial",4,6]]
+];
+const LV={"All levels":"كل المستويات","Beginner":"مبتدئ","Intermediate":"متوسط","Gentle":"هادي","Mat":"مات","Choreo":"كوريوجرافي","Deep stretch":"ستريتش عميق","Morning flow":"فلو الصبح","Weekend flow":"فلو الويكند","Open aerial":"إيريال مفتوح"};
+let L="en",day=0,pick=null,kind="group",who="new";
+const ar=()=>L==="ar";
+function fmt(t){let [h,m]=t.split(":").map(Number);const pm=h>=12;h=h%12||12;return ar()?`${h}:${String(m).padStart(2,"0")} ${pm?"م":"ص"}`:`${h}:${String(m).padStart(2,"0")} ${pm?"pm":"am"}`}
+function nextDates(){const out=[];const now=new Date();const dow=(now.getDay()+1)%7;/* Sat=0 */for(let i=0;i<7;i++){const d=new Date(now);d.setDate(now.getDate()+((i-dow+7)%7));out.push(d.getDate())}return out}
+function renderDisc(){document.getElementById("disc").innerHTML=DISC.map((d,i)=>`<div class="dc${i===3?" hot":""}"><span class="ic"><svg class="i" viewBox="0 0 24 24">${ICON[d[0]]}</svg></span><h3>${ar()?d[2]:d[1]}</h3><p>${ar()?d[4]:d[3]}</p></div>`).join("")}
+function renderDays(){const n=nextDates();document.getElementById("days").innerHTML=DAYS_EN.map((d,i)=>`<button type="button" class="day" aria-pressed="${i===day}" data-d="${i}"><small>${ar()?DAYS_AR[i]:d}</small><b class="num">${n[i]}</b></button>`).join("")}
+function renderSlots(){document.getElementById("slots").innerHTML=TT[day].map((s,i)=>{const D=DISC[s[1]];const low=s[3]<=2;return `<button type="button" class="slot" aria-pressed="${pick===i}" data-s="${i}"><span class="t num">${fmt(s[0])}</span><span><span class="n">${ar()?D[2]:D[1]}</span><span class="m" style="display:block">${ar()?LV[s[2]]:s[2]}</span></span><span class="sp${low?" low":""}">${ar()?(s[3]===1?"باقي مكان":s[3]===2?"باقي مكانين":`${s[3]} أماكن`):`${s[3]} spot${s[3]>1?"s":""} left`}</span></button>`}).join("")}
+function renderSum(){const el=document.getElementById("sum"),go=document.getElementById("go");if(pick===null){el.innerHTML=ar()?"اختاري يوم وكلاس من الجدول.":"Pick a day and a class from the schedule.";go.disabled=true;return}
+ const s=TT[day][pick],D=DISC[s[1]];el.innerHTML=ar()?`<b>${D[2]}</b> · ${DAYS_AR[day]} ${fmt(s[0])}<br>${kind==="group"?"كلاس جروب":"سيشن برايفت"} · ${who==="new"?"أول مرة":"معايا باكدج"}`:`<b>${D[1]}</b> · ${DAYS_EN[day]} ${fmt(s[0])}<br>${kind==="group"?"Group class":"Private session"} · ${who==="new"?"first time":"has a package"}`;go.disabled=false}
+function renderToday(){const rows=TT[0];document.getElementById("today").innerHTML=rows.map(s=>{const D=DISC[s[1]];const b=s[4]-s[3];return `<div class="cls"><span class="t num">${fmt(s[0])}</span><span><b>${ar()?D[2]:D[1]}</b><span class="m" style="display:block">${ar()?LV[s[2]]:s[2]}</span></span><span class="cap num">${b}/${s[4]}<div class="bar"><i style="width:${Math.round(b/s[4]*100)}%"></i></div></span></div>`}).join("")}
+function all(){renderDisc();renderDays();renderSlots();renderSum();renderToday()}
+document.getElementById("days").addEventListener("click",e=>{const b=e.target.closest(".day");if(!b)return;day=+b.dataset.d;pick=null;renderDays();renderSlots();renderSum()});
+document.getElementById("slots").addEventListener("click",e=>{const b=e.target.closest(".slot");if(!b)return;pick=+b.dataset.s;renderSlots();renderSum()});
+function chips(id,key,set){document.getElementById(id).addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;document.querySelectorAll(`#${id} .chip`).forEach(c=>c.setAttribute("aria-pressed",c===b));set(b.dataset[key]);renderSum()})}
+chips("kind","k",v=>kind=v);chips("who","w",v=>who=v);
+document.getElementById("go").addEventListener("click",()=>{if(pick===null)return;const s=TT[day][pick],D=DISC[s[1]],nm=document.getElementById("nm").value.trim();
+ const msg=ar()?`أهلاً INTOKU، عايزة أحجز ${kind==="group"?"مكان في":"سيشن برايفت"} ${D[2]} يوم ${DAYS_AR[day]} الساعة ${fmt(s[0])}.${who==="new"?" دي أول مرة ليا.":" معايا باكدج."}${nm?` الاسم: ${nm}`:""}`:`Hi INTOKU, I'd like to book ${kind==="group"?"a spot in":"a private"} ${D[1]} on ${DAYS_EN[day]} at ${fmt(s[0])}.${who==="new"?" It's my first time.":" I have a package."}${nm?` Name: ${nm}`:""}`;
+ window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`,"_blank","noopener")});
+document.getElementById("lang").addEventListener("click",()=>{L=ar()?"en":"ar";document.documentElement.lang=L;document.documentElement.dir=ar()?"rtl":"ltr";document.getElementById("lang").textContent=ar()?"EN":"ع";all()});
+document.querySelectorAll(".seg button").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".seg button").forEach(x=>x.setAttribute("aria-selected",x===b));const v=b.dataset.view;document.getElementById("site").hidden=v!=="site";document.getElementById("dash").hidden=v!=="dash";window.scrollTo(0,0)}));
+all();
+</script>
+</body>
+</html>
