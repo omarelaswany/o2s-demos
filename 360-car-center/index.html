@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>360 Car Center · صيانة وعناية بالسيارات · مدينة نصر</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;600&family=Almarai:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* 360 Car Center — the detailing bay: black walls, strip light, their blue + orange */
+:root{
+ --k0:#0c0e11;--k1:#14171c;--k2:#1b1f26;--k3:#252a33;--kl:rgba(255,255,255,.08);
+ --w1:#eef1f5;--w2:#a9b0bb;--w3:#7d8591;
+ --p0:#f3f4f6;--p1:#fff;--pl:#e1e4e8;--i1:#111418;--i2:#4a515c;--i3:#6b7280;
+ --blue:#2a7de1;--blue-ink:#1b5fb3;--or:#f2701e;--or-ink:#c4520c;--ok:#22a35a;--warn:#b7791f;
+ --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Almarai",system-ui,sans-serif;background:var(--k0);color:var(--w1);font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html[lang=en] body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+html[lang=ar] .en,html[lang=en] .ar{display:none!important}
+h1,h2,h3,.disp{font-family:"Alexandria",system-ui,sans-serif;font-weight:600;line-height:1.25}
+.num{font-variant-numeric:tabular-nums}
+a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-radius:6px}
+.note{background:#000;color:var(--w3);font-size:13px;text-align:center;padding:8px 16px}
+header{position:sticky;top:0;z-index:20;background:rgba(12,14,17,.96);border-bottom:1px solid var(--kl)}
+.bar{display:flex;align-items:center;gap:14px;height:66px}
+.brand{display:flex;align-items:baseline;gap:10px;text-decoration:none;margin-inline-end:auto;min-width:0}
+.mark{font-family:"Alexandria",sans-serif;font-weight:600;font-size:26px;letter-spacing:-.02em;direction:ltr;line-height:1}
+.mark .b{color:var(--blue)}.mark .o{color:var(--or)}
+.brand small{font-size:13px;color:var(--w3);white-space:nowrap}
+.tabs{display:flex;gap:4px;border:1px solid var(--kl);border-radius:10px;padding:4px}
+.tabs button{border:0;background:none;padding:6px 12px;border-radius:7px;font-size:14px;color:var(--w2);cursor:pointer;white-space:nowrap;transition:background-color .15s var(--ease),color .15s var(--ease)}
+.tabs button[aria-selected=true]{background:var(--k3);color:var(--w1)}
+.lang{height:38px;min-width:44px;border:1px solid var(--kl);border-radius:8px;background:none;cursor:pointer;padding:0 10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:10px;border:0;font-weight:600;text-decoration:none;cursor:pointer;font-size:16px;transition:background-color .15s var(--ease),transform .12s var(--ease)}
+.btn:active{transform:scale(.98)}
+.btn.or{background:var(--or);color:#160a02}.btn.or:hover{background:#ff8236}
+.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,.22);color:var(--w1)}.btn.ghost:hover{background:rgba(255,255,255,.06)}
+/* hero */
+.hero{position:relative;min-height:min(86vh,760px);display:flex;align-items:flex-end;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(12,14,17,.96) 8%,rgba(12,14,17,.55) 45%,rgba(12,14,17,.15) 80%)}
+.hero .wrap{position:relative;z-index:1;padding-bottom:56px;width:100%}
+.hero h1{font-size:clamp(38px,6vw,68px);max-width:14ch}
+html[lang=en] .hero h1{letter-spacing:-.02em}
+.hero p{max-width:52ch;color:#d3d8df;margin-top:14px;font-size:18px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:34px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);color:var(--w2);font-size:15px}
+.facts span{display:inline-flex;align-items:center;gap:8px}
+/* sections */
+.s{padding:96px 0}
+.s h2{font-size:clamp(28px,3.6vw,40px)}
+.lead{color:var(--w2);max-width:58ch;margin-top:10px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2px;margin-top:44px;background:var(--kl);border:1px solid var(--kl);border-radius:16px;overflow:hidden}
+.side{background:var(--k1);display:flex;flex-direction:column}
+.side figure{aspect-ratio:16/9;overflow:hidden}
+.side figure img{width:100%;height:100%;object-fit:cover;display:block}
+.side .in{padding:28px 32px 32px;flex:1;display:flex;flex-direction:column}
+.side h3{font-size:24px;display:flex;align-items:center;gap:10px}
+.side h3 .dot{width:10px;height:10px;border-radius:50%}
+.side ul{list-style:none;margin-top:18px}
+.side li{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-top:1px solid var(--kl)}
+.side li span:last-child{color:var(--w3);font-size:14px;text-align:end}
+.side .go{margin-top:auto;padding-top:24px}
+.side .go button{background:none;border:0;color:var(--blue);cursor:pointer;font-weight:600;display:inline-flex;gap:6px;align-items:center;padding:6px 0}
+.side .go button:hover{color:#5aa0f0}
+.strip{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:12px;margin-top:12px}
+.strip img{width:100%;height:220px;object-fit:cover;border-radius:12px;display:block}
+.cap{font-size:13px;color:var(--w3);margin-top:8px}
+/* booking (light tool area) */
+.book{background:var(--p0);color:var(--i1)}
+.book .lead{color:var(--i2)}
+.bk{display:grid;grid-template-columns:1.35fr .9fr;gap:28px;margin-top:40px;align-items:start}
+.panel{background:var(--p1);border:1px solid var(--pl);border-radius:16px;padding:28px}
+.step{padding:4px 0 22px}
+.step+.step{border-top:1px solid var(--pl);padding-top:22px}
+.step h3{font-size:17px;display:flex;gap:10px;align-items:center;margin-bottom:12px}
+.step h3 b{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--i1);color:#fff;font-size:13px;font-family:"Alexandria",sans-serif}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--pl);background:#fff;border-radius:999px;padding:8px 16px;min-height:44px;cursor:pointer;font-size:15px;transition:border-color .15s var(--ease),background-color .15s var(--ease)}
+.chip:hover{border-color:#b9c0ca}
+.chip[aria-pressed=true]{background:var(--i1);border-color:var(--i1);color:#fff}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label.f{display:block;font-size:14px;color:var(--i2);margin-bottom:6px}
+input,select,textarea{width:100%;min-height:46px;border:1px solid var(--pl);border-radius:10px;background:#fff;padding:10px 12px;font-size:16px}
+textarea{min-height:76px;resize:vertical}
+.days{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.day{border:1px solid var(--pl);background:#fff;border-radius:10px;padding:8px 4px;text-align:center;cursor:pointer;min-height:58px;line-height:1.3}
+.day small{display:block;color:var(--i3);font-size:12px}
+.day[aria-pressed=true]{background:var(--i1);color:#fff;border-color:var(--i1)}.day[aria-pressed=true] small{color:#c9ced6}
+.sum{position:sticky;top:86px}
+.sum h3{font-size:19px}
+.sum dl{margin:16px 0 20px}
+.sum dl div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--pl);font-size:15px}
+.sum dt{color:var(--i3)}.sum dd{text-align:end;font-weight:600}
+.sum .btn{width:100%}
+.hint{font-size:13px;color:var(--i3);margin-top:10px}
+.err{color:#b42318;font-size:14px;margin-top:8px;min-height:20px}
+/* car file */
+.file{display:grid;grid-template-columns:1fr 1.25fr;gap:28px;margin-top:40px;align-items:center}
+.card{background:var(--k2);border:1px solid var(--kl);border-radius:16px;padding:24px}
+.card .top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.card .top b{font-family:"Alexandria",sans-serif;font-size:20px}
+.meter{height:8px;border-radius:99px;background:var(--k3);margin:18px 0 8px;overflow:hidden}
+.meter i{display:block;height:100%;width:72%;background:var(--or);border-radius:99px}
+.mrow{display:flex;justify-content:space-between;font-size:14px;color:var(--w2)}
+.hist{list-style:none;margin-top:18px}
+.hist li{display:grid;grid-template-columns:88px 1fr auto;gap:12px;padding:12px 0;border-top:1px solid var(--kl);font-size:15px}
+.hist li span:first-child,.hist li span:last-child{color:var(--w3)}
+.points{list-style:none}
+.points li{display:flex;gap:14px;padding:16px 0;border-top:1px solid var(--kl)}
+.points li:first-child{border-top:0}
+.points svg{color:var(--blue);margin-top:4px}
+.points b{display:block;font-family:"Alexandria",sans-serif;font-weight:600}
+.points span{color:var(--w2);font-size:15px}
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:36px}
+.visit img{width:100%;height:100%;min-height:280px;object-fit:cover;border-radius:16px;display:block}
+.vlist{list-style:none}
+.vlist li{display:flex;gap:14px;padding:16px 0;border-top:1px solid var(--kl)}
+.vlist li:first-child{border-top:0}
+.vlist a{text-decoration:none}.vlist a:hover{color:var(--blue)}
+.vlist small{display:block;color:var(--w3);font-size:13px}
+footer{border-top:1px solid var(--kl);padding:34px 0 44px;color:var(--w3);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+/* owner panel */
+#panel{display:none;padding:40px 0 80px}
+body.dash #site{display:none}body.dash #panel{display:block}
+.ph{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.ph h2{font-size:30px}.ph p{color:var(--w3);font-size:14px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:24px}
+.kpi{background:var(--k1);border:1px solid var(--kl);border-radius:14px;padding:18px}
+.kpi span{color:var(--w3);font-size:14px}.kpi b{display:block;font-family:"Alexandria",sans-serif;font-size:30px;margin-top:4px}
+.kpi small{color:var(--w2);font-size:13px}
+.grid2{display:grid;grid-template-columns:1.4fr 1fr;gap:12px;margin-top:12px}
+.box{background:var(--k1);border:1px solid var(--kl);border-radius:14px;padding:20px}
+.box h3{font-size:17px;margin-bottom:12px;display:flex;justify-content:space-between;gap:10px}
+.box h3 small{font-family:"Almarai",sans-serif;color:var(--w3);font-weight:400;font-size:13px}
+.bays{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.bay{border:1px solid var(--kl);border-radius:12px;padding:14px;background:var(--k2)}
+.bay b{display:block;font-family:"Alexandria",sans-serif}
+.bay .st{display:flex;align-items:center;gap:6px;font-size:13px;margin-top:6px;color:var(--w2)}
+.bay .st i{width:8px;height:8px;border-radius:50%}
+.bar2{height:6px;background:var(--k3);border-radius:99px;margin-top:12px;overflow:hidden}.bar2 i{display:block;height:100%;background:var(--blue)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+td,th{text-align:start;padding:11px 6px;border-top:1px solid var(--kl)}
+th{color:var(--w3);font-weight:400;font-size:13px;border-top:0}
+.tag{font-size:12px;border-radius:99px;padding:3px 10px;white-space:nowrap;display:inline-block}
+.tag.m{background:rgba(42,125,225,.16);color:#8ec0ff}.tag.d{background:rgba(242,112,30,.16);color:#ffb07c}
+.rem li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 0;border-top:1px solid var(--kl);list-style:none;font-size:15px}
+.rem li:first-child{border-top:0}
+.rem button{border:1px solid var(--kl);background:none;border-radius:8px;padding:6px 12px;cursor:pointer;font-size:13px;color:var(--w1);min-height:36px}
+.rem button.sent{color:var(--ok);border-color:rgba(34,163,90,.4)}
+.low{color:var(--warn)}
+@media (max-width:900px){
+ .split,.bk,.file,.visit,.grid2{grid-template-columns:1fr}
+ .kpis{grid-template-columns:1fr 1fr}
+ .strip{grid-template-columns:1fr 1fr}.strip figure:first-child{grid-column:1/-1}
+ .sum{position:static}
+}
+@media (max-width:560px){
+ .hero::after{background:linear-gradient(to top,rgba(12,14,17,.97) 30%,rgba(12,14,17,.7) 65%,rgba(12,14,17,.35))}
+ .wrap{padding:0 18px}
+ .brand small{display:none}
+ .s{padding:68px 0}
+ .hero{min-height:620px}
+ .hero p{font-size:16px}
+ .days{grid-template-columns:repeat(3,1fr)}
+ .row2{grid-template-columns:1fr}
+ .panel{padding:20px}
+ .side .in{padding:22px 20px 26px}
+ .bays{grid-template-columns:1fr}
+ .strip img{height:160px}
+ .hist li{grid-template-columns:72px 1fr;}.hist li span:last-child{grid-column:2}
+ .tabs button{padding:6px 9px;font-size:13px}
+ table .hm{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+html[dir=rtl] .go svg{transform:scaleX(-1)}
+</style>
+</head>
+<body>
+<div class="note"><span class="ar">تصوّر مقترح من O2S Labs لـ 360 Car Center. الصور من صفحات المركز، والمواعيد والأرقام في الحجز واللوحة توضيحية.</span><span class="en">A concept by O2S Labs for 360 Car Center. Photos are the centre's own; times and figures in booking and the panel are illustrative.</span></div>
+<header><div class="wrap bar">
+ <a class="brand" href="#top"><span class="mark"><span class="b">3</span><span class="o">6</span><span class="b">0</span></span><small><span class="ar">كار سنتر · مدينة نصر</span><span class="en">Car Center · Nasr City</span></small></a>
+ <div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-view="site"><span class="ar">الموقع</span><span class="en">Website</span></button><button role="tab" aria-selected="false" data-view="dash"><span class="ar">لوحة المركز</span><span class="en">Centre panel</span></button></div>
+ <button class="lang" id="lang" aria-label="Switch language">EN</button>
+</div></header>
+
+<main id="site">
+<section class="hero" id="top">
+ <img src="bay-blue.jpg" alt="" fetchpriority="high">
+ <div class="wrap">
+  <h1><span class="ar">عربيتك بتخرج من عندنا زي ما تستاهل</span><span class="en">Your car leaves the way it deserves to</span></h1>
+  <p><span class="ar">صيانة دورية وتغيير زيوت وتنظيف رشاشات، وتلميع ونانو وتنظيف داخلي — في مكان واحد ورا مسجد البخاري في الحي السابع. احجز ميعادك من هنا ونأكدلك على واتساب.</span><span class="en">Routine service, oil changes and injector cleaning, plus polishing, nano coating and interior cleaning — one place behind Al Bokhari mosque, 7th District. Pick a time here and we confirm on WhatsApp.</span></p>
+  <div class="cta"><a class="btn or" href="#book"><span class="ar">احجز ميعاد</span><span class="en">Book a slot</span></a><a class="btn ghost" href="https://wa.me/201004771577" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24"><path d="M4 20l1.4-4A8 8 0 1 1 8 18.6z"/></svg><span class="num" dir="ltr">010 0477 1577</span></a></div>
+  <div class="facts">
+   <span><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span class="ar">من 10 الصبح · الأحد إجازة</span><span class="en">From 10 AM · closed Sundays</span></span>
+   <span><svg class="i" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span class="ar">36 ش البخاري، الحي السابع، مدينة نصر</span><span class="en">36 Al Bokhari St, 7th District, Nasr City</span></span>
+  </div>
+ </div>
+</section>
+
+<section class="s" id="services"><div class="wrap">
+ <h2><span class="ar">نصّين في نفس المكان</span><span class="en">Two sides, one workshop</span></h2>
+ <p class="lead"><span class="ar">ناحية للميكانيكا والزيوت، وناحية للعناية بالشكل. اختار اللي محتاجه وكمّل للحجز.</span><span class="en">One side for mechanics and fluids, one for how the car looks. Choose what you need and carry on to booking.</span></p>
+ <div class="split">
+  <div class="side">
+   <figure><img src="engine.jpg" alt="" loading="lazy"></figure>
+   <div class="in">
+    <h3><i class="dot" style="background:var(--blue)"></i><span class="ar">الصيانة</span><span class="en">Maintenance</span></h3>
+    <ul>
+     <li><span class="ar">تغيير زيت الموتور والفلتر</span><span class="en">Engine oil &amp; filter</span><span class="ar">حسب نوع العربية</span><span class="en">to your car's spec</span></li>
+     <li><span class="ar">تغيير زيت الفتيس</span><span class="en">Gearbox oil change</span><span class="ar">أوتوماتيك ومانيوال</span><span class="en">auto &amp; manual</span></li>
+     <li><span class="ar">صيانة دورية</span><span class="en">Periodic service</span><span class="ar">فحص وسوائل وفلاتر</span><span class="en">checks, fluids, filters</span></li>
+     <li><span class="ar">تنظيف واختبار الرشاشات</span><span class="en">Injector cleaning &amp; test</span><span class="ar">على جهاز</span><span class="en">machine-tested</span></li>
+     <li><span class="ar">إضافات الوقود والزيت</span><span class="en">Fuel &amp; oil additives</span><span class="ar">من رف المركز</span><span class="en">from our shelf</span></li>
+    </ul>
+    <div class="go"><button data-pick="m"><span class="ar">احجز صيانة</span><span class="en">Book maintenance</span><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" class="fl"/></svg></button></div>
+   </div>
+  </div>
+  <div class="side">
+   <figure><img src="bay-white.jpg" alt="" loading="lazy"></figure>
+   <div class="in">
+    <h3><i class="dot" style="background:var(--or)"></i><span class="ar">العناية والتلميع</span><span class="en">Detailing</span></h3>
+    <ul>
+     <li><span class="ar">غسيل وتنظيف خارجي</span><span class="en">Exterior wash</span><span class="ar">بعناية بالتفاصيل</span><span class="en">detail-level</span></li>
+     <li><span class="ar">تلميع الدهان</span><span class="en">Paint polishing</span><span class="ar">في غرفة التلميع</span><span class="en">in the detailing bay</span></li>
+     <li><span class="ar">حماية نانو للدهان والزجاج</span><span class="en">Nano coating, paint &amp; glass</span><span class="ar">طبقة حماية</span><span class="en">protective layer</span></li>
+     <li><span class="ar">تنظيف داخلي وفرش</span><span class="en">Interior &amp; seat cleaning</span><span class="ar">كراسي وأرضيات</span><span class="en">seats &amp; floors</span></li>
+     <li><span class="ar">منتجات العناية</span><span class="en">Care products</span><span class="ar">للبيت كمان</span><span class="en">to take home</span></li>
+    </ul>
+    <div class="go"><button data-pick="d"><span class="ar">احجز عناية</span><span class="en">Book detailing</span><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" class="fl"/></svg></button></div>
+   </div>
+  </div>
+ </div>
+ <div class="strip">
+  <figure><img src="shelf.jpg" alt="" loading="lazy"><figcaption class="cap"><span class="ar">رف الزيوت ومنتجات العناية في المركز</span><span class="en">The oils and care-products shelf</span></figcaption></figure>
+  <figure><img src="seats.jpg" alt="" loading="lazy"><figcaption class="cap"><span class="ar">كراسي بعد التنظيف</span><span class="en">Seats after cleaning</span></figcaption></figure>
+  <figure><img src="storefront.jpg" alt="" loading="lazy"><figcaption class="cap"><span class="ar">مدخل المركز</span><span class="en">The entrance</span></figcaption></figure>
+ </div>
+</div></section>
+
+<section class="s book" id="book"><div class="wrap">
+ <h2><span class="ar">احجز ميعادك في دقيقة</span><span class="en">Book in a minute</span></h2>
+ <p class="lead"><span class="ar">اختار الخدمة والعربية واليوم. الرسالة بتتبعت للمركز على واتساب، وهم يأكدولك الميعاد والتكلفة.</span><span class="en">Choose the service, the car and a day. It goes to the centre on WhatsApp and they confirm the time and cost.</span></p>
+ <div class="bk">
+  <div class="panel">
+   <div class="step"><h3><b>1</b><span class="ar">محتاج إيه؟</span><span class="en">What do you need?</span></h3>
+    <div class="chips" id="svc"></div></div>
+   <div class="step"><h3><b>2</b><span class="ar">العربية</span><span class="en">The car</span></h3>
+    <div class="row2"><div><label class="f" for="car"><span class="ar">النوع والموديل</span><span class="en">Make &amp; model</span></label><input id="car" autocomplete="off"></div>
+    <div><label class="f" for="km"><span class="ar">العداد (كم) — اختياري</span><span class="en">Odometer (km) — optional</span></label><input id="km" inputmode="numeric" class="num"></div></div></div>
+   <div class="step"><h3><b>3</b><span class="ar">اليوم والوقت</span><span class="en">Day &amp; time</span></h3>
+    <div class="days" id="days"></div>
+    <div class="chips" id="times" style="margin-top:12px"></div></div>
+   <div class="step"><h3><b>4</b><span class="ar">بياناتك</span><span class="en">Your details</span></h3>
+    <div class="row2"><div><label class="f" for="nm"><span class="ar">الاسم</span><span class="en">Name</span></label><input id="nm" autocomplete="name"></div>
+    <div><label class="f" for="nt"><span class="ar">ملاحظة — اختياري</span><span class="en">Note — optional</span></label><input id="nt"></div></div></div>
+  </div>
+  <aside class="panel sum">
+   <h3><span class="ar">ملخص الحجز</span><span class="en">Your booking</span></h3>
+   <dl>
+    <div><dt><span class="ar">الخدمات</span><span class="en">Services</span></dt><dd id="sSvc">—</dd></div>
+    <div><dt><span class="ar">العربية</span><span class="en">Car</span></dt><dd id="sCar">—</dd></div>
+    <div><dt><span class="ar">الميعاد</span><span class="en">When</span></dt><dd id="sWhen">—</dd></div>
+   </dl>
+   <button class="btn or" id="send"><svg class="i" viewBox="0 0 24 24"><path d="M4 20l1.4-4A8 8 0 1 1 8 18.6z"/></svg><span class="ar">ابعت الحجز على واتساب</span><span class="en">Send on WhatsApp</span></button>
+   <div class="err" id="err" role="alert"></div>
+   <p class="hint"><span class="ar">مفيش دفع هنا. التكلفة بتتحدد بعد ما المركز يشوف العربية.</span><span class="en">No payment here. Cost is confirmed once the centre sees the car.</span></p>
+  </aside>
+ </div>
+</div></section>
+
+<section class="s" id="file"><div class="wrap">
+ <h2><span class="ar">ملف لكل عربية</span><span class="en">A file for every car</span></h2>
+ <p class="lead"><span class="ar">كل زيارة بتتسجل على رقم العربية. لما ميعاد الزيت يقرب، المركز يبعتلك تذكير — من غير ما تفتكر إنت.</span><span class="en">Every visit is logged against the car. When the next oil change is close, the centre reminds you — you don't have to remember.</span></p>
+ <div class="file">
+  <div class="card">
+   <div class="top"><b><span class="ar">هيونداي توسان</span><span class="en">Hyundai Tucson</span></b><span class="num" style="color:var(--w3);font-size:14px">2017 · <span class="ar">مثال</span><span class="en">sample</span></span></div>
+   <div class="meter"><i></i></div>
+   <div class="mrow"><span class="ar">آخر زيت: <span class="num">84,200</span> كم</span><span class="en">Last oil: <span class="num">84,200</span> km</span><span class="ar">الجاي: <span class="num">91,200</span></span><span class="en">Next: <span class="num">91,200</span></span></div>
+   <ul class="hist">
+    <li><span class="num">02/12</span><span class="ar">تلميع + حماية نانو</span><span class="en">Polish + nano coating</span><span><span class="tag d"><span class="ar">عناية</span><span class="en">detail</span></span></span></li>
+    <li><span class="num">14/10</span><span class="ar">زيت موتور + فلتر</span><span class="en">Engine oil + filter</span><span><span class="tag m"><span class="ar">صيانة</span><span class="en">service</span></span></span></li>
+    <li><span class="num">03/07</span><span class="ar">تنظيف رشاشات</span><span class="en">Injector cleaning</span><span><span class="tag m"><span class="ar">صيانة</span><span class="en">service</span></span></span></li>
+   </ul>
+  </div>
+  <ul class="points">
+   <li><svg class="i" viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h7"/></svg><div><b><span class="ar">التاريخ كله في مكان واحد</span><span class="en">The whole history in one place</span></b><span class="ar">زيت إيه اتحط، إمتى، وعلى كام كيلو — للعميل وللفني.</span><span class="en">Which oil, when, at what mileage — for the customer and the technician.</span></span></div></li>
+   <li><svg class="i" viewBox="0 0 24 24"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8"/><path d="M10 20a2 2 0 0 0 4 0"/></svg><div><b><span class="ar">تذكير قبل الميعاد</span><span class="en">A reminder before it's due</span></b><span class="ar">رسالة واتساب جاهزة من لوحة المركز بضغطة.</span><span class="en">A ready WhatsApp message from the centre panel, one tap.</span></span></div></li>
+   <li><svg class="i" viewBox="0 0 24 24"><path d="M3 12h4l3 7 4-14 3 7h4"/></svg><div><b><span class="ar">عميل بيرجع</span><span class="en">Customers who come back</span></b><span class="ar">اللي بيتفكّر بميعاده بيرجع لنفس المكان.</span><span class="en">People reminded on time come back to the same place.</span></span></div></li>
+  </ul>
+ </div>
+</div></section>
+
+<section class="s" id="visit" style="padding-top:0"><div class="wrap">
+ <h2><span class="ar">تعالى زورنا</span><span class="en">Visit us</span></h2>
+ <div class="visit">
+  <ul class="vlist">
+   <li><svg class="i" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><div><a href="https://maps.google.com/?q=360+Car+Center+Nasr+City" target="_blank" rel="noopener"><span class="ar">36 شارع البخاري، خلف مسجد البخاري، موازي لشارع الطيران — الحي السابع، مدينة نصر</span><span class="en">36 Al Bokhari St, behind Al Bokhari mosque, parallel to El Tayaran St — 7th District, Nasr City</span></a><small><span class="ar">افتح على الخريطة</span><span class="en">Open in Maps</span></small></div></li>
+   <li><svg class="i" viewBox="0 0 24 24"><path d="M4 20l1.4-4A8 8 0 1 1 8 18.6z"/></svg><div><a href="https://wa.me/201004771577" target="_blank" rel="noopener" class="num" dir="ltr">010 0477 1577</a><small><span class="ar">اتصال أو واتساب</span><span class="en">Call or WhatsApp</span></small></div></li>
+   <li><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><span class="ar">من 10 الصبح، الأحد إجازة</span><span class="en">From 10 AM, closed Sundays</span><small><span class="ar">ميعاد القفل يتأكد مع المركز</span><span class="en">Closing time to be confirmed</span></small></div></li>
+  </ul>
+  <img src="storefront.jpg" alt="" loading="lazy">
+ </div>
+</div></section>
+<footer><div class="wrap"><span><span class="ar">360 Car Center — بنهتم بالتفاصيل.</span><span class="en">360 Car Center — we obsess over details.</span></span><span><span class="ar">تصوّر موقع من O2S Labs (otwoslabs.com). البيانات في الحجز وملف العربية توضيحية.</span><span class="en">Concept website by O2S Labs (otwoslabs.com). Booking and car-file data are illustrative.</span></span></div></footer>
+</main>
+
+<section id="panel"><div class="wrap">
+ <div class="ph"><div><h2><span class="ar">لوحة المركز — النهارده</span><span class="en">Centre panel — today</span></h2><p><span class="ar">أرقام توضيحية لعرض الفكرة</span><span class="en">Illustrative figures to show the idea</span></p></div></div>
+ <div class="kpis">
+  <div class="kpi"><span class="ar">حجوزات النهارده</span><span class="en">Bookings today</span><b class="num">11</b><small><span class="ar">4 عناية · 7 صيانة</span><span class="en">4 detailing · 7 service</span></small></div>
+  <div class="kpi"><span class="ar">عربيات جوه</span><span class="en">Cars inside</span><b class="num">3</b><small><span class="ar">من 3 أماكن</span><span class="en">of 3 bays</span></small></div>
+  <div class="kpi"><span class="ar">تذكيرات مستحقة</span><span class="en">Reminders due</span><b class="num">6</b><small><span class="ar">زيت خلال أسبوع</span><span class="en">oil due within a week</span></small></div>
+  <div class="kpi"><span class="ar">رجعوا تاني الشهر ده</span><span class="en">Returning this month</span><b class="num">38%</b><small><span class="ar">من العملاء</span><span class="en">of customers</span></small></div>
+ </div>
+ <div class="box" style="margin-top:12px"><h3><span class="ar">الأماكن</span><span class="en">Bays</span><small><span class="ar">مباشر</span><span class="en">live</span></small></h3>
+  <div class="bays">
+   <div class="bay"><b><span class="ar">رافعة 1</span><span class="en">Lift 1</span></b><span class="ar">كيا سيراتو · زيت فتيس</span><span class="en">Kia Cerato · gearbox oil</span><div class="st"><i style="background:var(--blue)"></i><span class="ar">شغالة · باقي 20 د</span><span class="en">in progress · 20 min left</span></div><div class="bar2"><i style="width:65%"></i></div></div>
+   <div class="bay"><b><span class="ar">رافعة 2</span><span class="en">Lift 2</span></b><span class="ar">بيجو 3008 · صيانة دورية</span><span class="en">Peugeot 3008 · periodic service</span><div class="st"><i style="background:var(--blue)"></i><span class="ar">شغالة · باقي 45 د</span><span class="en">in progress · 45 min left</span></div><div class="bar2"><i style="width:30%"></i></div></div>
+   <div class="bay"><b><span class="ar">غرفة التلميع</span><span class="en">Detailing bay</span></b><span class="ar">مرسيدس C200 · تلميع + نانو</span><span class="en">Mercedes C200 · polish + nano</span><div class="st"><i style="background:var(--or)"></i><span class="ar">تسليم 6 م</span><span class="en">ready 6 PM</span></div><div class="bar2"><i style="width:50%;background:var(--or)"></i></div></div>
+  </div>
+ </div>
+ <div class="grid2">
+  <div class="box"><h3><span class="ar">مواعيد النهارده</span><span class="en">Today's schedule</span><small id="pc"></small></h3>
+   <table><thead><tr><th><span class="ar">الوقت</span><span class="en">Time</span></th><th><span class="ar">العربية</span><span class="en">Car</span></th><th><span class="ar">الخدمة</span><span class="en">Service</span></th><th class="hm"><span class="ar">النوع</span><span class="en">Type</span></th></tr></thead>
+   <tbody>
+    <tr><td class="num">12:00</td><td><span class="ar">تويوتا كورولا</span><span class="en">Toyota Corolla</span></td><td><span class="ar">زيت + فلتر</span><span class="en">Oil + filter</span></td><td class="hm"><span class="tag m"><span class="ar">صيانة</span><span class="en">service</span></span></td></tr>
+    <tr><td class="num">1:00</td><td><span class="ar">نيسان صني</span><span class="en">Nissan Sunny</span></td><td><span class="ar">تنظيف رشاشات</span><span class="en">Injector cleaning</span></td><td class="hm"><span class="tag m"><span class="ar">صيانة</span><span class="en">service</span></span></td></tr>
+    <tr><td class="num">2:30</td><td><span class="ar">هيونداي توسان</span><span class="en">Hyundai Tucson</span></td><td><span class="ar">تنظيف داخلي</span><span class="en">Interior cleaning</span></td><td class="hm"><span class="tag d"><span class="ar">عناية</span><span class="en">detail</span></span></td></tr>
+    <tr><td class="num">4:00</td><td><span class="ar">شيفروليه أوبترا</span><span class="en">Chevrolet Optra</span></td><td><span class="ar">صيانة دورية</span><span class="en">Periodic service</span></td><td class="hm"><span class="tag m"><span class="ar">صيانة</span><span class="en">service</span></span></td></tr>
+    <tr><td class="num">5:30</td><td><span class="ar">رينج روفر فيلار</span><span class="en">Range Rover Velar</span></td><td><span class="ar">غسيل + تلميع</span><span class="en">Wash + polish</span></td><td class="hm"><span class="tag d"><span class="ar">عناية</span><span class="en">detail</span></span></td></tr>
+   </tbody></table>
+  </div>
+  <div class="box"><h3><span class="ar">تذكيرات الزيت</span><span class="en">Oil reminders</span><small><span class="ar">خلال 7 أيام</span><span class="en">next 7 days</span></small></h3>
+   <ul class="rem" id="rem"></ul>
+   <h3 style="margin-top:20px"><span class="ar">الرف</span><span class="en">Shelf</span><small><span class="ar">قرب يخلص</span><span class="en">running low</span></small></h3>
+   <ul class="rem">
+    <li><span><span class="ar">زيت 5W-30 (4 لتر)</span><span class="en">5W-30 oil (4 L)</span></span><span class="low num"><span class="ar">باقي 3</span><span class="en">3 left</span></span></li>
+    <li><span><span class="ar">فلتر زيت — كورولا</span><span class="en">Oil filter — Corolla</span></span><span class="low num"><span class="ar">باقي 2</span><span class="en">2 left</span></span></li>
+   </ul>
+  </div>
+ </div>
+</div></section>
+
+<script>
+const WA="201004771577";
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+let L="ar";
+const SV=[
+ {id:"oil",t:"m",ar:"زيت موتور + فلتر",en:"Engine oil + filter"},
+ {id:"gear",t:"m",ar:"زيت فتيس",en:"Gearbox oil"},
+ {id:"per",t:"m",ar:"صيانة دورية",en:"Periodic service"},
+ {id:"inj",t:"m",ar:"تنظيف رشاشات",en:"Injector cleaning"},
+ {id:"wash",t:"d",ar:"غسيل",en:"Wash"},
+ {id:"pol",t:"d",ar:"تلميع",en:"Polishing"},
+ {id:"nano",t:"d",ar:"حماية نانو",en:"Nano coating"},
+ {id:"int",t:"d",ar:"تنظيف داخلي",en:"Interior cleaning"}];
+const picked=new Set(), st={day:null,time:null};
+const DAYS={ar:["الأحد","الاتنين","التلات","الأربع","الخميس","الجمعة","السبت"],en:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"]};
+const MON={ar:["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"],en:["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]};
+const TIMES=["10:00","11:00","12:00","1:00","2:00","3:00","4:00","5:00","6:00","7:00"];
+function dayList(){const out=[];const d=new Date();d.setHours(12);while(out.length<6){d.setDate(d.getDate()+1);if(d.getDay()!==0)out.push(new Date(d))}return out}
+const DL=dayList();
+function render(){
+ $("#svc").innerHTML=SV.map(s=>`<button class="chip" aria-pressed="${picked.has(s.id)}" data-s="${s.id}">${s[L]}</button>`).join("");
+ $("#days").innerHTML=DL.map((d,i)=>`<button class="day" aria-pressed="${st.day===i}" data-d="${i}">${DAYS[L][d.getDay()]}<small class="num">${d.getDate()} ${MON[L][d.getMonth()]}</small></button>`).join("");
+ $("#times").innerHTML=TIMES.map(t=>{const h=parseInt(t);const pm=h<10||h===12;const lab=L==="ar"?`${t} ${pm?"م":"ص"}`:`${t} ${pm?"PM":"AM"}`;return `<button class="chip num" aria-pressed="${st.time===t}" data-t="${t}">${lab}</button>`}).join("");
+ sum();
+}
+function when(){if(st.day===null)return null;const d=DL[st.day];const base=`${DAYS[L][d.getDay()]} ${d.getDate()} ${MON[L][d.getMonth()]}`;if(!st.time)return base;const b=$(`[data-t="${st.time}"]`);return base+" · "+(b?b.textContent:st.time)}
+function sum(){
+ $("#sSvc").textContent=picked.size?SV.filter(s=>picked.has(s.id)).map(s=>s[L]).join("، "):"—";
+ $("#sCar").textContent=$("#car").value.trim()||"—";
+ $("#sWhen").textContent=when()||"—";
+}
+document.addEventListener("click",e=>{
+ const s=e.target.closest("[data-s]"),d=e.target.closest("[data-d]"),t=e.target.closest("[data-t]"),p=e.target.closest("[data-pick]");
+ if(s){const id=s.dataset.s;picked.has(id)?picked.delete(id):picked.add(id);render()}
+ if(d){st.day=+d.dataset.d;render()}
+ if(t){st.time=t.dataset.t;render()}
+ if(p){picked.clear();SV.filter(x=>x.t===p.dataset.pick).slice(0,1).forEach(x=>picked.add(x.id));render();$("#book").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})}
+});
+["#car","#km","#nm","#nt"].forEach(id=>$(id).addEventListener("input",sum));
+$("#send").addEventListener("click",()=>{
+ const miss=[];if(!picked.size)miss.push(L==="ar"?"الخدمة":"a service");if(!$("#car").value.trim())miss.push(L==="ar"?"العربية":"the car");if(st.day===null||!st.time)miss.push(L==="ar"?"اليوم والوقت":"day and time");if(!$("#nm").value.trim())miss.push(L==="ar"?"الاسم":"your name");
+ if(miss.length){$("#err").textContent=(L==="ar"?"ناقص: ":"Missing: ")+miss.join(L==="ar"?"، ":", ");return}
+ $("#err").textContent="";
+ const svc=SV.filter(s=>picked.has(s.id)).map(s=>s[L]).join(L==="ar"?"، ":", "),km=$("#km").value.trim(),nt=$("#nt").value.trim();
+ const msg=L==="ar"
+  ?`أهلاً 360 Car Center، عايز أحجز:\n• الخدمة: ${svc}\n• العربية: ${$("#car").value.trim()}${km?`\n• العداد: ${km} كم`:""}\n• الميعاد: ${when()}\n• الاسم: ${$("#nm").value.trim()}${nt?`\n• ملاحظة: ${nt}`:""}`
+  :`Hello 360 Car Center, I'd like to book:\n• Service: ${svc}\n• Car: ${$("#car").value.trim()}${km?`\n• Odometer: ${km} km`:""}\n• When: ${when()}\n• Name: ${$("#nm").value.trim()}${nt?`\n• Note: ${nt}`:""}`;
+ window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`,"_blank","noopener");
+});
+const REM=[{ar:"أحمد · كورولا 2019",en:"Ahmed · Corolla 2019"},{ar:"منى · توسان 2017",en:"Mona · Tucson 2017"},{ar:"كريم · سيراتو 2020",en:"Karim · Cerato 2020"},{ar:"هشام · أوبترا 2015",en:"Hesham · Optra 2015"}];
+function rem(){$("#rem").innerHTML=REM.map((r,i)=>`<li><span>${r[L]}</span><button data-r="${i}" class="${r.s?"sent":""}">${r.s?(L==="ar"?"اتبعت":"Sent"):(L==="ar"?"ابعت تذكير":"Send reminder")}</button></li>`).join("")}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-r]");if(b){REM[+b.dataset.r].s=true;rem()}});
+function setLang(l){L=l;document.documentElement.lang=l;document.documentElement.dir=l==="ar"?"rtl":"ltr";$("#lang").textContent=l==="ar"?"EN":"ع";$("#lang").setAttribute("aria-label",l==="ar"?"Switch to English":"التحويل للعربي");render();rem()}
+$("#lang").addEventListener("click",()=>setLang(L==="ar"?"en":"ar"));
+$$(".tabs button").forEach(b=>b.addEventListener("click",()=>{$$(".tabs button").forEach(x=>x.setAttribute("aria-selected",x===b));document.body.classList.toggle("dash",b.dataset.view==="dash");scrollTo(0,0)}));
+const q=new URLSearchParams(location.search);
+setLang(q.get("lang")==="en"?"en":"ar");
+if(q.get("view")==="dash")$$(".tabs button")[1].click();
+</script>
+<!-- o2s-beacon --><script>(function(){try{if(/[?&]team=1/.test(location.search))localStorage.setItem("o2s_team","1");if(localStorage.getItem("o2s_team")||navigator.webdriver||/Headless/i.test(navigator.userAgent)||location.protocol==="file:"||/^(localhost|127\.)/.test(location.hostname))return;navigator.sendBeacon("https://o2s-hooks.otwoslabs.workers.dev/t",JSON.stringify({d:"360-car-center",p:location.pathname,r:document.referrer}))}catch(e){}})();</script></body>
+</html>
