@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>المركز الألماني للغات · Deutsches Sprachzentrum · وسط البلد</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800&family=Inter:wght@400;500;600&family=Readex+Pro:wght@500;600;700&family=Noto+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600&family=Inter:wght@400;500&family=Readex+Pro:wght@400;500&family=Noto+Sans+Arabic:wght@400;500&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
 :root{
   --ink:#121A10; --ink-2:#3E4A3A; --ink-3:#6B7666; --paper:#F7F8F2; --card:#fff; --line:rgba(18,26,16,.11);
@@ -25,24 +25,29 @@ bdi{unicode-bidi:isolate}
 .num{font-variant-numeric:tabular-nums}
 svg.i{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
 .wrap{max-width:1160px;margin:auto;padding-inline:20px}
-.d{font-family:"Archivo",sans-serif;font-weight:800;letter-spacing:-.03em}
-html[lang=ar] .d{font-family:"Readex Pro",sans-serif;font-weight:700;letter-spacing:0}
+.d{font-family:"Archivo",sans-serif;font-weight:500;letter-spacing:-.02em}
+html[lang=ar] .d{font-family:"Readex Pro",sans-serif;font-weight:500;letter-spacing:0}
+b,strong,h3{font-weight:500}
+.dpanel{background:var(--lime);border-radius:16px;min-height:300px;display:grid;place-content:center;justify-items:start;gap:16px;padding:40px;color:#fff}
+.dpanel .bm{width:72px;height:72px;border:4px solid #fff;display:grid;place-items:center;font:600 36px/1 "Archivo",sans-serif}
+.dpanel b{font:600 22px/1.15 "Archivo",sans-serif;letter-spacing:.08em}
+.dpanel span{font:500 22px/1.3 "Readex Pro",sans-serif}
 .note{background:var(--forest);color:#DCE8C8;font-size:13px;text-align:center;padding:8px 16px}
 header{position:sticky;top:0;z-index:20;background:rgba(247,248,242,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .nav{height:68px;display:flex;align-items:center;gap:22px}
 .brand{display:flex;align-items:center;gap:10px;min-width:0}
-.mark{width:42px;height:42px;border-radius:50%;background:var(--lime);display:grid;place-items:center;flex:none}
-.mark span{width:20px;height:20px;border:2px solid #fff;display:grid;place-items:center;color:#fff;font:800 12px/1 "Archivo",sans-serif}
+.mark{width:40px;height:40px;border-radius:4px;background:var(--lime);display:grid;place-items:center;flex:none}
+.mark span{width:20px;height:20px;border:2px solid #fff;display:grid;place-items:center;color:#fff;font:600 12px/1 "Archivo",sans-serif}
 .brand b{display:block;font-size:15px;line-height:1.2;white-space:nowrap}
 .brand small{display:block;color:var(--ink-3);font-size:12px;line-height:1.3;white-space:nowrap}
 .links{display:flex;gap:22px;font-size:15px;color:var(--ink-2)}
 .links a:hover{color:var(--ink)}
 .tools{margin-inline-start:auto;display:flex;align-items:center;gap:8px}
-.seg{display:flex;gap:3px;padding:4px;background:var(--lime-soft);border-radius:999px}
-.seg button{height:36px;padding-inline:14px;border-radius:999px;border:0;background:transparent;font-size:14px;color:var(--ink-2);cursor:pointer;white-space:nowrap}
+.seg{display:flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:10px}
+.seg button{height:32px;padding-inline:12px;border-radius:6px;border:0;background:transparent;font-size:14px;color:var(--ink-2);cursor:pointer;white-space:nowrap}
 .seg button[aria-selected=true]{background:var(--ink);color:#fff}
-.lang{height:44px;min-width:44px;padding-inline:12px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-weight:600;cursor:pointer}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding-inline:24px;border-radius:999px;border:0;font-size:15.5px;font-weight:600;cursor:pointer;transition:background-color .15s var(--ease),transform .12s var(--ease)}
+.lang{height:40px;min-width:40px;padding-inline:10px;border:1px solid var(--line);border-radius:8px;background:transparent;font-weight:500;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:48px;padding-inline:20px;border-radius:10px;border:0;font-size:16px;font-weight:500;cursor:pointer;transition:background-color .15s var(--ease),transform .12s var(--ease)}
 .btn:active{transform:scale(.98)}
 .btn-ink{background:var(--ink);color:#fff}.btn-ink:hover{background:#000}
 .btn-lime{background:var(--lime);color:var(--ink)}.btn-lime:hover{background:var(--lime-2)}
@@ -50,55 +55,55 @@ header{position:sticky;top:0;z-index:20;background:rgba(247,248,242,.92);backdro
 /* hero */
 .hero{padding:56px 0 40px}
 .hero-g{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
-.kick{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;color:var(--lime-ink);background:var(--lime-soft);padding:6px 12px;border-radius:999px}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--ink-3)}
 .hero h1{font-size:clamp(38px,5.4vw,70px);line-height:1.02;margin:18px 0 18px}
 html[lang=ar] .hero h1{line-height:1.3}
-.hero h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--lime) 62%);padding-inline:4px}
+.hero h1 em{font-style:normal}
 .lead{font-size:18px;color:var(--ink-2);max-width:34em}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .facts{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px;font-size:14.5px;color:var(--ink-2)}
 .facts span{display:inline-flex;align-items:center;gap:8px}
 /* ladder visual */
-.ladder{background:var(--forest);border-radius:28px;padding:28px;color:#fff;position:relative;overflow:hidden}
-.ladder h3{font-size:14px;font-weight:600;color:var(--lime-2);margin-bottom:18px}
+.ladder{background:var(--forest);border-radius:16px;padding:28px;color:#fff;position:relative;overflow:hidden}
+.ladder h3{font-size:14px;font-weight:400;color:var(--lime-2);margin-bottom:18px}
 .rung{display:grid;grid-template-columns:64px 1fr;gap:14px;align-items:center;padding:12px 0;border-top:1px solid rgba(255,255,255,.12)}
 .rung:first-of-type{border-top:0}
-.lv{height:44px;border-radius:12px;background:rgba(255,255,255,.08);display:grid;place-items:center;font:800 19px/1 "Archivo",sans-serif;color:#fff}
+.lv{height:44px;border-radius:8px;background:rgba(255,255,255,.08);display:grid;place-items:center;font:500 17px/1 "IBM Plex Mono",monospace;color:#fff}
 .rung.on .lv{background:var(--lime);color:var(--ink)}
 .rung b{display:block;font-size:15.5px}
 .rung small{display:block;color:#B9C6AE;font-size:13.5px;line-height:1.5}
 .bar{height:6px;border-radius:9px;background:rgba(255,255,255,.12);margin-top:8px;overflow:hidden}
 .bar i{display:block;height:100%;background:var(--lime);border-radius:9px}
 /* sections */
-.s{padding:72px 0}
+.s{padding:96px 0}
 .s-h{max-width:640px;margin-bottom:34px}
-.s-h .t{font-size:13.5px;font-weight:600;color:var(--lime-ink)}
+.s-h .t{font-size:14px;color:var(--ink-3)}
 .s h2{font-size:clamp(28px,3.6vw,44px);line-height:1.1;margin:8px 0 12px}
 html[lang=ar] .s h2{line-height:1.35}
 .s-h p{color:var(--ink-2);font-size:17px}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px}
-.card .ic{width:46px;height:46px;border-radius:14px;background:var(--lime-soft);color:var(--lime-ink);display:grid;place-items:center;margin-bottom:16px}
+.card{border-top:2px solid var(--ink);padding:24px 0 0}
+.card .ic{color:var(--ink-3);margin-bottom:12px}
 .card h3{font-size:19px;margin-bottom:6px}
 .card p{color:var(--ink-2);font-size:15.5px}
 .card ul{list-style:none;margin-top:14px;display:grid;gap:8px;font-size:15px;color:var(--ink-2)}
 .card li{display:flex;gap:8px;align-items:flex-start}
 .card li svg{color:var(--lime-ink);margin-top:3px;width:17px;height:17px}
 /* sprachcafe band */
-.cafe{background:var(--lime);border-radius:28px;padding:36px;display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center}
+.cafe{background:var(--lime);border-radius:20px;padding:40px;display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center}
 .cafe h2{margin:6px 0 10px}
 .cafe p{color:#2D3A16;font-size:16.5px}
 .slots{display:grid;gap:12px}
-.slot{background:rgba(255,255,255,.55);border-radius:18px;padding:16px 18px;display:flex;align-items:center;gap:14px}
+.slot{background:rgba(255,255,255,.55);border-radius:12px;padding:16px 20px;display:flex;align-items:center;gap:14px}
 .slot b{display:block;font-size:16px}
 .slot small{display:block;color:#3B4A20;font-size:14px}
-.slot .tag{margin-inline-start:auto;background:var(--ink);color:#fff;font-size:12.5px;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.slot .tag{margin-inline-start:auto;color:var(--ink);font-size:13px;white-space:nowrap}
 /* placement + booking */
 .book-g{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px}
 .panel h3{font-size:20px;margin-bottom:4px}
 .panel .sub{color:var(--ink-3);font-size:14.5px;margin-bottom:18px}
-.q{font-weight:600;font-size:16.5px;margin-bottom:12px;min-height:3.2em}
+.q{font-weight:500;font-size:16.5px;margin-bottom:12px;min-height:3.2em}
 .opts{display:grid;gap:10px}
 .opt{text-align:start;min-height:50px;padding:12px 16px;border-radius:14px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-size:15.5px;transition:border-color .15s}
 .opt:hover{border-color:var(--ink)}
@@ -107,11 +112,11 @@ html[lang=ar] .s h2{line-height:1.35}
 .prog i.on{background:var(--lime-ink)}
 .result{display:none;text-align:center;padding:8px 0}
 .result.on{display:block}
-.result .big{font:800 64px/1 "Archivo",sans-serif;color:var(--ink);background:var(--lime);width:120px;height:120px;border-radius:30px;display:grid;place-items:center;margin:8px auto 14px}
+.result .big{font:500 56px/1 "IBM Plex Mono",monospace;color:var(--ink);background:var(--lime);width:120px;height:120px;border-radius:16px;display:grid;place-items:center;margin:8px auto 14px}
 .result p{color:var(--ink-2);margin-bottom:16px}
-.lbl{display:block;font-size:14px;font-weight:600;margin:16px 0 8px}
+.lbl{display:block;font-size:14px;color:var(--ink-2);margin:16px 0 8px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{min-height:44px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-size:15px}
+.chip{min-height:44px;padding:8px 14px;border-radius:8px;border:1px solid rgba(18,26,16,.18);background:#fff;cursor:pointer;font-size:15px}
 .chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
 input.f{width:100%;height:50px;border-radius:14px;border:1.5px solid var(--line);padding-inline:16px;background:#fff;font-size:16px}
 input.f:focus{outline:none;border-color:var(--ink)}
@@ -120,18 +125,12 @@ input.f:focus{outline:none;border-color:var(--ink)}
 .fine{font-size:13px;color:var(--ink-3);margin-top:10px}
 /* visit */
 .visit{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-.addr{font-size:18px;font-weight:600;margin:6px 0 14px}
+.addr{font-size:18px;font-weight:500;margin:6px 0 14px}
 .row{display:flex;gap:10px;align-items:flex-start;color:var(--ink-2);margin-top:10px;font-size:15.5px}
 .row svg{margin-top:4px;color:var(--lime-ink)}
-.map{border-radius:24px;background:repeating-linear-gradient(0deg,transparent 0 38px,rgba(18,26,16,.05) 38px 39px),repeating-linear-gradient(90deg,transparent 0 38px,rgba(18,26,16,.05) 38px 39px),var(--lime-soft);min-height:280px;position:relative;overflow:hidden;border:1px solid var(--line)}
-.map .road{position:absolute;background:#fff;border:1px solid var(--line)}
-.map .pin{position:absolute;inset-inline-start:46%;top:40%;background:var(--ink);color:#fff;border-radius:14px;padding:8px 12px;font-size:13.5px;font-weight:600;white-space:nowrap}
-.map .pin::after{content:"";position:absolute;bottom:-7px;inset-inline-start:16px;border:7px solid transparent;border-top-color:var(--ink);border-bottom:0}
-.map .metro{position:absolute;inset-inline-start:12%;bottom:16%;display:flex;align-items:center;gap:6px;font-size:13px;font-weight:600;background:#fff;padding:6px 10px;border-radius:999px;border:1px solid var(--line)}
-.map .metro i{width:18px;height:18px;border-radius:50%;background:var(--red);color:#fff;font:700 11px/18px "Archivo";text-align:center;font-style:normal}
 footer{padding:40px 0 60px;border-top:1px solid var(--line);color:var(--ink-3);font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
-.fab{position:fixed;inset-inline-end:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#1FA855;color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.fab{position:fixed;inset-inline-end:18px;bottom:18px;z-index:30;width:52px;height:52px;border-radius:50%;background:var(--forest);color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.18)}
 .fab svg{width:26px;height:26px}
 /* dashboard */
 #dash{padding:36px 0 80px}
@@ -139,24 +138,25 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 .dh h1{font-size:30px}
 .dh p{color:var(--ink-3)}
 .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:18px}
-.kpi{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px}
 .kpi small{color:var(--ink-3);font-size:13.5px}
 .kpi b{display:block;font:800 30px/1.2 "Archivo",sans-serif;margin-top:4px}
 .dg{display:grid;grid-template-columns:1.4fr 1fr;gap:18px}
 table{width:100%;border-collapse:collapse;font-size:14.5px}
-th{font-weight:600;color:var(--ink-3);text-align:start;padding:10px 8px;border-bottom:1px solid var(--line);font-size:13px}
+th{font-weight:500;color:var(--ink-3);text-align:start;padding:10px 8px;border-bottom:1px solid var(--line);font-size:13px}
 td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
 .fill{display:flex;align-items:center;gap:8px}
 .fill .bar{background:var(--lime-soft);margin:0;flex:1;min-width:60px}
 .fill .bar i{background:var(--lime-ink)}
-.pill{display:inline-block;font-size:12.5px;padding:3px 10px;border-radius:999px;background:var(--lime-soft);color:var(--lime-ink);white-space:nowrap}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--ink-2);white-space:nowrap}
+.pill::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--lime-ink)}
 .pill.full{background:#FBE4DF;color:var(--red)}
 .lead-i{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
 .lead-i:last-child{border-bottom:0}
-.av{width:38px;height:38px;border-radius:50%;background:var(--lime-soft);display:grid;place-items:center;font-weight:700;color:var(--lime-ink);flex:none}
+.av{width:38px;height:38px;border-radius:50%;background:var(--lime-soft);display:grid;place-items:center;font-weight:500;color:var(--lime-ink);flex:none}
 .lead-i b{display:block;font-size:15px}
 .lead-i small{color:var(--ink-3);font-size:13px}
-.lead-i button{margin-inline-start:auto;height:38px;padding-inline:14px;border-radius:999px;border:1.5px solid var(--ink);background:#fff;cursor:pointer;font-size:13.5px;white-space:nowrap}
+.lead-i button{margin-inline-start:auto;height:36px;padding-inline:12px;border-radius:8px;border:1px solid rgba(18,26,16,.24);background:#fff;cursor:pointer;font-size:13.5px;white-space:nowrap}
 .lead-i button:disabled{border-color:var(--line);color:var(--ink-3);cursor:default}
 .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--ink);color:#fff;padding:12px 18px;border-radius:14px;font-size:14.5px;max-width:min(92vw,480px);transition:.25s var(--ease);z-index:40;pointer-events:none}
 .toast.on{opacity:1;transform:translate(-50%,0)}
@@ -207,7 +207,7 @@ td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
   <div class="wrap hero-g">
    <div>
     <span class="kick"><svg class="i" viewBox="0 0 24 24"><path d="M4 19V5l8 4 8-4v14l-8 4-8-4z"/></svg><span class="ar">حضوري في وسط البلد · أو أونلاين لايف</span><span class="en">In person Downtown · or live online</span></span>
-    <h1 class="d"><span class="ar">ابدأ الألماني صح، <em>من A1</em> لحد ما تعدّي امتحانك</span><span class="en">Learn German right, <em>from A1</em> to the exam you need</span></h1>
+    <h1 class="d"><span class="ar">ابدأ الألماني صح، من A1 لحد ما تعدّي امتحانك</span><span class="en">Learn German right, from A1 to the exam you need</span></h1>
     <p class="lead"><span class="ar">اعرف مستواك في دقيقتين، اختار الدفعة المناسبة لمواعيدك، واحجز مكانك على واتساب. كل ده من غير ما تستنى رد على كومنت.</span><span class="en">Find your level in two minutes, pick the batch that fits your schedule and reserve your seat on WhatsApp, without waiting for a reply to a comment.</span></p>
     <div class="cta">
      <a class="btn btn-ink" href="#test"><span class="ar">حدد مستواك</span><span class="en">Find my level</span></a>
@@ -242,7 +242,7 @@ td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
  <section class="s" id="cafe" style="padding-top:0">
   <div class="wrap">
    <div class="cafe">
-    <div><span class="t" style="font-size:13.5px;font-weight:600;color:#2D3A16">Sprachcafé · B1+ / B2</span><h2 class="d"><span class="ar">اتكلم ألماني كل جمعة</span><span class="en">Speak German every Friday</span></h2><p><span class="ar">جلسات محادثة لمستوى <bdi>B1+</bdi> و<bdi>B2</bdi>: اختار الأونلاين أو تعالى المقر.</span><span class="en">Conversation sessions for B1+ and B2: join online or come to the centre.</span></p></div>
+    <div><span class="t" style="font-size:13.5px;font-weight:500;color:#2D3A16">Sprachcafé · B1+ / B2</span><h2 class="d"><span class="ar">اتكلم ألماني كل جمعة</span><span class="en">Speak German every Friday</span></h2><p><span class="ar">جلسات محادثة لمستوى <bdi>B1+</bdi> و<bdi>B2</bdi>: اختار الأونلاين أو تعالى المقر.</span><span class="en">Conversation sessions for B1+ and B2: join online or come to the centre.</span></p></div>
     <div class="slots">
      <div class="slot"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8"/></svg><div><b><span class="ar">أونلاين</span><span class="en">Online</span></b><small><span class="ar">الجمعة ٢ – ٤</span><span class="en">Fridays 2–4 pm</span></small></div><span class="tag"><span class="ar">احجز</span><span class="en">Join</span></span></div>
      <div class="slot"><svg class="i" viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l7-5 7 5v13"/></svg><div><b><span class="ar">في المقر</span><span class="en">At the centre</span></b><small><span class="ar">الجمعة ٤ – ٦</span><span class="en">Fridays 4–6 pm</span></small></div><span class="tag"><span class="ar">احجز</span><span class="en">Join</span></span></div>
@@ -298,20 +298,15 @@ td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
  <section class="s" id="visit" style="padding-top:0">
   <div class="wrap visit">
    <div class="card">
-    <span class="t" style="font-size:13.5px;font-weight:600;color:var(--lime-ink)"><span class="ar">زورنا</span><span class="en">Visit us</span></span>
+    <span class="t" style="font-size:13.5px;font-weight:500;color:var(--lime-ink)"><span class="ar">زورنا</span><span class="en">Visit us</span></span>
     <p class="addr"><span class="ar">١٠ ش د. حندوسة، بجوار مستشفى القصر العيني الفرنساوي، وسط البلد / قصر النيل</span><span class="en">10 Dr. Handosaa St, next to the French Kasr Al Ainy Hospital, Downtown / Qasr El Nil</span></p>
     <div class="row"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="12" rx="3"/><path d="M8 7V5h8v2"/></svg><span class="ar">أقرب محطة مترو: السيدة زينب</span><span class="en">Nearest metro: Sayeda Zeinab</span></div>
     <div class="row"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span class="ar">مفتوح يومياً لحد ١٠ مساءً</span><span class="en">Open daily until 10 pm</span></div>
     <div class="row"><svg class="i" viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><bdi class="num">010 05630136</bdi></div>
     <div class="cta" style="margin-top:20px"><a class="btn btn-ink" href="https://wa.me/201005630136" target="_blank" rel="noopener"><span class="ar">كلمنا واتساب</span><span class="en">WhatsApp us</span></a><a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&query=Deutsches+Sprachzentrum+10+Dr+Handosaa+Cairo" target="_blank" rel="noopener"><span class="ar">الاتجاهات</span><span class="en">Directions</span></a></div>
    </div>
-   <div class="map" aria-hidden="true">
-    <div class="road" style="left:-5%;right:-5%;top:58%;height:22px;transform:rotate(-8deg)"></div>
-    <div class="road" style="top:-5%;bottom:-5%;left:40%;width:18px;transform:rotate(12deg)"></div>
-    <div class="pin"><span class="ar">المركز الألماني للغات</span><span class="en">Deutsches Sprachzentrum</span></div>
-    <div class="metro"><i>M</i><span class="ar">السيدة زينب</span><span class="en">Sayeda Zeinab</span></div>
-   </div>
-  </div>
+   <div class="dpanel" aria-hidden="true"><span class="bm">D</span><b>DEUTSCHES<br>SPRACHZENTRUM</b><span>المركز الألماني للغات</span></div>
+    </div>
  </section>
 </main>
 
