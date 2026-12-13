@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Moon Pets · عيادة بيطرية · المعادي الجديدة</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&family=Lalezar&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&family=Inter:wght@400;500&family=Readex+Pro:wght@400;500&family=Tajawal:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{
   --night:#0F2A33; --night-2:#163B47; --teal:#1F6E7E; --cyan:#4FC3D6; --cyan-soft:#DDF3F6;
@@ -25,145 +25,140 @@ bdi{unicode-bidi:isolate}
 .num{font-variant-numeric:tabular-nums}
 svg.i{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
 .wrap{max-width:1160px;margin:auto;padding-inline:20px}
-.d{font-family:"Fraunces",serif;font-weight:700;letter-spacing:-.02em}
-html[lang=ar] .d{font-family:"Lalezar",sans-serif;font-weight:400;letter-spacing:0}
+.d{font-family:"Fraunces",serif;font-weight:500;letter-spacing:-.01em}
+html[lang=ar] .d{font-family:"Readex Pro",sans-serif;font-weight:500;letter-spacing:0}
+b,strong,h3{font-weight:500}
+.photo{border-radius:16px;overflow:hidden;position:relative;margin:0;background:var(--sand)}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.photo figcaption{position:absolute;inset-inline-start:12px;bottom:12px;background:rgba(255,255,255,.92);color:var(--ink-2);border-radius:8px;padding:4px 10px;font-size:13px}
+.hero .photo{aspect-ratio:1/1;max-width:460px;width:100%;margin-inline:auto}
+.hero .photo img{object-position:28% 50%}
+.visit .photo{aspect-ratio:4/3}
+.shopg{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}
+.shopg .photo{aspect-ratio:4/5}
 .note{background:#08191F;color:#BFE3E9;font-size:13px;text-align:center;padding:8px 16px}
 header{position:sticky;top:0;z-index:20;background:rgba(15,42,51,.94);backdrop-filter:blur(10px);color:#fff}
 .nav{height:68px;display:flex;align-items:center;gap:22px}
 .brand{display:flex;align-items:center;gap:10px;min-width:0}
-.badge{width:42px;height:42px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff8e1,var(--moon) 55%,#d9c48f);position:relative;flex:none;box-shadow:0 0 0 2px var(--cyan)}
-.badge::before,.badge::after{content:"";position:absolute;border-radius:50%;background:rgba(160,135,80,.35)}
-.badge::before{width:9px;height:9px;top:10px;inset-inline-start:22px}
-.badge::after{width:6px;height:6px;top:24px;inset-inline-start:12px}
+.badge{width:36px;height:36px;border-radius:50%;background:var(--moon);position:relative;flex:none;overflow:hidden}
+.badge::before{content:"";position:absolute;width:30px;height:30px;border-radius:50%;background:var(--night);top:-5px;inset-inline-start:13px}
 .brand b{display:block;font-size:16px;line-height:1.2;letter-spacing:.02em;white-space:nowrap}
 .brand small{display:block;color:#9CC9D2;font-size:12.5px;line-height:1.3;white-space:nowrap}
 .links{display:flex;gap:22px;font-size:15px;color:#CFE6EA}
 .links a:hover{color:#fff}
 .tools{margin-inline-start:auto;display:flex;align-items:center;gap:8px}
-.seg{display:flex;gap:3px;padding:4px;background:rgba(255,255,255,.08);border-radius:999px}
-.seg button{height:36px;padding-inline:14px;border-radius:999px;border:0;background:transparent;font-size:14px;color:#CFE6EA;cursor:pointer;white-space:nowrap}
-.seg button[aria-selected=true]{background:var(--cyan);color:var(--night);font-weight:600}
-.lang{height:44px;min-width:44px;padding-inline:12px;border:1px solid rgba(255,255,255,.25);border-radius:999px;background:transparent;color:#fff;font-weight:600;cursor:pointer}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding-inline:24px;border-radius:999px;border:0;font-size:15.5px;font-weight:600;cursor:pointer;transition:background-color .15s var(--ease),transform .12s var(--ease)}
+.seg{display:flex;gap:4px;padding:4px;border:1px solid rgba(255,255,255,.16);border-radius:10px}
+.seg button{height:32px;padding-inline:12px;border-radius:6px;border:0;background:transparent;font-size:14px;color:#CFE6EA;cursor:pointer;white-space:nowrap}
+.seg button[aria-selected=true]{background:var(--moon);color:var(--night)}
+.lang{height:40px;min-width:40px;padding-inline:10px;border:1px solid rgba(255,255,255,.25);border-radius:8px;background:transparent;color:#fff;font-weight:500;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:48px;padding-inline:20px;border-radius:10px;border:0;font-size:16px;font-weight:500;cursor:pointer;transition:background-color .15s var(--ease),transform .12s var(--ease)}
 .btn:active{transform:scale(.98)}
 .btn-moon{background:var(--moon);color:var(--night)}.btn-moon:hover{background:#fff3d4}
 .btn-cy{background:var(--teal);color:#fff}.btn-cy:hover{background:#185c69}
-.btn-ghost{background:transparent;border:1.5px solid rgba(255,255,255,.4);color:#fff}
-.btn-line{background:transparent;border:1.5px solid var(--ink);color:var(--ink)}
+.btn-ghost{background:transparent;border:1px solid rgba(255,255,255,.4);color:#fff}
+.btn-line{background:transparent;border:1px solid rgba(15,42,51,.24);color:var(--ink)}
 /* hero */
-.hero{background:radial-gradient(ellipse at 80% 0%,var(--night-2),var(--night) 60%);color:#fff;padding:60px 0 80px;position:relative;overflow:hidden}
-.stars{position:absolute;inset:0;background-image:radial-gradient(1.5px 1.5px at 12% 22%,#fff8 50%,transparent),radial-gradient(1px 1px at 30% 70%,#fff6 50%,transparent),radial-gradient(1.5px 1.5px at 55% 15%,#fff7 50%,transparent),radial-gradient(1px 1px at 72% 55%,#fff5 50%,transparent),radial-gradient(1.5px 1.5px at 90% 30%,#fff8 50%,transparent),radial-gradient(1px 1px at 45% 88%,#fff5 50%,transparent);pointer-events:none}
+.hero{background:var(--night);color:#fff;padding:64px 0 80px}
 .hero-g{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;position:relative}
-.kick{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--cyan);font-weight:600}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:#BFE3E9}
 .hero h1{font-size:clamp(40px,5.6vw,72px);line-height:1.04;margin:16px 0 18px}
 html[lang=ar] .hero h1{line-height:1.25;font-size:clamp(44px,6vw,80px)}
-.hero h1 span.m{color:var(--moon)}
 .lead{font-size:18px;color:#CFE6EA;max-width:32em}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .facts{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:28px;font-size:14.5px;color:#BFE3E9}
 .facts span{display:inline-flex;align-items:center;gap:8px}
-.moonart{position:relative;aspect-ratio:1;max-width:400px;width:100%;margin-inline:auto}
-.moonart .orb{position:absolute;inset:8%;border-radius:50%;background:radial-gradient(circle at 32% 30%,#fffbe9,var(--moon) 50%,#cdb77f 100%);box-shadow:0 0 80px rgba(244,231,195,.25)}
-.moonart .c{position:absolute;border-radius:50%;background:rgba(150,125,70,.22)}
-.moonart .pets{position:absolute;inset-inline:0;bottom:6%;display:flex;justify-content:center;gap:4%}
-.moonart .pets svg{width:30%;height:auto;fill:var(--night);stroke:none}
 /* services */
-.s{padding:76px 0}
+.s{padding:96px 0}
 .s-h{max-width:640px;margin-bottom:32px}
-.s-h .t{font-size:14px;font-weight:600;color:var(--teal)}
+.s-h .t{font-size:14px;color:var(--ink-3)}
 .s h2{font-size:clamp(30px,3.8vw,46px);line-height:1.1;margin:6px 0 12px}
 html[lang=ar] .s h2{line-height:1.35}
 .s-h p{color:var(--ink-2);font-size:17px}
-.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.sv{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px}
-.sv .ic{width:48px;height:48px;border-radius:50%;background:var(--cyan-soft);color:var(--teal);display:grid;place-items:center;margin-bottom:16px}
-.sv h3{font-size:18.5px;margin-bottom:6px}
+.svc{display:grid;grid-template-columns:repeat(2,1fr);gap:0 48px}
+.sv{display:grid;grid-template-columns:28px 1fr;gap:4px 12px;padding:20px 0;border-top:1px solid var(--line)}
+.sv .ic{grid-row:span 2;color:var(--ink-3);padding-top:3px}
+.sv h3{font-size:18px}
 .sv p{font-size:15px;color:var(--ink-2)}
-.animals{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
-.animals span{background:var(--sand);padding:8px 16px;border-radius:999px;font-size:15px}
+.animals{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:24px;color:var(--ink-2)}
+.animals span{font-size:15px;display:inline-flex;align-items:center;gap:8px}
+.animals span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--teal)}
 /* booking */
-.bk{background:var(--night);color:#fff;border-radius:32px;padding:40px;display:grid;grid-template-columns:.9fr 1.1fr;gap:36px}
+.bk{background:var(--night);color:#fff;border-radius:20px;padding:40px;display:grid;grid-template-columns:.9fr 1.1fr;gap:36px}
 .bk h2{color:#fff}
 .bk .s-h p{color:#BFE3E9}
 .bk .t{color:var(--cyan)}
 .steps{display:grid;gap:14px;margin-top:10px}
 .steps div{display:flex;gap:12px;align-items:center;color:#CFE6EA;font-size:15.5px}
-.steps b{width:32px;height:32px;border-radius:50%;background:rgba(79,195,214,.18);color:var(--cyan);display:grid;place-items:center;flex:none;font-size:14px}
-form.f{background:var(--card);color:var(--ink);border-radius:24px;padding:24px}
-.lbl{display:block;font-size:14px;font-weight:600;margin:14px 0 8px}
+.steps b{width:24px;color:var(--cyan);flex:none;font:500 14px "IBM Plex Mono",monospace}
+form.f{background:var(--card);color:var(--ink);border-radius:16px;padding:24px}
+.lbl{display:block;font-size:14px;color:var(--ink-2);margin:16px 0 8px}
 .lbl:first-child{margin-top:0}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{min-height:44px;padding:8px 15px;border-radius:999px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-size:15px;display:inline-flex;align-items:center;gap:6px}
+.chip{min-height:44px;padding:8px 14px;border-radius:8px;border:1px solid rgba(15,42,51,.18);background:#fff;cursor:pointer;font-size:15px;display:inline-flex;align-items:center;gap:6px}
 .chip[aria-pressed=true]{background:var(--night);border-color:var(--night);color:#fff}
 .days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
-.day{min-height:62px;border-radius:14px;border:1.5px solid var(--line);background:#fff;cursor:pointer;display:grid;place-items:center;padding:6px 2px;line-height:1.25}
+.day{min-height:60px;border-radius:10px;border:1px solid rgba(15,42,51,.14);background:#fff;cursor:pointer;display:grid;place-items:center;padding:6px 2px;line-height:1.25}
 .day small{display:block;font-size:12px;color:var(--ink-3)}
 .day b{font-size:17px}
 .day[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
 .day[aria-pressed=true] small{color:#d4f0f4}
 .times{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
-.time{min-height:44px;border-radius:12px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-size:14.5px}
+.time{min-height:44px;border-radius:8px;border:1px solid rgba(15,42,51,.14);background:#fff;cursor:pointer;font-size:14.5px}
 .time[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
 .time:disabled{opacity:.4;text-decoration:line-through;cursor:not-allowed}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-input.in{width:100%;height:50px;border-radius:14px;border:1.5px solid var(--line);padding-inline:14px;background:#fff;font-size:16px}
+input.in{width:100%;height:48px;border-radius:10px;border:1px solid rgba(15,42,51,.18);padding-inline:14px;background:#fff;font-size:16px}
 input.in:focus{outline:none;border-color:var(--teal)}
 .err{color:#C2412B;font-size:14px;min-height:1.6em;margin-top:6px}
 form.f .btn{width:100%}
 .fine{font-size:13px;color:var(--ink-3);margin-top:10px}
 /* shop */
-.shop{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.it{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;display:flex;flex-direction:column}
-.it .pic{height:120px;border-radius:16px;background:var(--sand);display:grid;place-items:center;margin-bottom:16px;color:var(--teal)}
-.it .pic svg{width:56px;height:56px;stroke-width:1.4}
+.shop{display:grid;gap:0}
+.it{display:flex;flex-direction:column;padding:20px 0;border-top:1px solid var(--line)}
 .it h3{font-size:18px}
 .it p{font-size:15px;color:var(--ink-2);margin:4px 0 14px;flex:1}
 .it .row{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .price{font-size:14px;color:var(--ink-3)}
-.add{height:42px;padding-inline:16px;border-radius:999px;border:1.5px solid var(--ink);background:#fff;cursor:pointer;font-size:14.5px;font-weight:600;white-space:nowrap}
+.add{height:40px;padding-inline:14px;border-radius:8px;border:1px solid rgba(15,42,51,.24);background:transparent;cursor:pointer;font-size:14.5px;font-weight:500;white-space:nowrap}
 .add[aria-pressed=true]{background:var(--ink);color:#fff}
-.cart{margin-top:18px;background:var(--sand);border-radius:20px;padding:16px 20px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.cart{margin-top:16px;background:var(--sand);border-radius:12px;padding:16px 20px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
 .cart b{font-size:16px}
 /* visit */
-.visit{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.vc{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px}
-.addr{font-size:18px;font-weight:600;margin:6px 0 14px}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.vc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px}
+.addr{font-size:18px;font-weight:500;margin:6px 0 14px}
 .r{display:flex;gap:10px;align-items:flex-start;color:var(--ink-2);margin-top:10px;font-size:15.5px}
 .r svg{margin-top:4px;color:var(--teal)}
-.map{border-radius:24px;background:repeating-linear-gradient(0deg,transparent 0 40px,rgba(15,42,51,.05) 40px 41px),repeating-linear-gradient(90deg,transparent 0 40px,rgba(15,42,51,.05) 40px 41px),var(--cyan-soft);min-height:280px;position:relative;overflow:hidden;border:1px solid var(--line)}
-.map .road{position:absolute;background:#fff;border:1px solid var(--line)}
-.map .pin{position:absolute;inset-inline-start:42%;top:36%;background:var(--night);color:#fff;border-radius:14px;padding:8px 12px;font-size:13.5px;font-weight:600;white-space:nowrap}
-.map .pin::after{content:"";position:absolute;bottom:-7px;inset-inline-start:16px;border:7px solid transparent;border-top-color:var(--night);border-bottom:0}
-.map .lm{position:absolute;background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 10px;font-size:12.5px;color:var(--ink-2);white-space:nowrap}
 footer{padding:40px 0 60px;color:var(--ink-3);font-size:14px;border-top:1px solid var(--line)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
-.fab{position:fixed;inset-inline-end:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#1FA855;color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.fab{position:fixed;inset-inline-end:18px;bottom:18px;z-index:30;width:52px;height:52px;border-radius:50%;background:var(--night);color:#fff;display:grid;place-items:center;box-shadow:0 4px 12px rgba(0,0,0,.16)}
 .fab svg{width:26px;height:26px}
 /* panel */
 #dash{padding:36px 0 80px}
 .dh{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px;margin-bottom:22px}
 .dh h1{font-size:32px}
 .dh p{color:var(--ink-3)}
-.pill{display:inline-block;font-size:12.5px;padding:3px 10px;border-radius:999px;background:var(--cyan-soft);color:var(--teal);white-space:nowrap}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--ink-2);white-space:nowrap}
+.pill::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--teal)}
 .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:18px}
-.kpi{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px}
 .kpi small{color:var(--ink-3);font-size:13.5px}
-.kpi b{display:block;font:700 30px/1.2 "Fraunces",serif;margin-top:4px}
+.kpi b{display:block;font:500 28px/1.2 "IBM Plex Mono",monospace;margin-top:4px}
 .dg{display:grid;grid-template-columns:1.3fr 1fr;gap:18px}
-.dc{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px}
+.dc{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}
 .dc h3{font-size:18px;margin-bottom:8px}
 .ap{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
 .ap:last-child{border-bottom:0}
-.ap .tm{font-weight:700;color:var(--teal)}
+.ap .tm{font:500 14px "IBM Plex Mono",monospace;color:var(--teal)}
 .ap b{display:block;font-size:15px}
 .ap small{color:var(--ink-3);font-size:13.5px}
-.st{font-size:12.5px;padding:3px 10px;border-radius:999px;background:var(--sand);white-space:nowrap}
+.st{font-size:13px;padding:4px 10px;border-radius:6px;background:var(--sand);white-space:nowrap}
 .st.ok{background:#E2F3E9;color:var(--ok)}
 .rm{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
 .rm:last-child{border-bottom:0}
 .rm b{display:block;font-size:15px}
 .rm small{color:var(--ink-3);font-size:13.5px}
-.rm button{margin-inline-start:auto;height:38px;padding-inline:14px;border-radius:999px;border:1.5px solid var(--ink);background:#fff;cursor:pointer;font-size:13.5px;white-space:nowrap}
+.rm button{margin-inline-start:auto;height:36px;padding-inline:12px;border-radius:8px;border:1px solid rgba(15,42,51,.24);background:#fff;cursor:pointer;font-size:13.5px;white-space:nowrap}
 .rm button:disabled{border-color:var(--line);color:var(--ink-3);cursor:default}
 .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--night);color:#fff;padding:12px 18px;border-radius:14px;font-size:14.5px;max-width:min(92vw,480px);transition:.25s var(--ease);z-index:40;pointer-events:none}
 .toast.on{opacity:1;transform:translate(-50%,0)}
@@ -171,9 +166,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   .links{display:none}
   .hero-g,.bk,.visit,.dg{grid-template-columns:minmax(0,1fr)}
   .svc{grid-template-columns:repeat(2,1fr)}
-  .shop{grid-template-columns:1fr 1fr}
+  .shopg{grid-template-columns:minmax(0,1fr)}
   .kpis{grid-template-columns:repeat(2,1fr)}
-  .moonart{max-width:300px}
 }
 @media (max-width:560px){
   .brand small{display:none}
@@ -181,9 +175,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   .seg button{padding-inline:10px;font-size:13px}
   .nav{gap:10px}
   .hero{padding:40px 0 56px}
-  .s{padding:56px 0}
-  .svc,.shop{grid-template-columns:1fr}
-  .bk{padding:22px;border-radius:24px}
+  .s{padding:64px 0}
+  .svc{grid-template-columns:1fr}
+  .bk{padding:24px;border-radius:16px}
   form.f{padding:18px}
   .times{grid-template-columns:repeat(3,1fr)}
   .days{grid-template-columns:repeat(4,1fr)}
@@ -213,11 +207,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 
 <main id="site">
  <section class="hero" id="top">
-  <div class="stars"></div>
-  <div class="wrap hero-g">
+    <div class="wrap hero-g">
    <div>
     <span class="kick"><svg class="i" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span class="ar">مفتوحين لحد ١١ بالليل</span><span class="en">Open until 11 pm</span></span>
-    <h1 class="d"><span class="ar">صحة أليفك <span class="m">في إيد أمينة</span>، في قلب المعادي الجديدة</span><span class="en">Your pet's health, <span class="m">in caring hands</span> in New Maadi</span></h1>
+    <h1 class="d"><span class="ar">صحة أليفك في إيد أمينة، في قلب المعادي الجديدة</span><span class="en">Your pet's health, in caring hands in New Maadi</span></h1>
     <p class="lead"><span class="ar">كشف، تطعيمات، تحاليل كاملة، ومستلزمات القطط والكلاب والطيور. احجز ميعادك في دقيقة، والتأكيد بيوصلك على واتساب.</span><span class="en">Check-ups, vaccinations, full lab work, and supplies for cats, dogs and birds. Book in a minute and get your confirmation on WhatsApp.</span></p>
     <div class="cta">
      <a class="btn btn-moon" href="#book"><span class="ar">احجز كشف</span><span class="en">Book a visit</span></a>
@@ -228,18 +221,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
      <span><svg class="i" viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><bdi class="num">010 10550969</bdi></span>
     </div>
    </div>
-   <div class="moonart" aria-hidden="true">
-    <div class="orb"></div>
-    <span class="c" style="width:16%;height:16%;top:22%;inset-inline-start:24%"></span>
-    <span class="c" style="width:10%;height:10%;top:30%;inset-inline-start:60%"></span>
-    <span class="c" style="width:7%;height:7%;top:50%;inset-inline-start:40%"></span>
-    <div class="pets">
-     <svg viewBox="0 0 100 110"><path d="M20 108c-4-30 2-52 16-62l-6-34 18 20c4-1 8-1 12 0l18-20-6 34c14 10 20 32 16 62z"/></svg>
-     <svg viewBox="0 0 100 110"><path d="M18 108c-2-28 6-46 18-56-8-6-16-20-14-34 10 2 18 10 22 18 4-1 8-1 12 0 4-8 12-16 22-18 2 14-6 28-14 34 12 10 20 28 18 56z"/></svg>
-     <svg viewBox="0 0 100 110"><path d="M34 108l6-24c-12-6-18-20-16-34 2-16 14-28 30-28 10 0 18 6 22 14l14 4-12 6c2 14-4 30-18 38l4 24z"/></svg>
+   <figure class="photo"><img src="kitten.jpg" alt="" width="1000" height="818"><figcaption><span class="ar">على ترابيزة الكشف في Moon Pets</span><span class="en">On the exam table at Moon Pets</span></figcaption></figure>
     </div>
-   </div>
-  </div>
  </section>
 
  <section class="s" id="care">
@@ -296,32 +279,28 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
  <section class="s" id="shop" style="padding-top:0">
   <div class="wrap">
    <div class="s-h"><span class="t"><span class="ar">ركن المستلزمات</span><span class="en">Supplies corner</span></span><h2 class="d"><span class="ar">كل اللي أليفك محتاجه، اطلبه من هنا</span><span class="en">What your pet needs, ordered from here</span></h2><p><span class="ar">علّم على اللي محتاجه وابعت الطلب على واتساب، والعيادة ترد بالمتاح والسعر.</span><span class="en">Tick what you need and send the list on WhatsApp; the clinic replies with availability and price.</span></p></div>
+   <div class="shopg"><div>
    <div class="shop" id="items">
-    <div class="it"><div class="pic"><svg class="i" viewBox="0 0 24 24"><path d="M6 3h12l1 5v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V8z"/><path d="M5 8h14M10 12h4"/></svg></div><h3><span class="ar">دراي فود علاجي</span><span class="en">Therapeutic dry food</span></h3><p><span class="ar">أنواع علاجية للقطط والكلاب حسب توصية الدكتور.</span><span class="en">Prescription diets for cats and dogs, as the vet recommends.</span></p><div class="row"><span class="price"><span class="ar">السعر حسب النوع</span><span class="en">Price by type</span></span><button type="button" class="add" aria-pressed="false" data-en="therapeutic dry food" data-ar="دراي فود علاجي"><span class="ar">أضف</span><span class="en">Add</span></button></div></div>
-    <div class="it"><div class="pic"><svg class="i" viewBox="0 0 24 24"><path d="M16 7h.01M3.4 18H12a8 8 0 0 0 8-8V7a4 4 0 0 0-7.3-2.3L2 20"/><path d="M20 7l2 .5-2 .5"/></svg></div><h3><span class="ar">أكل وحبوب الطيور</span><span class="en">Bird food &amp; seeds</span></h3><p><span class="ar">خلطات حبوب وأكل لطيورك، من البادجي للكوكاتيل.</span><span class="en">Seed mixes and food for your birds, from budgies to cockatiels.</span></p><div class="row"><span class="price"><span class="ar">السعر حسب النوع</span><span class="en">Price by type</span></span><button type="button" class="add" aria-pressed="false" data-en="bird food and seeds" data-ar="أكل وحبوب طيور"><span class="ar">أضف</span><span class="en">Add</span></button></div></div>
-    <div class="it"><div class="pic"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M8 12h8M12 8v8"/></svg></div><h3><span class="ar">إكسسوارات وعناية</span><span class="en">Accessories &amp; grooming</span></h3><p><span class="ar">أطواق وألعاب ومستلزمات نظافة وراحة لأليفك.</span><span class="en">Collars, toys and everyday comfort and grooming items.</span></p><div class="row"><span class="price"><span class="ar">السعر حسب النوع</span><span class="en">Price by type</span></span><button type="button" class="add" aria-pressed="false" data-en="accessories" data-ar="إكسسوارات"><span class="ar">أضف</span><span class="en">Add</span></button></div></div>
+    <div class="it"><h3><span class="ar">دراي فود علاجي</span><span class="en">Therapeutic dry food</span></h3><p><span class="ar">أنواع علاجية للقطط والكلاب حسب توصية الدكتور.</span><span class="en">Prescription diets for cats and dogs, as the vet recommends.</span></p><div class="row"><span class="price"><span class="ar">السعر حسب النوع</span><span class="en">Price by type</span></span><button type="button" class="add" aria-pressed="false" data-en="therapeutic dry food" data-ar="دراي فود علاجي"><span class="ar">أضف</span><span class="en">Add</span></button></div></div>
+    <div class="it"><h3><span class="ar">أكل وحبوب الطيور</span><span class="en">Bird food &amp; seeds</span></h3><p><span class="ar">خلطات حبوب وأكل لطيورك، من البادجي للكوكاتيل.</span><span class="en">Seed mixes and food for your birds, from budgies to cockatiels.</span></p><div class="row"><span class="price"><span class="ar">السعر حسب النوع</span><span class="en">Price by type</span></span><button type="button" class="add" aria-pressed="false" data-en="bird food and seeds" data-ar="أكل وحبوب طيور"><span class="ar">أضف</span><span class="en">Add</span></button></div></div>
+    <div class="it"><h3><span class="ar">إكسسوارات وعناية</span><span class="en">Accessories &amp; grooming</span></h3><p><span class="ar">أطواق وألعاب ومستلزمات نظافة وراحة لأليفك.</span><span class="en">Collars, toys and everyday comfort and grooming items.</span></p><div class="row"><span class="price"><span class="ar">السعر حسب النوع</span><span class="en">Price by type</span></span><button type="button" class="add" aria-pressed="false" data-en="accessories" data-ar="إكسسوارات"><span class="ar">أضف</span><span class="en">Add</span></button></div></div>
    </div>
    <div class="cart"><b id="cartTxt"></b><button class="btn btn-cy" type="button" id="order" style="height:46px"><span class="ar">ابعت الطلب على واتساب</span><span class="en">Send order on WhatsApp</span></button></div>
+   </div><figure class="photo"><img src="shelf.jpg" alt="" loading="lazy" width="476" height="740"><figcaption><span class="ar">رف الأكل في العيادة</span><span class="en">The food shelf at the clinic</span></figcaption></figure></div>
   </div>
  </section>
 
  <section class="s" id="visit" style="padding-top:0">
   <div class="wrap visit">
    <div class="vc">
-    <span class="t" style="font-size:14px;font-weight:600;color:var(--teal)"><span class="ar">زورنا</span><span class="en">Visit us</span></span>
+    <span class="t" style="font-size:14px;color:var(--ink-3)"><span class="ar">زورنا</span><span class="en">Visit us</span></span>
     <p class="addr"><span class="ar">ش ٢٧٧ من ش ٢٦٣، بجوار جيم H2O والبنك الوطني الكويتي، اللاسلكي، المعادي الجديدة</span><span class="en">St 277 off St 263, next to H2O Gym and NBK, Laselki, New Maadi</span></p>
     <div class="r"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span class="ar">مفتوحين لحد ١١ مساءً</span><span class="en">Open until 11 pm</span></div>
     <div class="r"><svg class="i" viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><bdi class="num">010 10550969</bdi></div>
     <div class="cta" style="margin-top:20px"><a class="btn btn-cy" href="https://wa.me/201010550969" target="_blank" rel="noopener"><span class="ar">واتساب</span><span class="en">WhatsApp</span></a><a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&query=Moon+Pets+Veterinary+clinic+New+Maadi" target="_blank" rel="noopener"><span class="ar">الاتجاهات</span><span class="en">Directions</span></a></div>
    </div>
-   <div class="map" aria-hidden="true">
-    <div class="road" style="left:-5%;right:-5%;top:55%;height:22px"></div>
-    <div class="road" style="top:-5%;bottom:-5%;left:34%;width:18px"></div>
-    <div class="pin">MOON PETS</div>
-    <div class="lm" style="inset-inline-start:8%;top:66%">H2O Gym</div>
-    <div class="lm" style="inset-inline-start:60%;top:68%">NBK</div>
-   </div>
-  </div>
+   <figure class="photo"><img src="storefront.jpg" alt="" loading="lazy" width="860" height="824"><figcaption><span class="ar">مدخل العيادة، اللاسلكي</span><span class="en">The clinic entrance, Laselki</span></figcaption></figure>
+    </div>
  </section>
 </main>
 
