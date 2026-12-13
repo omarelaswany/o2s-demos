@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>فيزيو 360 · Physio 360 Degree · علاج طبيعي وتأهيل</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Manrope:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{
   --navy:#1B2A5E; --navy-2:#2B3C7A; --green:#23955A; --green-d:#1A7546; --green-s:#E2F3E9;
@@ -24,108 +24,116 @@ button,input,select,textarea{font:inherit;color:inherit}
 .num{font-variant-numeric:tabular-nums lining-nums}
 svg.i{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
 .wrap{max-width:1160px;margin:auto;padding-inline:20px}
-.d{font-family:"Manrope",sans-serif;font-weight:800;letter-spacing:-.025em}
-html[lang=ar] .d{font-family:"Alexandria",sans-serif;font-weight:700;letter-spacing:0}
+.d{font-family:"Manrope",sans-serif;font-weight:500;letter-spacing:-.02em}
+b,strong,h3{font-weight:500}
+.photo{border-radius:16px;overflow:hidden;position:relative;margin:0;background:var(--sky)}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.photo figcaption{position:absolute;inset-inline-start:12px;bottom:12px;background:rgba(255,255,255,.92);color:var(--ink-2);border-radius:8px;padding:4px 10px;font-size:13px}
+.hero .photo{aspect-ratio:4/5;max-height:600px}
+.svcg{display:grid;grid-template-columns:1.5fr 1fr;gap:40px;align-items:start}
+.svcg .photo{aspect-ratio:3/4;position:sticky;top:96px}
+.brg{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:start}
+.brg .photo{aspect-ratio:3/4}
+html[lang=ar] .d{font-family:"Alexandria",sans-serif;font-weight:500;letter-spacing:0}
 .note{background:var(--navy);color:#D9E0F2;font-size:13px;text-align:center;padding:8px 16px}
 header{position:sticky;top:0;z-index:20;background:rgba(247,249,251,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .nav{height:70px;display:flex;align-items:center;gap:22px}
 .brand{display:flex;align-items:center;gap:10px;min-width:0}
 .mark{width:44px;height:44px;flex:none}
-.brand b{display:block;font:800 17px/1.1 "Manrope",sans-serif;letter-spacing:.02em;color:var(--navy);white-space:nowrap}
+.brand b{display:block;font:600 17px/1.1 "Manrope",sans-serif;letter-spacing:.02em;color:var(--navy);white-space:nowrap}
 .brand small{display:block;color:var(--ink-3);font-size:12.5px;line-height:1.3;white-space:nowrap}
 .links{display:flex;gap:22px;font-size:15px;color:var(--ink-2)}
 .links a:hover{color:var(--green-d)}
 .tools{margin-inline-start:auto;display:flex;align-items:center;gap:8px}
-.seg{display:flex;gap:3px;padding:4px;background:var(--sky);border-radius:999px}
-.seg button{height:36px;padding-inline:14px;border-radius:999px;border:0;background:transparent;font-size:14px;color:var(--ink-2);cursor:pointer;white-space:nowrap}
-.seg button[aria-selected=true]{background:var(--navy);color:#fff;font-weight:600}
-.lang{height:44px;min-width:44px;padding-inline:12px;border:1px solid var(--line);border-radius:999px;background:#fff;font-weight:700;cursor:pointer}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:0 24px;border-radius:14px;border:0;cursor:pointer;font-weight:700;font-size:16px;transition:transform .2s var(--ease),background .2s}
+.seg{display:flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:10px}
+.seg button{height:32px;padding-inline:12px;border-radius:6px;border:0;background:transparent;font-size:14px;color:var(--ink-2);cursor:pointer;white-space:nowrap}
+.seg button[aria-selected=true]{background:var(--navy);color:#fff}
+.lang{height:40px;min-width:40px;padding-inline:10px;border:1px solid var(--line);border-radius:8px;background:transparent;font-weight:500;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:0 20px;border-radius:10px;border:0;cursor:pointer;font-weight:500;font-size:16px;transition:transform .2s var(--ease),background-color .2s var(--ease)}
 .btn:active{transform:scale(.98)}
 .btn.p{background:var(--green);color:#fff}
 .btn.p:hover{background:var(--green-d)}
-.btn.g{background:#fff;border:1.5px solid var(--navy);color:var(--navy)}
-.btn.w{background:#1FA855;color:#fff}
+.btn.g{background:transparent;border:1px solid rgba(22,32,58,.24);color:var(--navy)}
+.btn.w{background:var(--navy);color:#fff}
 /* hero */
-.hero{padding:60px 0 70px}
-.hero-g{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
-.kick{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--green-d);background:var(--green-s);padding:6px 14px;border-radius:999px}
+.hero{padding:64px 0 80px;border-bottom:1px solid var(--line)}
+.hero-g{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--ink-3)}
 .hero h1{font-size:clamp(38px,5.2vw,66px);line-height:1.04;margin:18px 0;color:var(--navy)}
 html[lang=ar] .hero h1{line-height:1.35}
-.hero h1 span.hl{color:var(--green)}
+.hero h1 span.hl{color:inherit}
 .lead{font-size:18px;color:var(--ink-2);max-width:32em}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .facts{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:28px;font-size:14.5px;color:var(--ink-2)}
 .facts span{display:inline-flex;align-items:center;gap:8px}
 .facts svg{color:var(--green)}
-.ring{position:relative;max-width:440px;width:100%;margin-inline:auto;aspect-ratio:1;background:#fff;border:1px solid var(--line);border-radius:36px;padding:24px}
-.ring svg{width:100%;height:100%}
-.ring .cap{position:absolute;inset-inline:24px;bottom:22px;text-align:center;font-size:13.5px;color:var(--ink-3)}
 /* sections */
-.s{padding:76px 0}
+.s{padding:96px 0}
 .s-h{max-width:660px;margin-bottom:32px}
-.s-h .t{font-size:14px;font-weight:700;color:var(--green-d);letter-spacing:.06em}
+.s-h .t{font-size:14px;color:var(--ink-3)}
 html[lang=ar] .s-h .t{letter-spacing:0}
 .s h2{font-size:clamp(30px,3.8vw,46px);line-height:1.12;margin:6px 0 12px;color:var(--navy)}
 html[lang=ar] .s h2{line-height:1.4}
 .s-h p{color:var(--ink-2);font-size:17px}
-.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.sv{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;display:flex;flex-direction:column}
-.sv .ic{width:48px;height:48px;border-radius:14px;background:var(--sky);color:var(--navy);display:grid;place-items:center;margin-bottom:16px}
-.sv h3{font-size:18.5px;color:var(--navy);margin-bottom:6px}
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:0 32px;border-top:1px solid var(--line)}
+.sv{border-bottom:1px solid var(--line);padding:20px 0;display:grid;grid-template-columns:28px 1fr;gap:4px 12px;align-content:start}
+.sv>*:not(.ic){grid-column:2}
+.sv .ic{grid-row:span 3;color:var(--ink-3);padding-top:4px}
+.sv h3{font-size:18px;color:var(--ink)}
 .sv p{font-size:15px;color:var(--ink-2);flex:1}
-.sv button{margin-top:16px;align-self:flex-start;background:none;border:0;color:var(--green-d);font-weight:700;cursor:pointer;display:inline-flex;gap:6px;align-items:center;padding:6px 0;min-height:44px}
+.sv button{margin-top:4px;justify-self:start;background:none;border:0;color:var(--green-d);font-weight:500;cursor:pointer;display:inline-flex;gap:6px;align-items:center;padding:6px 0;min-height:44px}
 html[dir=rtl] .sv button svg{transform:scaleX(-1)}
 .path{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:p}
-.ps{background:var(--navy);color:#fff;border-radius:22px;padding:24px;position:relative}
-.ps b{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.12);color:#9FE0BC;margin-bottom:14px;font-size:15px}
-.ps h3{font-size:18px;margin-bottom:6px}
-.ps p{font-size:15px;color:#C9D2EA}
+.ps{border-top:1px solid var(--navy);padding:16px 0;position:relative}
+.ps b{display:block;color:var(--ink-3);margin-bottom:8px;font:500 20px "IBM Plex Mono",monospace}
+.ps h3{font-size:18px;margin-bottom:4px;color:var(--ink)}
+.ps p{font-size:15px;color:var(--ink-2)}
 /* booking */
-.bk{background:#fff;border:1px solid var(--line);border-radius:30px;padding:36px;display:grid;grid-template-columns:.8fr 1.2fr;gap:36px}
-.sum{background:var(--sky);border-radius:20px;padding:18px;margin-top:22px;font-size:15px;color:var(--ink-2)}
-.sum div{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px dashed var(--line)}
+.bk{background:#fff;border:1px solid var(--line);border-radius:20px;padding:40px;display:grid;grid-template-columns:.8fr 1.2fr;gap:36px}
+.sum{background:var(--sky);border-radius:12px;padding:20px;margin-top:22px;font-size:15px;color:var(--ink-2)}
+.sum div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
 .sum div:last-child{border-bottom:0}
 .sum b{color:var(--navy);text-align:end}
-.lbl{display:block;font-size:14px;font-weight:700;margin:16px 0 8px;color:var(--navy)}
+.lbl{display:block;font-size:14px;margin:20px 0 8px;color:var(--ink-2)}
 .lbl:first-child{margin-top:0}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{min-height:44px;padding:8px 15px;border-radius:12px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-size:15px;display:inline-flex;align-items:center;gap:7px}
+.chip{min-height:44px;padding:8px 14px;border-radius:8px;border:1px solid rgba(22,32,58,.18);background:#fff;cursor:pointer;font-size:15px;display:inline-flex;align-items:center;gap:7px}
 .chip[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
 .days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
-.day{min-height:62px;border-radius:14px;border:1.5px solid var(--line);background:#fff;cursor:pointer;display:grid;place-items:center;padding:6px 2px;line-height:1.25}
+.day{min-height:60px;border-radius:8px;border:1px solid rgba(22,32,58,.18);background:#fff;cursor:pointer;display:grid;place-items:center;padding:6px 2px;line-height:1.25}
 .day small{display:block;font-size:12px;color:var(--ink-3)}
-.day b{font-size:17px}
+.day b{font:500 16px "IBM Plex Mono",monospace}
 .day[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
 .day[aria-pressed=true] small{color:#DDF3E6}
 .slots{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
-.slot{min-height:44px;border-radius:12px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-size:14px}
+.slot{min-height:44px;border-radius:8px;border:1px solid rgba(22,32,58,.18);background:#fff;cursor:pointer;font-size:14px}
 .slot[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
 .slot:disabled{opacity:.38;cursor:not-allowed;text-decoration:line-through}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.in{width:100%;height:50px;border-radius:14px;border:1.5px solid var(--line);padding-inline:14px;background:#fff;font-size:16px}
+.in{width:100%;height:48px;border-radius:10px;border:1px solid rgba(22,32,58,.18);padding-inline:14px;background:#fff;font-size:16px}
 .in:focus{outline:none;border-color:var(--green)}
 .err{color:#B3402F;font-size:14px;min-height:1.6em;margin-top:6px}
 .bk form .btn{width:100%}
 .fine{font-size:13px;color:var(--ink-3);margin-top:10px}
 /* branches */
-.br{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.bc{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px;display:flex;flex-direction:column}
+.br{display:grid;grid-template-columns:1fr;border-top:1px solid var(--line)}
+.bc{border-bottom:1px solid var(--line);padding:24px 0;display:flex;flex-direction:column}
 .bc h3{font-size:20px;color:var(--navy)}
 .bc .ad{color:var(--ink-2);margin:6px 0 14px;flex:1;font-size:15.5px}
-.bc .tbc{color:var(--amber);background:var(--amber-s);border-radius:10px;padding:6px 10px;font-size:13.5px;display:inline-block}
+.bc .tbc{color:var(--ink-3);font-size:14px}
 .bc .row{display:flex;gap:8px;flex-wrap:wrap}
-.bc .btn{min-height:44px;padding:0 16px;font-size:14.5px;border-radius:12px}
+.bc .btn{min-height:44px;padding:0 14px;font-size:15px;border-radius:8px}
 footer{padding:40px 0 60px;color:var(--ink-3);font-size:14px;border-top:1px solid var(--line)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
-.fab{position:fixed;inset-inline-end:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#1FA855;color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.fab{position:fixed;inset-inline-end:16px;bottom:16px;z-index:30;width:52px;height:52px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;box-shadow:0 4px 12px rgba(0,0,0,.16)}
 .fab svg{width:26px;height:26px}
 /* panel */
 #dash{padding:36px 0 80px}
 .dh{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px;margin-bottom:22px}
 .dh h1{font-size:32px;color:var(--navy)}
 .dh p{color:var(--ink-3)}
-.pill{display:inline-block;font-size:12.5px;padding:3px 10px;border-radius:999px;background:var(--amber-s);color:var(--amber);white-space:nowrap}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--ink-2);white-space:nowrap}
+.pill::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--amber)}
 .bsel{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}
 .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:18px}
 .kpi{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px}
@@ -137,10 +145,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 .dc h3{font-size:18px;margin-bottom:8px;color:var(--navy);display:flex;justify-content:space-between;gap:10px;align-items:center}
 .ap{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
 .ap:last-child{border-bottom:0}
-.ap .tm{font-weight:700;color:var(--green-d);font-size:14px}
+.ap .tm{font-weight:500;color:var(--green-d);font-size:14px}
 .ap b{display:block;font-size:15px}
 .ap small{color:var(--ink-3);font-size:13.5px}
-.st{font-size:12.5px;padding:5px 11px;border-radius:999px;background:var(--sky);white-space:nowrap;border:0;cursor:pointer;min-height:30px}
+.st{font-size:13px;padding:4px 10px;border-radius:6px;background:var(--sky);white-space:nowrap;border:0;cursor:pointer;min-height:30px}
 .st.in-s{background:var(--amber-s);color:var(--amber)}
 .st.ok{background:var(--green-s);color:var(--green-d)}
 .pk{padding:12px 0;border-bottom:1px solid var(--line)}
@@ -151,15 +159,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 .bar i{display:block;height:100%;background:var(--green);border-radius:99px}
 .bar i.low{background:var(--amber)}
 .side{display:grid;gap:18px;align-content:start}
-.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--navy);color:#fff;padding:12px 18px;border-radius:14px;font-size:14.5px;max-width:min(92vw,480px);transition:.25s var(--ease);z-index:40;pointer-events:none}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--navy);color:#fff;padding:12px 18px;border-radius:14px;font-size:14.5px;max-width:min(92vw,480px);transition:opacity .25s var(--ease),transform .25s var(--ease);z-index:40;pointer-events:none}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 @media (max-width:980px){
   .links{display:none}
-  .hero-g,.bk,.dg{grid-template-columns:minmax(0,1fr)}
-  .svc,.br{grid-template-columns:repeat(2,1fr)}
+  .hero-g,.bk,.dg,.svcg,.brg{grid-template-columns:minmax(0,1fr)}
+  .hero .photo{aspect-ratio:4/3}.svcg .photo{position:static;aspect-ratio:16/10}.brg .photo{aspect-ratio:16/10}
   .path{grid-template-columns:repeat(2,1fr)}
   .kpis{grid-template-columns:repeat(2,1fr)}
-  .ring{max-width:360px}
 }
 @media (max-width:560px){
   .brand small{display:none}
@@ -167,9 +174,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   .seg button{padding-inline:10px;font-size:13px}
   .nav{gap:10px}
   .hero{padding:40px 0 56px}
-  .s{padding:56px 0}
+  .s{padding:64px 0}
   .svc,.br,.path{grid-template-columns:minmax(0,1fr)}
-  .bk{padding:20px;border-radius:24px}
+  .bk{padding:20px;border-radius:16px}
   .slots{grid-template-columns:repeat(3,1fr)}
   .days{grid-template-columns:repeat(4,1fr)}
   .two{grid-template-columns:1fr}
@@ -200,7 +207,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   <div class="wrap hero-g">
    <div>
     <span class="kick"><svg class="i" viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg><span class="ar">علاج طبيعي وتأهيل · ٣ فروع وزيارات منزلية</span><span class="en">Physio & rehab · 3 branches + home visits</span></span>
-    <h1 class="d"><span class="ar">افهم ألمك، اختار العلاج الصح، <span class="hl">وارجع تتحرك.</span></span><span class="en">Understand your pain. Choose the right treatment. <span class="hl">Move again.</span></span></h1>
+    <h1 class="d"><span class="ar">افهم ألمك، اختار العلاج الصح، <span class="hl">وارجع تتحرك</span></span><span class="en">Understand your pain, choose the right treatment and <span class="hl">move again</span></span></h1>
     <p class="lead"><span class="ar">تقييم في أول جلسة، وخطة علاج على مقاسك، وجلسات في الفرع الأقرب ليك أو في البيت. احجز في دقيقة والطلب يوصل العيادة على واتساب.</span><span class="en">An assessment on day one, a plan built around you, and sessions at your nearest branch or at home. Book in a minute and the request reaches the clinic on WhatsApp.</span></p>
     <div class="cta"><a class="btn p" href="#book"><span class="ar">احجز جلسة تقييم</span><span class="en">Book an assessment</span></a><a class="btn g" href="#book" id="homeCta"><span class="ar">زيارة منزلية</span><span class="en">Home visit</span></a></div>
     <div class="facts">
@@ -208,37 +215,20 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
      <span><svg class="i" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1Z"/></svg><span class="ar">جلسات في البيت</span><span class="en">Sessions at home</span></span>
     </div>
    </div>
-   <div class="ring" aria-hidden="true">
-    <svg viewBox="0 0 400 400">
-     <circle cx="200" cy="190" r="150" fill="none" stroke="#EEF2FA" stroke-width="26"/>
-     <path d="M200 40a150 150 0 0 1 150 150" fill="none" stroke="#23955A" stroke-width="26" stroke-linecap="round"/>
-     <path d="M350 190a150 150 0 0 1-150 150" fill="none" stroke="#23955A" stroke-width="26" stroke-linecap="round" opacity=".7"/>
-     <path d="M200 340a150 150 0 0 1-150-150" fill="none" stroke="#23955A" stroke-width="26" stroke-linecap="round" opacity=".45"/>
-     <path d="M50 190a150 150 0 0 1 150-150" fill="none" stroke="#23955A" stroke-width="26" stroke-linecap="round" opacity=".22"/>
-     <circle cx="212" cy="112" r="16" fill="#1B2A5E"/>
-     <path d="M206 136l-18 52 28 24-8 54M188 188l-34 10M203 148l38 12 16-26M216 212l36 22 14 38" fill="none" stroke="#1B2A5E" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
-     <g font-family="Manrope,sans-serif" font-size="13" font-weight="700" fill="#1B2A5E">
-      <circle cx="306" cy="84" r="16" fill="#fff" stroke="#23955A" stroke-width="3"/><text x="306" y="89" text-anchor="middle">1</text>
-      <circle cx="306" cy="296" r="16" fill="#fff" stroke="#23955A" stroke-width="3"/><text x="306" y="301" text-anchor="middle">2</text>
-      <circle cx="94" cy="296" r="16" fill="#fff" stroke="#23955A" stroke-width="3"/><text x="94" y="301" text-anchor="middle">3</text>
-      <circle cx="94" cy="84" r="16" fill="#fff" stroke="#23955A" stroke-width="3"/><text x="94" y="89" text-anchor="middle">4</text>
-     </g>
-    </svg>
-    <p class="cap"><span class="ar">١ تقييم · ٢ خطة · ٣ جلسات · ٤ رجوع للحركة</span><span class="en">1 Assess · 2 Plan · 3 Sessions · 4 Back to moving</span></p>
-   </div>
-  </div>
+   <figure class="photo"><img src="rehab-room.jpg" alt="" width="1000" height="1334"><figcaption><span class="ar">صالة التأهيل، فرع المعادي</span><span class="en">Rehab room, Maadi branch</span></figcaption></figure>
+    </div>
  </section>
 
  <section class="s" id="services" style="padding-top:20px">
   <div class="wrap">
-   <div class="s-h"><span class="t"><span class="ar">الخدمات</span><span class="en">SERVICES</span></span><h2 class="d"><span class="ar">من أول تقييم لحد آخر جلسة</span><span class="en">From the first assessment to the last session</span></h2><p><span class="ar">كل خدمة ليها زرار حجز بيختارها في الفورم على طول.</span><span class="en">Every service has a book button that pre-selects it in the form.</span></p></div>
-   <div class="svc" id="svc"></div>
+   <div class="s-h"><span class="t"><span class="ar">الخدمات</span><span class="en">Services</span></span><h2 class="d"><span class="ar">من أول تقييم لحد آخر جلسة</span><span class="en">From the first assessment to the last session</span></h2><p><span class="ar">كل خدمة ليها زرار حجز بيختارها في الفورم على طول.</span><span class="en">Every service has a book button that pre-selects it in the form.</span></p></div>
+   <div class="svcg"><div class="svc" id="svc"></div><figure class="photo"><img src="exam-room.jpg" alt="" loading="lazy" width="1000" height="1334"><figcaption><span class="ar">غرفة الكشف، فرع المعادي</span><span class="en">Exam room, Maadi branch</span></figcaption></figure></div>
   </div>
  </section>
 
  <section class="s" style="padding-top:0">
   <div class="wrap">
-   <div class="s-h"><span class="t"><span class="ar">إزاي بنشتغل</span><span class="en">HOW IT WORKS</span></span><h2 class="d"><span class="ar">خطة واضحة، مش جلسات وخلاص</span><span class="en">A clear plan, not just sessions</span></h2></div>
+   <div class="s-h"><span class="t"><span class="ar">إزاي بنشتغل</span><span class="en">How it works</span></span><h2 class="d"><span class="ar">خطة واضحة، مش جلسات وخلاص</span><span class="en">A clear plan, not just sessions</span></h2></div>
    <div class="path">
     <div class="ps"><b class="num">1</b><h3><span class="ar">تقييم</span><span class="en">Assessment</span></h3><p><span class="ar">نفهم الألم جاي منين، والحركة اللي بتوجعك.</span><span class="en">We find where the pain comes from and which movements trigger it.</span></p></div>
     <div class="ps"><b class="num">2</b><h3><span class="ar">خطة على مقاسك</span><span class="en">Your plan</span></h3><p><span class="ar">عدد الجلسات ونوعها وتمارين البيت.</span><span class="en">Number and type of sessions, plus home exercises.</span></p></div>
@@ -251,7 +241,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
  <section class="s" id="book" style="padding-top:0">
   <div class="wrap bk">
    <div>
-    <div class="s-h" style="margin-bottom:0"><span class="t"><span class="ar">احجز</span><span class="en">BOOK</span></span><h2 class="d"><span class="ar">احجز جلستك في دقيقة</span><span class="en">Book your session in a minute</span></h2><p><span class="ar">اختار الفرع والخدمة والميعاد. الطلب يوصل العيادة على واتساب مكتوب كامل، والعيادة تأكد الميعاد.</span><span class="en">Choose the branch, service and time. The request reaches the clinic on WhatsApp, fully written, and the clinic confirms.</span></p></div>
+    <div class="s-h" style="margin-bottom:0"><span class="t"><span class="ar">احجز</span><span class="en">Book</span></span><h2 class="d"><span class="ar">احجز جلستك في دقيقة</span><span class="en">Book your session in a minute</span></h2><p><span class="ar">اختار الفرع والخدمة والميعاد. الطلب يوصل العيادة على واتساب مكتوب كامل، والعيادة تأكد الميعاد.</span><span class="en">Choose the branch, service and time. The request reaches the clinic on WhatsApp, fully written, and the clinic confirms.</span></p></div>
     <div class="sum" id="sum"></div>
    </div>
    <form id="bookf" novalidate>
@@ -281,12 +271,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 
  <section class="s" id="branches" style="padding-top:0">
   <div class="wrap">
-   <div class="s-h"><span class="t"><span class="ar">الفروع</span><span class="en">BRANCHES</span></span><h2 class="d"><span class="ar">أقرب فرع ليك</span><span class="en">Your nearest branch</span></h2></div>
+   <div class="s-h"><span class="t"><span class="ar">الفروع</span><span class="en">Branches</span></span><h2 class="d"><span class="ar">أقرب فرع ليك</span><span class="en">Your nearest branch</span></h2></div>
+   <div class="brg"><figure class="photo"><img src="reception.jpg" alt="" loading="lazy" width="1000" height="1334"><figcaption><span class="ar">الاستقبال، فرع المعادي</span><span class="en">Reception, Maadi branch</span></figcaption></figure>
    <div class="br">
     <div class="bc"><h3><span class="ar">المعادي</span><span class="en">Maadi</span></h3><p class="ad"><span class="ar">٢٧ شارع سيد داود، جنب مستشفى أندلسية (اللاسلكي)</span><span class="en">27 Sayed Dawood St, next to Andalusia Hospital (Laselki)</span></p><div class="row"><button class="btn p" type="button" data-b="0"><span class="ar">احجز هنا</span><span class="en">Book here</span></button><a class="btn g" href="https://maps.google.com/?q=27+Sayed+Dawood+St+Maadi+Cairo" target="_blank" rel="noopener"><span class="ar">الاتجاهات</span><span class="en">Directions</span></a></div></div>
     <div class="bc"><h3><span class="ar">كوربة، مصر الجديدة</span><span class="en">Korba, Heliopolis</span></h3><p class="ad"><span class="ar">١١ شارع الثورة، قصاد KFC وبنك CIB</span><span class="en">11 El Thawra St, opposite KFC and CIB</span></p><div class="row"><button class="btn p" type="button" data-b="1"><span class="ar">احجز هنا</span><span class="en">Book here</span></button><a class="btn g" href="https://maps.google.com/?q=11+El+Thawra+St+Korba+Heliopolis+Cairo" target="_blank" rel="noopener"><span class="ar">الاتجاهات</span><span class="en">Directions</span></a></div></div>
     <div class="bc"><h3><span class="ar">الدقي</span><span class="en">Dokki</span></h3><p class="ad"><span class="tbc"><span class="ar">العنوان يُضاف من العيادة</span><span class="en">Address to be added by the clinic</span></span></p><div class="row"><button class="btn p" type="button" data-b="2"><span class="ar">احجز هنا</span><span class="en">Book here</span></button></div></div>
-   </div>
+   </div></div>
    <div class="cta"><a class="btn w" href="https://wa.me/201101401382" target="_blank" rel="noopener"><span class="ar">كلمنا واتساب</span><span class="en">WhatsApp us</span></a><a class="btn g num" href="tel:+201101401382" dir="ltr">011 0140 1382</a></div>
   </div>
  </section>
