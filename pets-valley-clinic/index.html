@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Pets Valley · بيتس فالي — عيادة بيطرية وپت شوب</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Nunito+Sans:wght@400;600;700&family=Varela+Round&display=swap" rel="stylesheet">
+<style>
+:root{
+  --teal:#0E5A5A; --teal-2:#0A4646; --amber:#E2801E; --amber-ink:#9A4E06;
+  --paper:#FBF6EE; --sand:#F1E6D4; --line:#E2D5BF; --ink:#1D2B2B; --muted:#5A6866; --white:#fff;
+  --r:14px; --r-lg:22px;
+  --head:"Baloo Bhaijaan 2","Varela Round",system-ui,sans-serif;
+  --body:"IBM Plex Sans Arabic","Nunito Sans",system-ui,sans-serif;
+}
+html[lang=en]{--head:"Varela Round","Baloo Bhaijaan 2",system-ui,sans-serif;--body:"Nunito Sans","IBM Plex Sans Arabic",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--body);background:var(--paper);color:var(--ink);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+html[lang=ar] .en, html[lang=en] .ar{display:none!important}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--head);font-weight:600;line-height:1.2;color:var(--teal-2)}
+h2{font-size:clamp(26px,3.4vw,36px)}
+h3{font-size:20px}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(251,246,238,.96);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:14px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-inline-end:auto}
+.brand svg{width:38px;height:38px}
+.brand b{font-family:"Varela Round",sans-serif;font-size:19px;color:var(--teal);letter-spacing:.2px;line-height:1}
+.brand small{display:block;font-size:12px;color:var(--amber-ink);font-family:"Nunito Sans",sans-serif;font-weight:600}
+.nav{display:flex;gap:4px}
+.nav a{text-decoration:none;padding:8px 10px;border-radius:10px;font-size:15px;color:var(--muted)}
+.nav a:hover{background:var(--sand);color:var(--ink)}
+.seg{display:flex;background:var(--sand);border-radius:12px;padding:3px}
+.seg button{border:0;background:transparent;padding:6px 12px;border-radius:9px;cursor:pointer;font-size:14px;font-weight:600;color:var(--muted)}
+.seg button[aria-pressed=true]{background:var(--white);color:var(--teal-2);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:12px;border:0;cursor:pointer;font-weight:600;text-decoration:none;transition:background .18s,transform .18s}
+.btn:active{transform:translateY(1px)}
+.btn-main{background:var(--amber);color:#1f1200}
+.btn-main:hover{background:#cf7215}
+.btn-line{background:transparent;border:1.5px solid var(--teal);color:var(--teal)}
+.btn-line:hover{background:var(--teal);color:var(--white)}
+.btn svg{width:18px;height:18px}
+
+/* views */
+.view[hidden]{display:none}
+
+/* hero */
+.hero{padding:44px 0 56px}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:44px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,56px);margin-bottom:16px}
+.lede{font-size:18px;color:var(--muted);max-width:30em;margin-bottom:26px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.today{margin-top:28px;display:flex;gap:24px;flex-wrap:wrap;font-size:15px}
+.today div{padding-inline-start:12px;border-inline-start:3px solid var(--line)}
+.today b{display:block;color:var(--teal-2)}
+.today .open b{color:var(--teal)}
+.hero-photo{position:relative}
+.hero-photo img{width:100%;height:auto;aspect-ratio:4/3.3;object-fit:cover;border-radius:var(--r-lg)}
+.hero-photo .tag{position:absolute;inset-inline-start:-18px;bottom:24px;background:var(--white);border-radius:var(--r);padding:12px 16px;box-shadow:0 10px 30px rgba(14,90,90,.14);font-size:14px;max-width:240px}
+.hero-photo .tag b{display:block;font-family:var(--head);color:var(--teal-2);font-size:16px}
+
+/* dune band (echo of their cover) */
+.dunes{height:46px;background:
+ radial-gradient(120% 90% at 20% 110%,#E8A65C 0 48%,transparent 49%),
+ radial-gradient(110% 80% at 75% 120%,#D9782A 0 50%,transparent 51%),
+ var(--sand)}
+
+/* services */
+section{padding:64px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px}
+.sec-head p{color:var(--muted);max-width:34em}
+.care{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.list{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:44px 1fr auto;gap:12px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+.row .ic{width:44px;height:44px;border-radius:12px;background:var(--sand);display:grid;place-items:center;color:var(--teal)}
+.row .ic svg{width:22px;height:22px}
+.row h3{font-size:18px;margin-bottom:2px}
+.row p{font-size:14.5px;color:var(--muted)}
+.row button{border:0;background:none;color:var(--amber-ink);font-weight:600;cursor:pointer;padding:8px;font-size:14.5px;white-space:nowrap}
+.row button:hover{text-decoration:underline}
+.mosaic{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:220px 220px;gap:12px}
+.mosaic figure{position:relative;overflow:hidden;border-radius:var(--r)}
+.mosaic figure:first-child{grid-row:span 2}
+.mosaic img{width:100%;height:100%;object-fit:cover}
+.mosaic figcaption{position:absolute;bottom:10px;inset-inline-start:10px;background:rgba(10,70,70,.86);color:#fff;font-size:13px;padding:4px 10px;border-radius:8px}
+
+/* branches */
+.branches{background:var(--teal-2);color:#E9F2F0}
+.branches h2,.branches h3{color:#fff}
+.branches .sec-head p{color:#B9D3CF}
+.br-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.br{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--r-lg);padding:24px}
+.br h3{font-size:24px;margin-bottom:6px}
+.br .addr{color:#B9D3CF;margin-bottom:16px}
+.hours{width:100%;border-collapse:collapse;font-size:15px;margin-bottom:18px}
+.hours td{padding:6px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.hours td:last-child{text-align:end;font-variant-numeric:tabular-nums}
+.br .acts{display:flex;gap:10px;flex-wrap:wrap}
+.br .btn-line{border-color:#9CC9C3;color:#fff}
+.br .btn-line:hover{background:#fff;color:var(--teal-2)}
+.unconf{font-size:13.5px;color:#F3C38E}
+
+/* booking */
+.book-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:start}
+form.card,.side{background:var(--white);border:1px solid var(--line);border-radius:var(--r-lg);padding:24px}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.full{grid-column:1/-1}
+label.f{display:block;font-weight:600;font-size:14.5px;margin-bottom:6px}
+.inp{width:100%;min-height:46px;border:1.5px solid var(--line);border-radius:11px;padding:10px 12px;background:var(--paper)}
+.inp:focus{border-color:var(--teal);outline:none;background:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid var(--line);background:var(--paper);border-radius:11px;padding:8px 14px;cursor:pointer;font-size:14.5px;min-height:42px}
+.chip[aria-pressed=true]{border-color:var(--teal);background:#E3EFEC;color:var(--teal-2);font-weight:600}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:8px}
+.slots .chip{padding:8px 0;font-variant-numeric:tabular-nums}
+.hint{font-size:13.5px;color:var(--muted);margin-top:6px}
+.err{color:#B42318;font-size:14px;margin-top:10px;min-height:20px}
+.side h3{margin-bottom:10px}
+.side ol{padding-inline-start:20px;color:var(--muted);font-size:15px}
+.side li{margin-bottom:8px}
+.preview{margin-top:16px;background:#E7F3EF;border-radius:12px;padding:14px;font-size:14px;white-space:pre-wrap;color:#173C38;min-height:80px}
+
+/* pet card */
+.pet{display:grid;grid-template-columns:.9fr 1.1fr;gap:36px;align-items:center}
+.pcard{background:var(--white);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden}
+.pcard-top{display:flex;gap:16px;align-items:center;padding:20px;background:var(--sand)}
+.pcard-top img{width:84px;height:84px;border-radius:50%;object-fit:cover;border:3px solid #fff}
+.pcard-top b{font-family:var(--head);font-size:22px;color:var(--teal-2);display:block}
+.pcard-top span{color:var(--muted);font-size:14px}
+.vac{width:100%;border-collapse:collapse;font-size:14.5px}
+.vac th,.vac td{padding:12px 20px;text-align:start;border-bottom:1px solid var(--line)}
+.vac th{font-size:13px;color:var(--muted);font-weight:600}
+.st{font-weight:600}
+.st.ok{color:var(--teal)}
+.st.due{color:var(--amber-ink)}
+.pcard-foot{padding:16px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.points{list-style:none}
+.points li{padding:14px 0;border-bottom:1px solid var(--line)}
+.points b{display:block;font-family:var(--head);color:var(--teal-2);font-size:18px}
+.points span{color:var(--muted)}
+
+/* shop */
+.shop{display:grid;grid-template-columns:1fr 1fr;gap:0;background:var(--sand);border-radius:var(--r-lg);overflow:hidden}
+.shop img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 70%}
+.shop .txt{padding:36px}
+.shop .txt p{color:var(--muted);margin:10px 0 18px}
+.ask{display:flex;gap:10px;flex-wrap:wrap}
+.ask .inp{flex:1 1 220px;background:#fff}
+
+/* panel */
+.panel{padding:40px 0 64px}
+.p-head{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+.p-head h2{font-size:28px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:20px}
+.kpi{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:16px}
+.kpi span{font-size:13.5px;color:var(--muted)}
+.kpi b{display:block;font-family:"Varela Round",sans-serif;font-size:28px;color:var(--teal-2);font-variant-numeric:tabular-nums}
+.p-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:16px}
+.box{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:16px;min-width:0}
+.box h3{font-size:17px;margin-bottom:10px}
+.tbl{width:100%;border-collapse:collapse;font-size:14px}
+.tbl td,.tbl th{padding:9px 6px;border-bottom:1px solid var(--line);text-align:start}
+.tbl th{color:var(--muted);font-weight:600;font-size:12.5px}
+.pill{display:inline-block;padding:2px 9px;border-radius:7px;font-size:12.5px;font-weight:600;background:#E3EFEC;color:var(--teal-2)}
+.pill.w{background:#FBE6CF;color:var(--amber-ink)}
+.bars{display:flex;flex-direction:column;gap:10px}
+.bars div{font-size:14px}
+.bars i{display:block;height:8px;border-radius:5px;background:var(--sand);margin-top:4px;overflow:hidden}
+.bars i::after{content:"";display:block;height:100%;width:var(--w);background:var(--teal)}
+.bars .low i::after{background:var(--amber)}
+
+footer{background:var(--teal-2);color:#B9D3CF;padding:30px 0 90px;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.note{background:#FFF4E5;border-top:1px solid #F0D3AE;color:#6B4510;font-size:13.5px;padding:10px 20px;text-align:center}
+
+.mbar{display:none}
+@media (max-width:960px){
+  .nav{display:none}
+  .hero-grid,.care,.book-grid,.pet,.shop,.p-grid,.br-grid{grid-template-columns:1fr}
+  .hero-photo .tag{inset-inline-start:12px}
+  .kpis{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){
+  .wrap{padding:0 16px}
+  .bar{gap:8px;flex-wrap:wrap;height:auto;padding:8px 16px}
+  .bar>.seg{order:3;width:100%}
+  .bar>.seg button{flex:1;min-height:38px}
+  .brand small{display:none}
+  .bar .btn-main{display:none}
+  .hero{padding:28px 0 40px}
+  section{padding:48px 0}
+  .fgrid{grid-template-columns:1fr}
+  .mosaic{grid-template-rows:160px 160px}
+  .shop .txt{padding:24px}
+  .vac th,.vac td{padding:10px 12px}
+  .sec-head{flex-direction:column;align-items:start}
+  .mbar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:30;gap:8px;padding:10px 12px;background:rgba(251,246,238,.97);border-top:1px solid var(--line)}
+  .mbar .btn{flex:1}
+  .tbl .hide-s{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Pets Valley">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 26c0-8 5-15 12-17" fill="none" stroke="#E2801E" stroke-width="3" stroke-linecap="round"/><path d="M32 26c0-8-5-15-12-17" fill="none" stroke="#0E5A5A" stroke-width="3" stroke-linecap="round"/><path d="M11 30c3 4 15 4 18 0" fill="none" stroke="#0E5A5A" stroke-width="3" stroke-linecap="round"/><circle cx="14" cy="17" r="1.8" fill="#E2801E"/><circle cx="26" cy="17" r="1.8" fill="#0E5A5A"/></svg>
+      <span><b>Pets Valley</b><small>Small Animals Vet Center</small></span>
+    </a>
+    <nav class="nav" aria-label="sections">
+      <a href="#care"><span class="ar">الخدمات</span><span class="en">Care</span></a>
+      <a href="#branches"><span class="ar">الفروع</span><span class="en">Branches</span></a>
+      <a href="#book"><span class="ar">الحجز</span><span class="en">Book</span></a>
+      <a href="#shop"><span class="ar">الپت شوب</span><span class="en">Pet shop</span></a>
+    </nav>
+    <div class="seg" role="group" aria-label="view">
+      <button type="button" data-view="site" aria-pressed="true"><span class="ar">الموقع</span><span class="en">Site</span></button>
+      <button type="button" data-view="dash" aria-pressed="false"><span class="ar">لوحة العيادة</span><span class="en">Clinic panel</span></button>
+    </div>
+    <button type="button" class="chip" id="lang" style="min-height:40px">EN</button>
+    <a class="btn btn-main" href="#book"><span class="ar">احجز كشف</span><span class="en">Book a visit</span></a>
+  </div>
+</header>
+
+<main id="top">
+<div class="view" id="site">
+
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1><span class="ar">كل اللي حيوانك محتاجه، تحت سقف واحد</span><span class="en">All your pet needs, under one roof</span></h1>
+        <p class="lede"><span class="ar">عيادة للحيوانات الصغيرة وپت شوب في مصر الجديدة والزمالك: كشف ومتابعة، تطعيمات، جراحة، معمل وأشعة، وأكل وعلاجات من نفس المكان.</span><span class="en">A small-animal clinic and pet shop in Heliopolis and Zamalek: check-ups, vaccines, surgery, an in-house lab and X-ray, plus food and treatments from the same place.</span></p>
+        <div class="cta">
+          <a class="btn btn-main" href="#book"><span class="ar">احجز كشف</span><span class="en">Book a visit</span></a>
+          <a class="btn btn-line" id="heroWa" href="https://wa.me/201065459222" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
+            <span class="ar">واتساب الفرع</span><span class="en">WhatsApp the branch</span></a>
+        </div>
+        <div class="today" id="today"></div>
+      </div>
+      <div class="hero-photo">
+        <img src="reception.jpg" alt="Pets Valley Heliopolis reception and waiting area" width="1400" height="1050">
+        <div class="tag"><b><span class="ar">فرع مصر الجديدة</span><span class="en">Heliopolis branch</span></b><span class="ar">٢٩ أ شارع شمس الدين الذهبي، أرض الجولف</span><span class="en">29A Shams El Din El Dahaby St, Ard El Golf</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="dunes" aria-hidden="true"></div>
+
+  <section id="care">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><span class="ar">من الكشف للأشعة، في نفس الزيارة</span><span class="en">From check-up to X-ray in one visit</span></h2>
+        <p><span class="ar">اختار الخدمة واحجزها على طول، والفرع يأكد معاك على الواتساب.</span><span class="en">Pick a service and book it straight away; the branch confirms with you on WhatsApp.</span></p>
+      </div>
+      <div class="care">
+        <div class="list" id="svcList"></div>
+        <div class="mosaic">
+          <figure><img src="hall.jpg" alt="Clinic hall" loading="lazy"><figcaption><span class="ar">العيادة من جوه</span><span class="en">Inside the clinic</span></figcaption></figure>
+          <figure><img src="lab.jpg" alt="In-house lab bench" loading="lazy"><figcaption><span class="ar">المعمل</span><span class="en">Lab</span></figcaption></figure>
+          <figure><img src="xray.jpg" alt="X-ray room" loading="lazy"><figcaption><span class="ar">غرفة الأشعة</span><span class="en">X-ray room</span></figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="branches" id="branches">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><span class="ar">فرعين، وكل فرع ليه رقمه</span><span class="en">Two branches, each with its own line</span></h2>
+        <p><span class="ar">اختار الأقرب ليك. الحجز والأسئلة بيروحوا لواتساب الفرع نفسه.</span><span class="en">Choose the closer one. Bookings and questions go to that branch's own WhatsApp.</span></p>
+      </div>
+      <div class="br-grid">
+        <article class="br">
+          <h3><span class="ar">مصر الجديدة</span><span class="en">Heliopolis</span></h3>
+          <p class="addr"><span class="ar">٢٩ أ شارع شمس الدين الذهبي، أرض الجولف، مصر الجديدة</span><span class="en">29A Shams El Din El Dahaby St, Ard El Golf, Heliopolis</span></p>
+          <table class="hours">
+            <tr><td><span class="ar">السبت – الخميس</span><span class="en">Sat – Thu</span></td><td>12:00 – 21:00</td></tr>
+            <tr><td><span class="ar">الجمعة</span><span class="en">Friday</span></td><td>14:00 – 21:00</td></tr>
+          </table>
+          <div class="acts">
+            <a class="btn btn-main" href="https://wa.me/201065459222" target="_blank" rel="noopener">010 6545 9222</a>
+            <a class="btn btn-line" href="https://maps.google.com/?cid=5625486751069746812" target="_blank" rel="noopener"><span class="ar">الخريطة</span><span class="en">Map</span></a>
+          </div>
+        </article>
+        <article class="br">
+          <h3><span class="ar">الزمالك</span><span class="en">Zamalek</span></h3>
+          <p class="addr"><span class="ar">شارع شجرة الدر، الزمالك</span><span class="en">Shagaret El Dor St, Zamalek</span></p>
+          <table class="hours">
+            <tr><td><span class="ar">كل يوم</span><span class="en">Daily</span></td><td><span class="ar">لحد ٨ مساءً</span><span class="en">until 8 PM</span></td></tr>
+          </table>
+          <p class="unconf"><span class="ar">مواعيد الفتح بتتأكد من الفرع.</span><span class="en">Opening time to be confirmed by the branch.</span></p>
+          <div class="acts" style="margin-top:12px">
+            <a class="btn btn-main" href="https://wa.me/201095911201" target="_blank" rel="noopener">010 9591 1201</a>
+            <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=PETS+VALLEY+Shagaret+Al+Dor+Zamalek" target="_blank" rel="noopener"><span class="ar">الخريطة</span><span class="en">Map</span></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="book">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><span class="ar">احجز معاد</span><span class="en">Book a visit</span></h2>
+        <p><span class="ar">بتختار الفرع والخدمة والمعاد، والرسالة بتتفتح جاهزة على واتساب الفرع.</span><span class="en">Choose the branch, service and time; the message opens ready on that branch's WhatsApp.</span></p>
+      </div>
+      <div class="book-grid">
+        <form class="card" id="bookForm" novalidate>
+          <div class="fgrid">
+            <div class="full"><span class="f" style="display:block;font-weight:600;font-size:14.5px;margin-bottom:6px"><span class="ar">الفرع</span><span class="en">Branch</span></span>
+              <div class="chips" id="brChips"></div></div>
+            <div class="full"><span style="display:block;font-weight:600;font-size:14.5px;margin-bottom:6px"><span class="ar">الحيوان</span><span class="en">Pet</span></span>
+              <div class="chips" id="petChips"></div></div>
+            <div><label class="f" for="pname"><span class="ar">اسم الحيوان</span><span class="en">Pet's name</span></label><input class="inp" id="pname" autocomplete="off"></div>
+            <div><label class="f" for="svc"><span class="ar">الخدمة</span><span class="en">Service</span></label><select class="inp" id="svc"></select></div>
+            <div class="full"><label class="f" for="day"><span class="ar">اليوم</span><span class="en">Day</span></label><select class="inp" id="day"></select></div>
+            <div class="full"><span style="display:block;font-weight:600;font-size:14.5px;margin-bottom:6px"><span class="ar">المعاد</span><span class="en">Time</span></span>
+              <div class="slots" id="slots"></div><p class="hint" id="slotHint"></p></div>
+            <div><label class="f" for="oname"><span class="ar">اسمك</span><span class="en">Your name</span></label><input class="inp" id="oname" autocomplete="name"></div>
+            <div><label class="f" for="notes"><span class="ar">ملاحظة (اختياري)</span><span class="en">Note (optional)</span></label><input class="inp" id="notes" autocomplete="off"></div>
+          </div>
+          <p class="err" id="err" role="alert"></p>
+          <button class="btn btn-main" type="submit" style="width:100%;margin-top:4px"><span class="ar">ابعت الحجز على واتساب</span><span class="en">Send booking on WhatsApp</span></button>
+        </form>
+        <aside class="side">
+          <h3><span class="ar">بعد ما تبعت</span><span class="en">After you send</span></h3>
+          <ol>
+            <li><span class="ar">الرسالة بتوصل لواتساب الفرع اللي اخترته.</span><span class="en">The message reaches the branch you picked.</span></li>
+            <li><span class="ar">الفرع يأكد المعاد أو يقترح معاد قريب.</span><span class="en">The branch confirms or offers a nearby slot.</span></li>
+            <li><span class="ar">المعاد بيتسجل في لوحة العيادة وفي كارت حيوانك.</span><span class="en">The visit is logged in the clinic panel and your pet's card.</span></li>
+          </ol>
+          <div class="preview" id="preview" aria-live="polite"></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--sand)">
+    <div class="wrap pet">
+      <div>
+        <h2 style="margin-bottom:10px"><span class="ar">كارت لكل حيوان</span><span class="en">A card for every pet</span></h2>
+        <ul class="points">
+          <li><b><span class="ar">التطعيمات في مكان واحد</span><span class="en">Vaccines in one place</span></b><span><span class="ar">اللي اتعمل واللي جاي، مش محتاج تدوّر على الورقة.</span><span class="en">What's done and what's next, no hunting for the paper booklet.</span></span></li>
+          <li><b><span class="ar">تذكير قبل المعاد</span><span class="en">A reminder before it's due</span></b><span><span class="ar">رسالة واتساب من الفرع قبل الجرعة الجاية بأسبوع.</span><span class="en">A WhatsApp from the branch a week before the next dose.</span></span></li>
+          <li><b><span class="ar">الفرعين شايفين نفس الكارت</span><span class="en">Both branches see the same card</span></b><span><span class="ar">لو زرت الزمالك مرة ومصر الجديدة مرة، التاريخ كله موجود.</span><span class="en">Visit Zamalek once and Heliopolis the next time; the history follows.</span></span></li>
+        </ul>
+      </div>
+      <div class="pcard" aria-label="example pet card">
+        <div class="pcard-top">
+          <img src="cat.jpg" alt="Example pet photo">
+          <div><b><span class="ar">سمسم (مثال)</span><span class="en">Simsim (example)</span></b><span><span class="ar">قطة · ٣ سنين · فرع مصر الجديدة</span><span class="en">Cat · 3 yrs · Heliopolis branch</span></span></div>
+        </div>
+        <table class="vac">
+          <thead><tr><th><span class="ar">التطعيم</span><span class="en">Vaccine</span></th><th><span class="ar">آخر جرعة</span><span class="en">Last dose</span></th><th><span class="ar">الحالة</span><span class="en">Status</span></th></tr></thead>
+          <tbody>
+            <tr><td><span class="ar">الثلاثي</span><span class="en">Tricat</span></td><td>02/2026</td><td class="st due"><span class="ar">مستحق في فبراير</span><span class="en">Due in Feb</span></td></tr>
+            <tr><td><span class="ar">السعار</span><span class="en">Rabies</span></td><td>05/2026</td><td class="st ok"><span class="ar">ساري</span><span class="en">Valid</span></td></tr>
+            <tr><td><span class="ar">ديدان</span><span class="en">Deworming</span></td><td>11/2026</td><td class="st ok"><span class="ar">ساري</span><span class="en">Valid</span></td></tr>
+          </tbody>
+        </table>
+        <div class="pcard-foot"><span style="color:var(--muted);font-size:14px"><span class="ar">الجرعة الجاية: الثلاثي</span><span class="en">Next: Tricat booster</span></span><a class="btn btn-line" href="#book" data-preset="vaccine" style="min-height:40px"><span class="ar">احجز التطعيم</span><span class="en">Book the vaccine</span></a></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="shop">
+    <div class="wrap">
+      <div class="shop">
+        <img src="shop.jpg" alt="Pets Valley pet shop shelves" loading="lazy">
+        <div class="txt">
+          <h2><span class="ar">الپت شوب</span><span class="en">The pet shop</span></h2>
+          <p><span class="ar">أكل جاف ومعلبات، أكل علاجي، ومستلزمات. اكتب اسم المنتج أو نوع أكل حيوانك، والفرع يرد عليك لو متوفر ويجهزهولك.</span><span class="en">Dry and wet food, prescription diets and supplies. Type the product or your pet's usual food and the branch replies if it's in stock and sets it aside.</span></p>
+          <form class="ask" id="askForm">
+            <label class="ar" for="askItem" style="position:absolute;width:1px;height:1px;overflow:hidden">المنتج</label>
+            <label class="en" for="askItem" style="position:absolute;width:1px;height:1px;overflow:hidden">Product</label>
+            <input class="inp" id="askItem" autocomplete="off">
+            <button class="btn btn-main" type="submit"><span class="ar">اسأل الفرع</span><span class="en">Ask the branch</span></button>
+          </form>
+          <p class="hint" id="askHint"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div class="view" id="panel" hidden>
+  <div class="wrap panel">
+    <div class="p-head">
+      <h2><span class="ar">لوحة العيادة · النهارده</span><span class="en">Clinic panel · today</span></h2>
+      <div class="seg" role="group" aria-label="branch filter" id="pBranch">
+        <button type="button" data-b="all" aria-pressed="true"><span class="ar">الفرعين</span><span class="en">Both</span></button>
+        <button type="button" data-b="h" aria-pressed="false"><span class="ar">مصر الجديدة</span><span class="en">Heliopolis</span></button>
+        <button type="button" data-b="z" aria-pressed="false"><span class="ar">الزمالك</span><span class="en">Zamalek</span></button>
+      </div>
+    </div>
+    <div class="kpis" id="kpis"></div>
+    <div class="p-grid">
+      <div class="box"><h3><span class="ar">مواعيد النهارده</span><span class="en">Today's appointments</span></h3>
+        <table class="tbl"><thead><tr><th><span class="ar">الوقت</span><span class="en">Time</span></th><th><span class="ar">الحيوان</span><span class="en">Pet</span></th><th><span class="ar">الخدمة</span><span class="en">Service</span></th><th class="hide-s"><span class="ar">الفرع</span><span class="en">Branch</span></th><th><span class="ar">الحالة</span><span class="en">Status</span></th></tr></thead><tbody id="appts"></tbody></table></div>
+      <div style="display:grid;gap:16px;min-width:0">
+        <div class="box"><h3><span class="ar">تطعيمات مستحقة الأسبوع ده</span><span class="en">Vaccines due this week</span></h3>
+          <table class="tbl"><tbody id="dues"></tbody></table></div>
+        <div class="box"><h3><span class="ar">مخزون الپت شوب</span><span class="en">Shop stock</span></h3><div class="bars" id="stock"></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Pets Valley · <span class="ar">مصر الجديدة والزمالك</span><span class="en">Heliopolis &amp; Zamalek</span></span>
+    <span><span class="ar">مصر الجديدة</span><span class="en">Heliopolis</span> 010 6545 9222 · <span class="ar">الزمالك</span><span class="en">Zamalek</span> 010 9591 1201</span>
+  </div>
+</footer>
+<div class="note"><span class="ar">تصوّر مقترح من O2S Labs لعيادة Pets Valley. الصور من صفحة العيادة على جوجل ماب، وكارت الحيوان وأرقام لوحة العيادة أمثلة توضيحية.</span><span class="en">A concept by O2S Labs for Pets Valley. Photos come from the clinic's own Google Maps page; the pet card and panel figures are illustrative examples.</span></div>
+
+<div class="mbar">
+  <a class="btn btn-main" href="#book"><span class="ar">احجز</span><span class="en">Book</span></a>
+  <a class="btn btn-line" id="mWa" href="https://wa.me/201065459222" target="_blank" rel="noopener"><span class="ar">واتساب</span><span class="en">WhatsApp</span></a>
+</div>
+
+<script>
+(function(){
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+let L='ar';
+const T=(a,e)=>L==='ar'?a:e;
+const BR={h:{ar:'مصر الجديدة',en:'Heliopolis',wa:'201065459222'},z:{ar:'الزمالك',en:'Zamalek',wa:'201095911201'}};
+const ICON={
+ steth:'<path d="M6 3v6a4 4 0 0 0 8 0V3M10 13v3a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="12" r="2"/>',
+ syringe:'<path d="m18 2 4 4M17 7l-9.5 9.5L4 20M14 4l6 6M9 9l2 2M6 12l2 2"/>',
+ cut:'<circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/>',
+ flask:'<path d="M9 3h6M10 3v6L4.5 19a1.5 1.5 0 0 0 1.3 2h12.4a1.5 1.5 0 0 0 1.3-2L14 9V3"/><path d="M7 15h10"/>',
+ scan:'<rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 8v6M9 11h6"/>',
+ wave:'<path d="M2 12h3l2-5 3 10 3-14 3 12 2-3h4"/>',
+ bag:'<path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>'
+};
+const SVC=[
+ {k:'checkup',i:'steth',ar:'كشف ومتابعة',en:'Check-up & follow-up',dar:'كشف عام للقطط والكلاب والمتابعة بعده.',den:'General exams for cats and dogs, and follow-ups.'},
+ {k:'vaccine',i:'syringe',ar:'تطعيمات',en:'Vaccinations',dar:'جدول التطعيمات وجرعات التنشيط في معادها.',den:'Vaccine schedules and boosters on time.'},
+ {k:'surgery',i:'cut',ar:'جراحة',en:'Surgery',dar:'استشارة قبل العملية وتحديد معادها.',den:'A consultation first, then the surgery date.'},
+ {k:'lab',i:'flask',ar:'تحاليل في المعمل',en:'In-house lab tests',dar:'تحاليل دم وغيرها في نفس الزيارة.',den:'Blood work and more during the same visit.'},
+ {k:'xray',i:'scan',ar:'أشعة إكس',en:'X-ray',dar:'غرفة أشعة داخل العيادة.',den:'An X-ray room inside the clinic.'},
+ {k:'echo',i:'wave',ar:'سونار',en:'Ultrasound',dar:'سونار للبطن والمتابعة.',den:'Abdominal scans and follow-ups.'},
+ {k:'shop',i:'bag',ar:'أكل وعلاجات من الپت شوب',en:'Food & treatments from the shop',dar:'أكل جاف ومعلبات وأكل علاجي ومستلزمات.',den:'Dry, wet and prescription food, plus supplies.'}
+];
+const PETS=[{k:'cat',ar:'قطة',en:'Cat'},{k:'dog',ar:'كلب',en:'Dog'},{k:'other',ar:'حيوان تاني',en:'Other'}];
+const st={br:'h',pet:'cat',slot:null,view:'site',pb:'all'};
+
+function svg(n){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+ICON[n]+'</svg>'}
+function renderSvc(){
+ $('#svcList').innerHTML=SVC.map(s=>`<div class="row"><div class="ic">${svg(s.i)}</div><div><h3>${T(s.ar,s.en)}</h3><p>${T(s.dar,s.den)}</p></div><button type="button" data-svc="${s.k}">${T('احجز','Book')}</button></div>`).join('');
+ $('#svc').innerHTML=SVC.map(s=>`<option value="${s.k}">${T(s.ar,s.en)}</option>`).join('');
+}
+function chips(el,list,key){
+ el.innerHTML=list.map(x=>`<button type="button" class="chip" data-k="${x.k}" aria-pressed="${st[key]===x.k}">${T(x.ar,x.en)}</button>`).join('');
+}
+function days(){
+ const sel=$('#day'),cur=sel.value;sel.innerHTML='';
+ const d=new Date();
+ for(let i=0;i<7;i++){const x=new Date(d);x.setDate(d.getDate()+i);
+  const lab=i===0?T('النهارده','Today'):i===1?T('بكرة','Tomorrow'):x.toLocaleDateString(L==='ar'?'ar-EG':'en-GB',{weekday:'long',day:'numeric',month:'short'});
+  const o=document.createElement('option');o.value=x.toISOString().slice(0,10);o.textContent=lab;o.dataset.dow=x.getDay();sel.appendChild(o);}
+ if(cur)sel.value=cur;
+}
+function slots(){
+ const o=$('#day').selectedOptions[0];const dow=+o.dataset.dow;
+ let start=12,end=st.br==='h'?21:20; if(st.br==='h'&&dow===5)start=14;
+ const out=[];for(let h=start;h<end;h++){for(const m of [0,30]){out.push(String(h).padStart(2,'0')+':'+(m?'30':'00'))}}
+ if(o.value===new Date().toISOString().slice(0,10)){const n=new Date();const nm=n.getHours()*60+n.getMinutes()+60;for(let i=out.length-1;i>=0;i--){const[a,b]=out[i].split(':');if(+a*60+ +b<nm)out.splice(i,1)}}
+ if(!out.includes(st.slot))st.slot=null;
+ $('#slots').innerHTML=out.length?out.map(t=>`<button type="button" class="chip" data-t="${t}" aria-pressed="${st.slot===t}">${t}</button>`).join(''):`<p class="hint">${T('مفيش مواعيد فاضية النهارده، اختار يوم تاني.','No slots left today; pick another day.')}</p>`;
+ $('#slotHint').textContent=st.br==='z'?T('مواعيد الزمالك بتتأكد من الفرع.','Zamalek times are confirmed by the branch.'):T('مصر الجديدة: السبت–الخميس ١٢–٩، الجمعة ٢–٩.','Heliopolis: Sat–Thu 12–9, Fri 2–9.');
+ preview();
+}
+function msg(){
+ const s=SVC.find(x=>x.k===$('#svc').value),p=PETS.find(x=>x.k===st.pet),d=$('#day').selectedOptions[0];
+ const lines=L==='ar'?[
+  'أهلاً Pets Valley، عايز أحجز معاد في فرع '+BR[st.br].ar+':',
+  '- الحيوان: '+p.ar+($('#pname').value?' ('+$('#pname').value.trim()+')':''),
+  '- الخدمة: '+s.ar,
+  '- اليوم: '+d.textContent+(st.slot?' الساعة '+st.slot:''),
+  $('#notes').value?'- ملاحظة: '+$('#notes').value.trim():'',
+  $('#oname').value?'الاسم: '+$('#oname').value.trim():''
+ ]:[
+  'Hi Pets Valley, I would like to book at your '+BR[st.br].en+' branch:',
+  '- Pet: '+p.en+($('#pname').value?' ('+$('#pname').value.trim()+')':''),
+  '- Service: '+s.en,
+  '- Day: '+d.textContent+(st.slot?' at '+st.slot:''),
+  $('#notes').value?'- Note: '+$('#notes').value.trim():'',
+  $('#oname').value?'Name: '+$('#oname').value.trim():''
+ ];
+ return lines.filter(Boolean).join('\n');
+}
+function preview(){$('#preview').textContent=msg()}
+function setBranch(b){st.br=b;chips($('#brChips'),[{k:'h',ar:BR.h.ar,en:BR.h.en},{k:'z',ar:BR.z.ar,en:BR.z.en}],'br');const u='https://wa.me/'+BR[b].wa;$('#heroWa').href=u;$('#mWa').href=u;slots();today()}
+function today(){
+ const n=new Date(),dow=n.getDay(),h=n.getHours()+n.getMinutes()/60;
+ const ho=(dow===5?14:12),open=h>=ho&&h<21;
+ $('#today').innerHTML=`<div class="${open?'open':''}"><b>${T('مصر الجديدة','Heliopolis')}: ${open?T('مفتوح دلوقتي','Open now'):T('مقفول دلوقتي','Closed now')}</b>${dow===5?'14:00 – 21:00':'12:00 – 21:00'}</div><div><b>${T('الزمالك','Zamalek')}</b>${T('لحد ٨ مساءً','until 8 PM')}</div>`;
+}
+
+/* panel data — illustrative */
+const AP=[
+ ['12:30','Leo','cat','vaccine','h','done'],['13:00','Rocky','dog','checkup','z','done'],['14:00','Mishmish','cat','lab','h','in'],
+ ['15:30','Max','dog','xray','h','next'],['16:00','Luna','cat','echo','z','next'],['17:30','Bondok','cat','surgery','h','next'],['18:30','Rex','dog','vaccine','z','next']];
+const DUE=[['Simsim','Tricat','h','Mon'],['Bella','Rabies','z','Tue'],['Oscar','DHPPi','h','Thu'],['Kitty','Tricat','z','Sat']];
+const STK=[['Kitten dry food 2kg',72,0],['Renal diet (cat)',18,1],['Pet shampoo',55,0],['Puppy food 3kg',22,1]];
+function renderPanel(){
+ const f=r=>st.pb==='all'||r===st.pb;
+ const ap=AP.filter(a=>f(a[4])),du=DUE.filter(d=>f(d[2]));
+ const stat={done:['تم','Done',''],in:['جوه دلوقتي','In clinic','w'],next:['جاي','Upcoming','']};
+ const k=[[T('مواعيد النهارده','Appointments today'),ap.length],[T('تم الكشف','Seen so far'),ap.filter(a=>a[5]==='done').length],[T('تطعيمات الأسبوع','Vaccines this week'),du.length],[T('طلبات الپت شوب','Shop requests'),st.pb==='all'?6:st.pb==='h'?4:2]];
+ $('#kpis').innerHTML=k.map(x=>`<div class="kpi"><span>${x[0]}</span><b>${x[1]}</b></div>`).join('');
+ $('#appts').innerHTML=ap.map(a=>{const s=SVC.find(x=>x.k===a[3]),p=PETS.find(x=>x.k===a[2]),z=stat[a[5]];return `<tr><td>${a[0]}</td><td>${a[1]} · ${T(p.ar,p.en)}</td><td>${T(s.ar,s.en)}</td><td class="hide-s">${T(BR[a[4]].ar,BR[a[4]].en)}</td><td><span class="pill ${z[2]}">${T(z[0],z[1])}</span></td></tr>`}).join('');
+ $('#dues').innerHTML=du.map(d=>`<tr><td>${d[0]}</td><td>${d[1]}</td><td>${T(BR[d[2]].ar,BR[d[2]].en)}</td><td><span class="pill w">${d[3]}</span></td></tr>`).join('');
+ $('#stock').innerHTML=STK.map(s=>`<div class="${s[2]?'low':''}">${s[0]} <span style="color:var(--muted)">· ${s[1]}%${s[2]?T(' — اطلب','  — reorder'):''}</span><i style="--w:${s[1]}%"></i></div>`).join('');
+}
+
+function apply(){
+ document.documentElement.lang=L;document.documentElement.dir=L==='ar'?'rtl':'ltr';
+ $('#lang').textContent=L==='ar'?'EN':'عربي';
+ $('#askItem').placeholder=T('مثلاً: أكل كلى للقطط','e.g. renal diet for cats');
+ const sv=$('#svc').value;renderSvc();if(sv)$('#svc').value=sv;
+ chips($('#petChips'),PETS,'pet');days();setBranch(st.br);renderPanel();
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button,a');if(!b)return;
+ if(b.id==='lang'){L=L==='ar'?'en':'ar';apply();return}
+ if(b.closest('#brChips')){setBranch(b.dataset.k);return}
+ if(b.closest('#petChips')){st.pet=b.dataset.k;chips($('#petChips'),PETS,'pet');preview();return}
+ if(b.closest('#slots')&&b.dataset.t){st.slot=b.dataset.t;$$('#slots .chip').forEach(c=>c.setAttribute('aria-pressed',c===b));preview();$('#err').textContent='';return}
+ if(b.dataset.svc||b.dataset.preset){$('#svc').value=b.dataset.svc||b.dataset.preset;preview();if(b.dataset.svc){e.preventDefault();$('#book').scrollIntoView({behavior:'smooth'})}return}
+ if(b.dataset.view){st.view=b.dataset.view;$$('[data-view]').forEach(x=>x.setAttribute('aria-pressed',x===b));$('#site').hidden=st.view!=='site';$('#panel').hidden=st.view!=="dash";$('.mbar').style.display=st.view==="dash"?'none':'';window.scrollTo(0,0);return}
+ if(b.closest('#pBranch')){st.pb=b.dataset.b;$$('#pBranch button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderPanel();return}
+});
+['#pname','#oname','#notes'].forEach(s=>$(s).addEventListener('input',preview));
+$('#svc').addEventListener('change',preview);
+$('#day').addEventListener('change',slots);
+$('#bookForm').addEventListener('submit',e=>{e.preventDefault();
+ if(!st.slot){$('#err').textContent=T('اختار المعاد الأول.','Pick a time first.');return}
+ window.open('https://wa.me/'+BR[st.br].wa+'?text='+encodeURIComponent(msg()),'_blank','noopener');
+});
+$('#askForm').addEventListener('submit',e=>{e.preventDefault();const v=$('#askItem').value.trim();
+ if(!v){$('#askHint').textContent=T('اكتب اسم المنتج الأول.','Type the product first.');return}
+ const t=T('أهلاً Pets Valley، هل متوفر عندكم في فرع '+BR[st.br].ar+': '+v+'؟','Hi Pets Valley, do you have this at your '+BR[st.br].en+' branch: '+v+'?');
+ window.open('https://wa.me/'+BR[st.br].wa+'?text='+encodeURIComponent(t),'_blank','noopener');
+});
+apply();
+})();
+</script>
+<!-- o2s-beacon --><script>(function(){try{if(/[?&]team=1/.test(location.search))localStorage.setItem("o2s_team","1");if(localStorage.getItem("o2s_team")||navigator.webdriver||/Headless/i.test(navigator.userAgent)||location.protocol==="file:"||/^(localhost|127\.)/.test(location.hostname))return;navigator.sendBeacon("https://o2s-hooks.otwoslabs.workers.dev/t",JSON.stringify({d:"pets-valley-clinic",p:location.pathname,r:document.referrer}))}catch(e){}})();</script></body>
+</html>
