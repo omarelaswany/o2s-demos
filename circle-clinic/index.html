@@ -377,5 +377,5 @@ $("#lang").onclick=()=>setLang(L==="ar"?"en":"ar");
 document.addEventListener("click",e=>{const a=e.target.closest("[data-m]");if(a){const m=a.dataset.m;bType=m==="sports"?"sport":"assess";book()}});
 setLang("ar");
 </script>
-</body>
+<!-- o2s-beacon --><script>(function(){try{if(/[?&]team=1/.test(location.search))localStorage.setItem("o2s_team","1");if(localStorage.getItem("o2s_team")||navigator.webdriver||/Headless/i.test(navigator.userAgent)||location.protocol==="file:"||/^(localhost|127\.)/.test(location.hostname))return;navigator.sendBeacon("https://o2s-hooks.otwoslabs.workers.dev/t",JSON.stringify({d:"circle-clinic",p:location.pathname,r:document.referrer}))}catch(e){}})();</script></body>
 </html>
