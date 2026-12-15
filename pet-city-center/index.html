@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Pet City Center · بت سيتي سنتر — عيادة بيطرية في التجمع</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F7F3EA; --paper-2:#EFE8DA; --ink:#1F2620; --muted:#5E655C; --line:#E4DCCB;
+  --forest:#23402F; --forest-2:#1A3123; --turf:#6E8F3C; --coral:#C9532F; --coral-ink:#A3401F; --white:#fff;
+  --head:"Readex Pro",system-ui,sans-serif; --body:"Readex Pro",system-ui,sans-serif;
+  --r:12px;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{font-family:var(--body);background:var(--paper);color:var(--ink);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+html[lang=en] body{font-size:16px}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+html[lang=ar] .en,html[lang=en] .ar{display:none!important}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.hero-grid>*,.svc-grid>*,.book>*,.rec>*,.p-grid>*,.f-grid>*{min-width:0}
+.list .tag{align-self:center}
+h1,h2,h3{font-family:var(--head);font-weight:600;line-height:1.2;color:var(--forest-2)}
+h2{font-size:clamp(26px,3.2vw,36px);margin-bottom:12px}
+h3{font-size:19px}
+p.lead{color:var(--muted);max-width:56ch}
+:focus-visible{outline:3px solid var(--coral);outline-offset:2px;border-radius:6px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:999px;border:0;cursor:pointer;font-weight:600;text-decoration:none;font-family:var(--head);font-size:16px}
+.btn-cta{background:var(--coral);color:#fff}
+.btn-cta:hover{background:var(--coral-ink)}
+.btn-line{background:transparent;border:1.5px solid var(--forest);color:var(--forest)}
+.btn-line:hover{background:var(--forest);color:#fff}
+svg.i{width:20px;height:20px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(247,243,234,.96);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:16px;height:68px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-inline-end:auto}
+.mark{width:38px;height:40px;border-radius:50%;background:var(--forest);display:grid;place-items:center;color:#fff}
+.mark svg{width:22px;height:24px;fill:#fff;stroke:none}
+.brand b{font-family:var(--head);font-weight:600;font-size:18px;color:var(--forest-2);display:block;line-height:1.1}
+.brand small{font-size:13px;color:var(--muted)}
+nav.main{display:flex;gap:24px}
+nav.main a{text-decoration:none;font-size:15px;color:var(--muted)}
+nav.main a:hover{color:var(--forest)}
+.tog{display:flex;gap:8px}
+.chip{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:14px;font-weight:600}
+.chip[aria-pressed=true]{background:var(--forest);color:#fff;border-color:var(--forest)}
+@media (max-width:900px){nav.main{display:none}}
+.sm{display:none}
+@media (max-width:560px){.brand small{display:none}.bar{gap:8px}.chip{padding:0 12px}.lg{display:none}.sm{display:inline}.brand b{font-size:16px}.mark{width:34px;height:36px}}
+
+/* hero */
+.hero{padding:44px 0 56px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,54px);margin:12px 0 20px;letter-spacing:-.01em}
+html[lang=ar] .hero h1{letter-spacing:0;line-height:1.3}
+.kicker{font-size:15px;color:var(--turf);font-weight:500}
+.hero p.lead{font-size:18px;margin-bottom:28px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px}
+.facts{display:grid;grid-template-columns:repeat(3,auto);gap:12px 28px;font-size:15px;color:var(--muted);justify-content:start}
+.facts div{display:flex;gap:8px;align-items:center}
+.facts svg{color:var(--forest)}
+.collage{display:grid;grid-template-columns:1.35fr 1fr;grid-template-rows:minmax(0,1fr);gap:12px;height:480px}
+.collage img{width:100%;height:100%;min-height:0;object-fit:cover;border-radius:var(--r)}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}.collage{height:360px}.facts{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.collage{height:300px}.facts{grid-template-columns:1fr}}
+
+section{padding:64px 0}
+.band{background:var(--paper-2)}
+
+/* visit steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:28px;border-top:2px solid var(--forest)}
+.steps li{list-style:none;padding:20px 20px 0 0;border-inline-start:1px solid var(--line)}
+html[dir=rtl] .steps li{padding:20px 0 0 20px}
+.steps li:first-child{border-inline-start:0}
+.steps .n{font-family:var(--head);font-size:30px;color:var(--turf);font-weight:500}
+.steps h3{margin:4px 0 8px}
+.steps p{color:var(--muted);font-size:15px}
+@media (max-width:820px){.steps{grid-template-columns:1fr 1fr;row-gap:24px}.steps li:nth-child(3){border-inline-start:0}}
+@media (max-width:480px){.steps{grid-template-columns:1fr}.steps li{border-inline-start:0;border-bottom:1px solid var(--line);padding-bottom:16px}}
+
+/* services */
+.svc-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start}
+.svc-list{border-top:1px solid var(--line)}
+.svc{display:grid;grid-template-columns:44px 1fr auto;gap:16px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+.svc .ic{width:44px;height:44px;border-radius:50%;background:#fff;border:1px solid var(--line);display:grid;place-items:center;color:var(--forest)}
+.svc p{color:var(--muted);font-size:15px}
+.svc a{font-size:14px;font-weight:600;color:var(--coral-ink);text-decoration:none;white-space:nowrap}
+.svc a:hover{text-decoration:underline}
+.side-photo{border-radius:var(--r);overflow:hidden;position:sticky;top:92px}
+.side-photo img{width:100%;height:420px;object-fit:cover}
+.side-photo figcaption{background:var(--forest);color:#E8EFE6;padding:16px 16px;font-size:15px}
+@media (max-width:900px){.svc-grid{grid-template-columns:1fr}.side-photo{position:static}.side-photo img{height:300px}}
+
+/* booking */
+.book{display:grid;grid-template-columns:1fr 1.15fr;gap:44px}
+.form{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px}
+.row{margin-bottom:20px}
+.row>label,.legend{display:block;font-weight:500;font-size:15px;margin-bottom:8px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--paper);cursor:pointer;font-size:15px}
+.seg button[aria-pressed=true]{background:var(--forest);border-color:var(--forest);color:#fff}
+input,select,textarea{width:100%;min-height:48px;padding:12px 12px;border:1px solid #D4CBB8;border-radius:10px;background:#fff;font-size:16px}
+textarea{min-height:80px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+.days button{min-height:60px;border-radius:10px;border:1px solid var(--line);background:var(--paper);cursor:pointer;font-size:13px;line-height:1.3}
+.days button b{display:block;font-size:17px;font-family:var(--head)}
+.days button[aria-pressed=true]{background:var(--forest);color:#fff;border-color:var(--forest)}
+.slots{display:flex;flex-wrap:wrap;gap:8px}
+.slots button{min-height:44px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:14px;direction:ltr}
+.slots button[aria-pressed=true]{background:var(--coral);border-color:var(--coral);color:#fff}
+.hv{display:none}
+.hv.on{display:block}
+.note{font-size:14px;color:var(--muted);margin-top:12px}
+.err{color:#B3261E;font-size:14px;margin-top:8px;min-height:20px}
+.book-side h3{margin:24px 0 8px}
+.book-side ul{list-style:none;display:grid;gap:12px;margin-top:8px}
+.book-side li{display:flex;gap:12px;color:var(--muted);font-size:15px}
+.book-side li svg{color:var(--turf);margin-top:3px}
+@media (max-width:900px){.book{grid-template-columns:1fr}}
+@media (max-width:420px){.days{grid-template-columns:repeat(4,1fr)}.two{grid-template-columns:1fr}}
+
+/* record */
+.rec{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.card-head{display:flex;gap:16px;align-items:center;padding:20px 20px;border-bottom:1px solid var(--line)}
+.card-head img{width:56px;height:56px;border-radius:50%;object-fit:cover}
+.card-head b{font-family:var(--head);font-size:18px;display:block}
+.card-head span{font-size:14px;color:var(--muted)}
+.tl{list-style:none;padding:8px 20px 20px}
+.tl li{display:grid;grid-template-columns:86px 1fr;gap:12px;padding:12px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.tl li:last-child{border-bottom:0}
+.tl time{color:var(--muted);font-size:14px;direction:ltr;text-align:start}
+.due{margin:0 20px 20px;padding:12px 16px;border-radius:10px;background:#F3EBDD;font-size:15px;display:flex;gap:12px;align-items:center}
+.due svg{color:var(--coral)}
+@media (max-width:900px){.rec{grid-template-columns:1fr}}
+
+/* tip */
+.tip{display:grid;grid-template-columns:1fr;gap:24px;align-items:start;border-inline-start:4px solid var(--turf);padding-inline-start:24px;max-width:820px}
+.tip .date{font-size:14px;color:var(--muted)}
+.tip h3{font-size:22px;margin:4px 0 8px}
+
+/* footer */
+footer{background:var(--forest-2);color:#D8E2D6;padding:44px 0 28px;font-size:15px}
+.f-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:28px}
+footer h3{color:#fff;font-size:17px;margin-bottom:8px}
+footer a{color:#fff}
+.concept{margin-top:32px;padding-top:20px;border-top:1px solid rgba(255,255,255,.15);font-size:13px;color:#AFC0AD}
+@media (max-width:760px){.f-grid{grid-template-columns:1fr}}
+
+/* panel */
+#panel{display:none;padding:28px 0 60px}
+body.panel #site{display:none}
+body.panel #panel{display:block}
+.p-top{display:flex;flex-wrap:wrap;gap:12px;align-items:end;justify-content:space-between;margin-bottom:24px}
+.p-top p{color:var(--muted);font-size:15px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:24px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px}
+.kpi span{font-size:14px;color:var(--muted)}
+.kpi b{display:block;font-family:var(--head);font-size:28px;font-weight:500;color:var(--forest-2)}
+.p-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:16px}
+.box{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:16px}
+.box h3{font-size:17px;margin-bottom:12px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{font-weight:500;color:var(--muted);font-size:13px;text-align:start;padding:8px 8px;border-bottom:1px solid var(--line)}
+td{padding:12px 8px;border-bottom:1px solid #F0EADF;vertical-align:top}
+td.t{direction:ltr;text-align:start;white-space:nowrap;color:var(--muted)}
+.tag{display:inline-block;font-size:13px;font-weight:500;padding:2px 8px;border-radius:6px;background:#EAF0E2;color:#41602A}
+.tag.home{background:#F6E3DA;color:var(--coral-ink)}
+.tag.op{background:#E6ECEA;color:var(--forest)}
+.list{list-style:none}
+.list li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #F0EADF;font-size:15px}
+.list li:last-child{border-bottom:0}
+.list small{color:var(--muted)}
+.sendbtn{border:1px solid var(--line);background:var(--paper);border-radius:8px;min-height:36px;padding:0 12px;font-size:13px;cursor:pointer;white-space:nowrap}
+.tblwrap{overflow-x:auto}
+@media (max-width:900px){.kpis{grid-template-columns:1fr 1fr}.p-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Pet City Center">
+      <span class="mark"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6.5" cy="9" r="2.1"/><circle cx="10" cy="5.6" r="2.1"/><circle cx="14" cy="5.6" r="2.1"/><circle cx="17.5" cy="9" r="2.1"/><path d="M12 11.2c-3 0-5.6 3.3-5.6 5.6 0 1.6 1.3 2.5 2.7 2.5 1.2 0 1.8-.7 2.9-.7s1.7.7 2.9.7c1.4 0 2.7-.9 2.7-2.5 0-2.3-2.6-5.6-5.6-5.6z"/></svg></span>
+      <span><b><span class="ar">بت سيتي سنتر</span><span class="en">Pet City Center</span></b><small><span class="ar">عيادة بيطرية · التجمع الأول</span><span class="en">Vet clinic · New Cairo 1</span></small></span>
+    </a>
+    <nav class="main" aria-label="Sections">
+      <a href="#services"><span class="ar">الخدمات</span><span class="en">Services</span></a>
+      <a href="#book"><span class="ar">الحجز</span><span class="en">Book</span></a>
+      <a href="#record"><span class="ar">ملف حيوانك</span><span class="en">Pet record</span></a>
+      <a href="#visit"><span class="ar">العنوان</span><span class="en">Find us</span></a>
+    </nav>
+    <div class="tog">
+      <button class="chip" id="viewBtn" data-view="dash" aria-pressed="false"><span class="ar"><span class="lg">لوحة العيادة</span><span class="sm">اللوحة</span></span><span class="en"><span class="lg">Clinic panel</span><span class="sm">Panel</span></span></button>
+      <button class="chip" id="lang" aria-label="Switch language"><span class="ar">EN</span><span class="en">عربي</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="site">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="kicker"><span class="ar">فوق نارديني · شارع 12 · التجمع الأول</span><span class="en">Above Nardino · Street 12 · New Cairo 1</span></div>
+        <h1><span class="ar">كشف ومتابعة لقطتك وكلبك في مكان هادي ونضيف</span><span class="en">Calm, clean vet care for your cat and dog</span></h1>
+        <p class="lead"><span class="ar">د. فاطمة وفريق بت سيتي سنتر: كشف وتشخيص، علاج ومتابعة، عمليات، جرومينج، وزيارات منزلية لما خروج حيوانك يبقى صعب. احجز ميعادك من هنا ويوصل للعيادة على واتساب.</span><span class="en">Dr. Fatma and the Pet City Center team: check-ups and diagnosis, treatment and follow-up, surgery, grooming, and home visits when bringing your pet in is hard. Pick a time here and it reaches the clinic on WhatsApp.</span></p>
+        <div class="cta-row">
+          <a class="btn btn-cta" href="#book" data-mode="clinic"><span class="ar">احجز كشف</span><span class="en">Book a visit</span></a>
+          <a class="btn btn-line" href="#book" data-mode="home"><span class="ar">اطلب زيارة منزلية</span><span class="en">Request a home visit</span></a>
+        </div>
+        <div class="facts">
+          <div><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span class="ar">مفتوح لحد 11:30 بالليل</span><span class="en">Open until 11:30 pm</span></div>
+          <div><svg class="i" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><a href="tel:01150931598" dir="ltr">011 5093 1598</a></div>
+          <div><svg class="i" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span class="ar">القطط والكلاب</span><span class="en">Cats and dogs</span></div>
+        </div>
+      </div>
+      <div class="collage">
+        <img src="golden.jpg" alt="Golden retriever at Pet City Center" width="1200" height="866">
+        <img src="poodle.jpg" alt="Small dog at the clinic" width="983" height="1590" style="object-position:center 60%">
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <h2><span class="ar">الزيارة بتمشي إزاي</span><span class="en">How a visit goes</span></h2>
+      <p class="lead"><span class="ar">من أول رسالة لحد المتابعة بعد العلاج، كل خطوة واضحة.</span><span class="en">From the first message to the check-in after treatment, every step is clear.</span></p>
+      <ol class="steps">
+        <li><div class="n">1</div><h3><span class="ar">تحجز</span><span class="en">You book</span></h3><p><span class="ar">تختار نوع الحيوان والسبب واليوم والساعة، والطلب يوصل واتساب العيادة.</span><span class="en">Pick the pet, the reason, the day and time; the request lands on the clinic's WhatsApp.</span></p></li>
+        <li><div class="n">2</div><h3><span class="ar">العيادة تأكد</span><span class="en">The clinic confirms</span></h3><p><span class="ar">رد بتأكيد الميعاد، أو ميعاد الزيارة المنزلية والعنوان.</span><span class="en">A reply confirms the slot, or the home-visit time and address.</span></p></li>
+        <li><div class="n">3</div><h3><span class="ar">الكشف</span><span class="en">The check-up</span></h3><p><span class="ar">تشخيص وخطة علاج مكتوبة، والجرعات والأدوية بتتسجل في ملف حيوانك.</span><span class="en">Diagnosis and a written plan; doses and medicines go into your pet's record.</span></p></li>
+        <li><div class="n">4</div><h3><span class="ar">المتابعة</span><span class="en">Follow-up</span></h3><p><span class="ar">تذكير على واتساب بميعاد المتابعة أو الجرعة الجاية.</span><span class="en">A WhatsApp reminder for the follow-up or the next dose.</span></p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap svc-grid">
+      <div>
+        <h2><span class="ar">الخدمات</span><span class="en">Services</span></h2>
+        <p class="lead" style="margin-bottom:22px"><span class="ar">عيادة بيطرية متكاملة بتهتم بحيوانك بحب وخبرة، في مكان هادي ونضيف.</span><span class="en">A full-service veterinary clinic that cares for your pet with love and expertise, in a calm, clean space.</span></p>
+        <figure class="side-photo">
+          <img src="carrier.jpg" alt="Cat waiting in its carrier at the clinic" width="1200" height="1600" loading="lazy">
+          <figcaption><span class="ar">من صور العيادة نفسها</span><span class="en">From the clinic's own photos</span></figcaption>
+        </figure>
+      </div>
+      <div class="svc-list">
+        <div class="svc"><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M6 3v6a4 4 0 0 0 8 0V3"/><path d="M10 13v2a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="11" r="2"/></svg></span><div><h3><span class="ar">كشف وتشخيص</span><span class="en">Check-up and diagnosis</span></h3><p><span class="ar">كشف كامل وتشخيص واضح، وشرح للحالة بالراحة.</span><span class="en">A full examination and a clear diagnosis, explained calmly.</span></p></div><a href="#book" data-reason="checkup"><span class="ar">احجز</span><span class="en">Book</span></a></div>
+        <div class="svc"><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="m10.5 20.5 10-10a4.9 4.9 0 0 0-7-7l-10 10a4.9 4.9 0 0 0 7 7z"/><path d="m8.5 8.5 7 7"/></svg></span><div><h3><span class="ar">علاج ومتابعة</span><span class="en">Treatment and follow-up</span></h3><p><span class="ar">خطة علاج ومتابعة يوم بيوم لحد ما يخف.</span><span class="en">A treatment plan with day-by-day follow-up until recovery.</span></p></div><a href="#book" data-reason="followup"><span class="ar">احجز</span><span class="en">Book</span></a></div>
+        <div class="svc"><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M4 20 14 10"/><path d="m14 10 3-3 3 3-3 3z"/><path d="M4 20h5"/></svg></span><div><h3><span class="ar">عمليات جراحية</span><span class="en">Surgery</span></h3><p><span class="ar">عمليات القطط والكلاب، مع متابعة بعد العملية.</span><span class="en">Surgery for cats and dogs, with after-care.</span></p></div><a href="#book" data-reason="surgery"><span class="ar">استفسر</span><span class="en">Ask</span></a></div>
+        <div class="svc"><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span><div><h3><span class="ar">زيارات منزلية</span><span class="en">Home visits</span></h3><p><span class="ar">لما الحيوان مريض أو متوتر من الخروج، الدكتورة تيجي لحد البيت.</span><span class="en">When your pet is unwell or stressed by travel, the vet comes to you.</span></p></div><a href="#book" data-mode="home"><span class="ar">اطلب</span><span class="en">Request</span></a></div>
+        <div class="svc"><span class="ic"><svg class="i" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg></span><div><h3><span class="ar">جرومينج</span><span class="en">Grooming</span></h3><p><span class="ar">حمام وقص ونضافة، في نفس المكان اللي حيوانك متعود عليه.</span><span class="en">Bath, trim and tidy-up, in the place your pet already knows.</span></p></div><a href="#book" data-reason="grooming"><span class="ar">احجز</span><span class="en">Book</span></a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="book">
+    <div class="wrap book">
+      <div class="book-side">
+        <h2><span class="ar">احجز ميعاد</span><span class="en">Book a visit</span></h2>
+        <p class="lead"><span class="ar">املأ الطلب في أقل من دقيقة. بيفتح واتساب برسالة جاهزة لرقم العيادة، وأنت اللي بتبعتها.</span><span class="en">Takes under a minute. It opens WhatsApp with a ready message to the clinic's number; you press send.</span></p>
+        <h3><span class="ar">قبل ما تيجي</span><span class="en">Before you come</span></h3>
+        <ul>
+          <li><svg class="i" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg><span class="ar">القطط في شنطة مقفولة، والكلاب بالسلسلة.</span><span class="en">Cats in a closed carrier, dogs on a lead.</span></li>
+          <li><svg class="i" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg><span class="ar">هات كارت التطعيمات أو أي تحاليل قديمة.</span><span class="en">Bring the vaccination card and any earlier tests.</span></li>
+          <li><svg class="i" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg><span class="ar">لو فيه عملية، اسأل العيادة عن الصيام قبلها.</span><span class="en">For surgery, ask the clinic about fasting beforehand.</span></li>
+        </ul>
+      </div>
+      <form class="form" id="bookForm" novalidate>
+        <div class="row"><span class="legend"><span class="ar">نوع الزيارة</span><span class="en">Visit type</span></span>
+          <div class="seg" data-group="mode"><button type="button" data-v="clinic" aria-pressed="true"><span class="ar">في العيادة</span><span class="en">At the clinic</span></button><button type="button" data-v="home" aria-pressed="false"><span class="ar">زيارة منزلية</span><span class="en">Home visit</span></button></div></div>
+        <div class="row"><span class="legend"><span class="ar">الحيوان</span><span class="en">Pet</span></span>
+          <div class="seg" data-group="pet"><button type="button" data-v="cat" aria-pressed="true"><span class="ar">قطة</span><span class="en">Cat</span></button><button type="button" data-v="dog" aria-pressed="false"><span class="ar">كلب</span><span class="en">Dog</span></button><button type="button" data-v="other" aria-pressed="false"><span class="ar">غير كده</span><span class="en">Other</span></button></div></div>
+        <div class="two row">
+          <div><label for="pname"><span class="ar">اسم الحيوان</span><span class="en">Pet's name</span></label><input id="pname" autocomplete="off"></div>
+          <div><label for="reason"><span class="ar">السبب</span><span class="en">Reason</span></label>
+            <select id="reason">
+              <option value="checkup" data-ar="كشف وتشخيص" data-en="Check-up and diagnosis">كشف وتشخيص</option>
+              <option value="followup" data-ar="متابعة علاج" data-en="Treatment follow-up">متابعة علاج</option>
+              <option value="surgery" data-ar="استفسار عن عملية" data-en="Surgery enquiry">استفسار عن عملية</option>
+              <option value="grooming" data-ar="جرومينج" data-en="Grooming">جرومينج</option>
+              <option value="urgent" data-ar="حالة مستعجلة" data-en="Urgent case">حالة مستعجلة</option>
+            </select></div>
+        </div>
+        <div class="row hv" id="hvRow"><label for="addr"><span class="ar">العنوان (المنطقة والشارع)</span><span class="en">Address (area and street)</span></label><input id="addr" autocomplete="street-address"></div>
+        <div class="row"><span class="legend"><span class="ar">اليوم</span><span class="en">Day</span></span><div class="days" id="days"></div></div>
+        <div class="row"><span class="legend"><span class="ar">الساعة</span><span class="en">Time</span></span><div class="slots" id="slots"></div></div>
+        <div class="two row">
+          <div><label for="oname"><span class="ar">اسمك</span><span class="en">Your name</span></label><input id="oname" autocomplete="name"></div>
+          <div><label for="notes"><span class="ar">ملاحظة (اختياري)</span><span class="en">Note (optional)</span></label><input id="notes"></div>
+        </div>
+        <button class="btn btn-cta" type="submit" style="width:100%;justify-content:center"><svg class="i" viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/></svg><span class="ar">ابعت الطلب على واتساب</span><span class="en">Send request on WhatsApp</span></button>
+        <div class="err" id="err" role="alert"></div>
+        <p class="note"><span class="ar">المواعيد المعروضة للتجربة فقط. العيادة بتأكد الميعاد في الرد.</span><span class="en">Slots shown are for the demo; the clinic confirms the time in its reply.</span></p>
+      </form>
+    </div>
+  </section>
+
+  <section id="record">
+    <div class="wrap rec">
+      <div>
+        <h2><span class="ar">ملف لكل حيوان</span><span class="en">A record for every pet</span></h2>
+        <p class="lead"><span class="ar">كل زيارة وكل جرعة ووزن بيتسجلوا. صاحب الحيوان بيوصله رابط لملفه وتذكير قبل الميعاد الجاي، والعيادة بتشوف التاريخ كله قبل ما تكشف.</span><span class="en">Every visit, dose and weight is logged. The owner gets a link to the record and a reminder before the next visit; the clinic sees the full history before the check-up.</span></p>
+      </div>
+      <div class="card" aria-label="Example pet record">
+        <div class="card-head"><img src="poodle.jpg" alt="" width="56" height="56"><div><b><span class="ar">لولا</span><span class="en">Lola</span></b><span><span class="ar">كلبة · 3 سنين · 6.2 كجم (مثال)</span><span class="en">Dog · 3 years · 6.2 kg (example)</span></span></div></div>
+        <ul class="tl">
+          <li><time>02 Dec</time><span><span class="ar">جرومينج كامل</span><span class="en">Full grooming</span></span></li>
+          <li><time>18 Nov</time><span><span class="ar">كشف: التهاب أذن، قطرة 7 أيام</span><span class="en">Check-up: ear infection, drops for 7 days</span></span></li>
+          <li><time>25 Nov</time><span><span class="ar">متابعة: الأذن سليمة</span><span class="en">Follow-up: ear clear</span></span></li>
+        </ul>
+        <div class="due"><svg class="i" viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10 21h4"/></svg><span><span class="ar">الجرعة الجاية: 10 يناير · تذكير واتساب قبلها بيومين</span><span class="en">Next dose: 10 Jan · WhatsApp reminder two days before</span></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="tip">
+        
+        <div>
+          <div class="date"><span class="ar">من صفحة العيادة · أغسطس 2026</span><span class="en">From the clinic's page · August 2026</span></div>
+          <h3><span class="ar">الفشل الكلوي الحاد عند القطط</span><span class="en">Acute kidney failure in cats</span></h3>
+          <p class="lead"><span class="ar">العيادة بتنشر نصايح زي دي على فيسبوك. في الموقع بتتجمع في مكان واحد، وكل نصيحة جنبها زرار حجز.</span><span class="en">The clinic posts advice like this on Facebook. On the site it collects in one place, each piece next to a booking button.</span></p>
+          <a class="btn btn-line" style="margin-top:14px" href="https://www.facebook.com/p/Pet-City-Center-100089191213995/" target="_blank" rel="noopener"><span class="ar">صفحة العيادة على فيسبوك</span><span class="en">The clinic's Facebook page</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<main id="panel" aria-label="Clinic panel">
+  <div class="wrap">
+    <div class="p-top">
+      <div><h2 style="margin-bottom:4px"><span class="ar">لوحة العيادة · النهارده</span><span class="en">Clinic panel · today</span></h2><p><span class="ar">كل الأرقام هنا مثال توضيحي.</span><span class="en">All figures here are illustrative.</span></p></div>
+      <button class="btn btn-line" id="backBtn"><span class="ar">رجوع للموقع</span><span class="en">Back to the site</span></button>
+    </div>
+    <div class="kpis">
+      <div class="kpi"><span><span class="ar">مواعيد النهارده</span><span class="en">Today's visits</span></span><b>11</b></div>
+      <div class="kpi"><span><span class="ar">زيارات منزلية</span><span class="en">Home visits</span></span><b>2</b></div>
+      <div class="kpi"><span><span class="ar">طلبات جديدة على واتساب</span><span class="en">New WhatsApp requests</span></span><b>4</b></div>
+      <div class="kpi"><span><span class="ar">متابعات مستحقة الأسبوع ده</span><span class="en">Follow-ups due this week</span></span><b>9</b></div>
+    </div>
+    <div class="p-grid">
+      <div>
+        <div class="box"><h3><span class="ar">جدول اليوم</span><span class="en">Today's schedule</span></h3>
+          <div class="tblwrap"><table>
+            <thead><tr><th><span class="ar">الساعة</span><span class="en">Time</span></th><th><span class="ar">الحيوان</span><span class="en">Pet</span></th><th><span class="ar">السبب</span><span class="en">Reason</span></th><th><span class="ar">النوع</span><span class="en">Type</span></th></tr></thead>
+            <tbody>
+              <tr><td class="t">4:00 PM</td><td><span class="ar">ميشو · قطة</span><span class="en">Misho · cat</span></td><td><span class="ar">متابعة بعد عملية</span><span class="en">Post-surgery check</span></td><td><span class="tag op"><span class="ar">عملية</span><span class="en">Surgery</span></span></td></tr>
+              <tr><td class="t">5:00 PM</td><td><span class="ar">ماكس · كلب</span><span class="en">Max · dog</span></td><td><span class="ar">كشف</span><span class="en">Check-up</span></td><td><span class="tag"><span class="ar">عيادة</span><span class="en">Clinic</span></span></td></tr>
+              <tr><td class="t">6:30 PM</td><td><span class="ar">سمسم · قطة</span><span class="en">Simsim · cat</span></td><td><span class="ar">مش بتاكل من يومين</span><span class="en">Not eating for two days</span></td><td><span class="tag home"><span class="ar">منزلية · الحي الخامس</span><span class="en">Home · District 5</span></span></td></tr>
+              <tr><td class="t">8:00 PM</td><td><span class="ar">لولا · كلبة</span><span class="en">Lola · dog</span></td><td><span class="ar">جرومينج</span><span class="en">Grooming</span></td><td><span class="tag"><span class="ar">عيادة</span><span class="en">Clinic</span></span></td></tr>
+              <tr><td class="t">9:30 PM</td><td><span class="ar">بندق · قطة</span><span class="en">Bondo' · cat</span></td><td><span class="ar">متابعة علاج</span><span class="en">Treatment follow-up</span></td><td><span class="tag home"><span class="ar">منزلية · النرجس</span><span class="en">Home · Narges</span></span></td></tr>
+            </tbody></table></div>
+        </div>
+        <div class="box"><h3><span class="ar">حالات تحت العلاج</span><span class="en">Under treatment</span></h3>
+          <ul class="list">
+            <li><span><span class="ar">ميشو · بعد عملية</span><span class="en">Misho · after surgery</span><br><small><span class="ar">مضاد حيوي يوم 4 من 7</span><span class="en">Antibiotic day 4 of 7</span></small></span><small dir="ltr">4/7</small></li>
+            <li><span><span class="ar">توتو · مشكلة كلى</span><span class="en">Toto · kidney issue</span><br><small><span class="ar">محاليل كل يومين · تحليل الأسبوع الجاي</span><span class="en">Fluids every other day · blood test next week</span></small></span><small dir="ltr">2/6</small></li>
+          </ul>
+        </div>
+      </div>
+      <div>
+        <div class="box"><h3><span class="ar">تذكيرات جاهزة للإرسال</span><span class="en">Reminders ready to send</span></h3>
+          <ul class="list">
+            <li><span><span class="ar">لولا · جرعة 10 يناير</span><span class="en">Lola · dose on 10 Jan</span></span><button class="sendbtn" type="button"><span class="ar">واتساب</span><span class="en">WhatsApp</span></button></li>
+            <li><span><span class="ar">ماكس · متابعة بعد أسبوع</span><span class="en">Max · check in a week</span></span><button class="sendbtn" type="button"><span class="ar">واتساب</span><span class="en">WhatsApp</span></button></li>
+            <li><span><span class="ar">كوكي · جرومينج كل شهر</span><span class="en">Cookie · monthly grooming</span></span><button class="sendbtn" type="button"><span class="ar">واتساب</span><span class="en">WhatsApp</span></button></li>
+          </ul>
+        </div>
+        <div class="box"><h3><span class="ar">طلبات جديدة من الموقع</span><span class="en">New requests from the site</span></h3>
+          <ul class="list">
+            <li><span><span class="ar">قطة · حالة مستعجلة</span><span class="en">Cat · urgent</span><br><small><span class="ar">من 12 دقيقة</span><span class="en">12 min ago</span></small></span><span class="tag home"><span class="ar">رد الآن</span><span class="en">Reply now</span></span></li>
+            <li><span><span class="ar">كلب · كشف · بكرة 6 م</span><span class="en">Dog · check-up · tomorrow 6 pm</span></span><span class="tag"><span class="ar">أكد</span><span class="en">Confirm</span></span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer id="visit">
+  <div class="wrap">
+    <div class="f-grid">
+      <div><h3><span class="ar">بت سيتي سنتر</span><span class="en">Pet City Center</span></h3><p><span class="ar">فوق كافيه نارديني، شارع 12، التجمع الأول، القاهرة الجديدة</span><span class="en">Above Nardino café, Street 12, New Cairo 1</span></p><p style="margin-top:8px"><a href="https://maps.google.com/?cid=16002018095855283491" target="_blank" rel="noopener"><span class="ar">افتح على الخريطة</span><span class="en">Open in Maps</span></a></p></div>
+      <div><h3><span class="ar">المواعيد</span><span class="en">Hours</span></h3><p><span class="ar">لحد 11:30 بالليل</span><span class="en">Until 11:30 pm</span></p><p style="font-size:13px;color:#AFC0AD"><span class="ar">أيام وساعة الفتح بتتأكد من العيادة</span><span class="en">Opening days and time to be confirmed by the clinic</span></p></div>
+      <div><h3><span class="ar">تواصل</span><span class="en">Contact</span></h3><p><a href="tel:01150931598" dir="ltr">011 5093 1598</a></p><p><a href="https://www.facebook.com/p/Pet-City-Center-100089191213995/" target="_blank" rel="noopener">Facebook</a></p></div>
+    </div>
+    <p class="concept"><span class="ar">ده تصميم تجريبي (Concept) من O2S Labs لبت سيتي سنتر. الصور من صفحة العيادة على خرايط جوجل، وملف الحيوان وأرقام اللوحة أمثلة توضيحية.</span><span class="en">A concept by O2S Labs for Pet City Center. Photos come from the clinic's own Google Maps page; the pet record and panel figures are illustrative examples.</span></p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var html=document.documentElement, WA="201150931598";
+  var lang="ar";
+  function setLang(l){lang=l;html.lang=l;html.dir=l==="ar"?"rtl":"ltr";
+    document.querySelectorAll("option[data-ar]").forEach(function(o){o.textContent=o.dataset[l]});renderDays();}
+  document.getElementById("lang").onclick=function(){setLang(lang==="ar"?"en":"ar")};
+  var vb=document.getElementById("viewBtn");
+  function setView(p){document.body.classList.toggle("panel",p);vb.setAttribute("aria-pressed",p);window.scrollTo(0,0)}
+  vb.onclick=function(){setView(!document.body.classList.contains("panel"))};
+  document.getElementById("backBtn").onclick=function(){setView(false)};
+
+  var state={mode:"clinic",pet:"cat",day:null,slot:null};
+  document.querySelectorAll(".seg").forEach(function(g){g.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;
+    g.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});state[g.dataset.group]=b.dataset.v;
+    if(g.dataset.group==="mode"){document.getElementById("hvRow").classList.toggle("on",b.dataset.v==="home");renderSlots()}})});
+  function pick(group,v){var g=document.querySelector('.seg[data-group="'+group+'"]');g.querySelector('[data-v="'+v+'"]').click()}
+  document.querySelectorAll("[data-mode]").forEach(function(a){a.addEventListener("click",function(){pick("mode",a.dataset.mode)})});
+  document.querySelectorAll("[data-reason]").forEach(function(a){a.addEventListener("click",function(){document.getElementById("reason").value=a.dataset.reason})});
+
+  var DA=["الأحد","الاتنين","التلات","الأربع","الخميس","الجمعة","السبت"],DE=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+  var days=[];for(var i=0;i<7;i++){var d=new Date();d.setDate(d.getDate()+i);days.push(d)}
+  function renderDays(){var box=document.getElementById("days");box.innerHTML="";
+    days.forEach(function(d,i){var b=document.createElement("button");b.type="button";
+      var name=i===0?(lang==="ar"?"النهارده":"Today"):(lang==="ar"?DA[d.getDay()]:DE[d.getDay()]);
+      b.innerHTML=name+"<b>"+d.getDate()+"</b>";b.setAttribute("aria-pressed",state.day===i);
+      b.onclick=function(){state.day=i;renderDays()};box.appendChild(b)});}
+  function renderSlots(){var box=document.getElementById("slots");box.innerHTML="";state.slot=null;
+    var s=state.mode==="home"?["2:00 PM","4:00 PM","6:00 PM","8:00 PM"]:["1:00 PM","2:30 PM","4:00 PM","5:30 PM","7:00 PM","8:30 PM","10:00 PM"];
+    s.forEach(function(t){var b=document.createElement("button");b.type="button";b.textContent=t;b.setAttribute("aria-pressed","false");
+      b.onclick=function(){state.slot=t;box.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===b)})};box.appendChild(b)});}
+  renderDays();renderSlots();
+
+  document.getElementById("bookForm").addEventListener("submit",function(e){e.preventDefault();
+    var err=document.getElementById("err");err.textContent="";
+    var pn=document.getElementById("pname").value.trim(),on=document.getElementById("oname").value.trim(),addr=document.getElementById("addr").value.trim();
+    var ar=lang==="ar";
+    if(state.day===null||!state.slot){err.textContent=ar?"اختار اليوم والساعة.":"Choose a day and a time.";return}
+    if(!on){err.textContent=ar?"اكتب اسمك.":"Add your name.";document.getElementById("oname").focus();return}
+    if(state.mode==="home"&&!addr){err.textContent=ar?"اكتب العنوان للزيارة المنزلية.":"Add the address for the home visit.";document.getElementById("addr").focus();return}
+    var r=document.getElementById("reason");var reason=r.options[r.selectedIndex].dataset[lang];
+    var pets={cat:ar?"قطة":"Cat",dog:ar?"كلب":"Dog",other:ar?"حيوان تاني":"Other pet"};
+    var d=days[state.day],date=d.getDate()+"/"+(d.getMonth()+1);
+    var lines=ar?["أهلاً بت سيتي سنتر، عايز أحجز:",(state.mode==="home"?"زيارة منزلية":"كشف في العيادة")+" · "+reason,"الحيوان: "+pets[state.pet]+(pn?" ("+pn+")":""),"الميعاد: "+date+" · "+state.slot]
+      :["Hello Pet City Center, I'd like to book:",(state.mode==="home"?"Home visit":"Clinic visit")+" · "+reason,"Pet: "+pets[state.pet]+(pn?" ("+pn+")":""),"When: "+date+" · "+state.slot];
+    if(state.mode==="home")lines.push((ar?"العنوان: ":"Address: ")+addr);
+    var nt=document.getElementById("notes").value.trim();if(nt)lines.push((ar?"ملاحظة: ":"Note: ")+nt);
+    lines.push((ar?"الاسم: ":"Name: ")+on);
+    window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(lines.join("\n")),"_blank","noopener");
+  });
+})();
+</script>
+</body>
+</html>
