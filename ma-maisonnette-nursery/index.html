@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ma Maisonnette — Nursery & Preschool, Sheikh Zayed</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Nunito+Sans:wght@400;600;700&family=Noto+Naskh+Arabic:wght@500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--green:#1F4D36;--green-2:#2C6247;--lime:#9BC53D;--blush:#E8A1B3;--blush-soft:#F8E4EA;--paper:#FBF7EF;--card:#FFFFFF;--ink:#1F2A24;--muted:#5C6B61;--line:#E6DFD0;
+--serif:"Lora",Georgia,serif;--sans:"Nunito Sans",system-ui,sans-serif;--r:12px}
+html[lang=ar]{--serif:"Noto Naskh Arabic",serif;--sans:"IBM Plex Sans Arabic",system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+html[lang=ar] body{font-size:16px;line-height:1.8}
+img{max-width:100%;display:block}
+a{color:inherit}
+html[lang=en] .ar,html[lang=ar] .en{display:none!important}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--serif);font-weight:600;color:var(--green);margin:0;line-height:1.2}
+h1{font-size:clamp(36px,5vw,56px);font-weight:500;letter-spacing:-.01em}
+h2{font-size:clamp(28px,3.4vw,38px);font-weight:500}
+h3{font-size:20px}
+html[lang=ar] h1{line-height:1.5;letter-spacing:0}html[lang=ar] h2{line-height:1.5}
+p{margin:0}
+.fr{font-family:"Lora",serif;font-weight:500;color:var(--green-2)}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--blush);outline-offset:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;border:1.5px solid var(--green);background:var(--green);color:#fff;font-weight:600;text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
+.btn:hover{background:var(--green-2)}
+.btn.ghost{background:transparent;color:var(--green)}
+.btn.ghost:hover{background:#fff}
+.btn svg{width:18px;height:18px}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(251,247,239,.96);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand svg{width:34px;height:34px;flex:none}
+.brand b{font-family:"Lora",serif;font-weight:600;font-size:20px;color:var(--green)}
+.brand small{display:block;font-size:12px;color:var(--muted);line-height:1.2}
+nav.links{display:flex;gap:24px;font-weight:600;font-size:15px}
+nav.links a{text-decoration:none;color:var(--muted)}
+nav.links a:hover{color:var(--green)}
+.tools{display:flex;align-items:center;gap:8px}
+.seg{display:flex;border:1px solid var(--line);border-radius:999px;padding:4px;background:#fff}
+.seg button{border:0;background:none;padding:0 14px;min-height:36px;border-radius:999px;font-size:14px;font-weight:600;color:var(--muted);cursor:pointer}
+.seg button[aria-selected=true]{background:var(--green);color:#fff}
+.lang{min-width:44px;min-height:44px;border-radius:999px;border:1px solid var(--line);background:#fff;font-weight:600;color:var(--green);cursor:pointer}
+
+/* hero */
+.hero{padding:56px 0 72px}
+.hero .grid{display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:center}
+.hero .fr{font-size:19px;margin-bottom:12px}
+.hero p.lead{font-size:19px;color:var(--muted);margin:20px 0 32px;max-width:30em}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:36px;padding-top:24px;border-top:1px solid var(--line);font-size:15px;color:var(--muted)}
+.facts b{display:block;font-weight:600;color:var(--ink);font-size:16px}
+.hero figure{margin:0;position:relative}
+.hero figure img{width:100%;height:auto;aspect-ratio:4/3.1;object-fit:cover;border-radius:var(--r)}
+.hero figcaption{position:absolute;inset-inline-start:-20px;bottom:-20px;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:12px 16px;font-size:14px;color:var(--muted);max-width:260px}
+.hero figcaption b{color:var(--green)}
+
+section{padding:80px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:36px}
+.head p{color:var(--muted);max-width:34em}
+
+/* the house */
+.house{background:#fff;border-block:1px solid var(--line)}
+.mosaic{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:130px;gap:12px}
+.mosaic figure{margin:0;position:relative;overflow:hidden;border-radius:var(--r)}
+.mosaic img{width:100%;height:100%;object-fit:cover}
+.mosaic figcaption{position:absolute;inset-inline-start:10px;bottom:10px;background:rgba(255,255,255,.94);border-radius:8px;padding:4px 10px;font-size:13px;font-weight:600;color:var(--green)}
+.m1{grid-column:1/6;grid-row:span 3}.m2{grid-column:6/10;grid-row:span 2}.m3{grid-column:10/13;grid-row:span 2}
+.m4{grid-column:6/9;grid-row:span 2}.m5{grid-column:9/13;grid-row:span 2}.m6{grid-column:1/6;grid-row:span 1}
+.m6{display:flex;align-items:center;padding:0 20px;background:var(--blush-soft);color:var(--green);font-family:var(--serif);font-size:19px}
+
+/* programmes */
+.prog{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px}
+.prog ol{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.prog li{display:grid;grid-template-columns:120px 1fr;gap:20px;padding:24px 0;border-bottom:1px solid var(--line)}
+.prog li .age{font-family:"Lora",serif;font-size:15px;color:var(--green);font-weight:600}
+.prog li h3{margin-bottom:4px}
+.prog li p{color:var(--muted);font-size:16px}
+.prog aside img{border-radius:var(--r);width:100%;aspect-ratio:4/3;object-fit:cover}
+.prog aside p{margin-top:12px;font-size:14px;color:var(--muted)}
+
+/* day */
+.day{background:var(--green);color:#E9F0EA}
+.day h2{color:#fff}
+.day .head p{color:#C9D8CD}
+.timeline{display:grid;grid-template-columns:repeat(6,1fr);border-top:2px solid var(--lime)}
+.timeline div{padding:18px 16px 0 0}
+html[lang=ar] .timeline div{padding:18px 0 0 16px}
+.timeline time{display:block;font-family:"Lora",serif;font-size:22px;color:#fff;margin-bottom:6px}
+.timeline span{font-size:15px;line-height:1.5;display:block}
+.day small{display:block;margin-top:28px;color:#A9BEB0;font-size:13px}
+
+/* visit */
+.visit .grid{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:start}
+.visit ul{margin:24px 0 0;padding:0;list-style:none}
+.visit ul li{display:flex;gap:12px;padding:10px 0;color:var(--muted)}
+.visit ul svg{flex:none;width:22px;height:22px;color:var(--green);margin-top:2px}
+form{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+.field{margin-bottom:18px}
+input,select,textarea{width:100%;min-height:48px;border:1.5px solid var(--line);border-radius:10px;padding:10px 14px;background:var(--paper)}
+input:focus,select:focus,textarea:focus{border-color:var(--green);outline:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{margin:0;font-weight:600}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips input+span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1.5px solid var(--line);border-radius:999px;cursor:pointer;font-size:15px;background:var(--paper)}
+.chips input:checked+span{border-color:var(--green);background:var(--green);color:#fff}
+.chips input:focus-visible+span{outline:3px solid var(--blush);outline-offset:2px}
+.hint{font-size:13px;color:var(--muted);margin-top:12px}
+
+/* carnet */
+.carnet{background:#fff;border-block:1px solid var(--line)}
+.carnet .grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.phone{max-width:360px;margin-inline:auto;border:1px solid var(--line);border-radius:28px;padding:20px;background:var(--paper)}
+.phone header{position:static;background:none;border:0;display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;font-size:14px;color:var(--muted)}
+.phone header b{font-family:var(--serif);color:var(--green);font-size:18px}
+.entry{display:grid;grid-template-columns:56px 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--line);font-size:15px}
+.entry time{font-weight:600;color:var(--green)}
+.entry p{color:var(--muted)}
+.entry img{margin-top:8px;border-radius:10px;aspect-ratio:16/10;object-fit:cover}
+.carnet ul{padding:0;margin:20px 0 0;list-style:none}
+.carnet li{padding:12px 0;border-bottom:1px solid var(--line);color:var(--muted)}
+.carnet li b{font-weight:600;color:var(--ink)}
+
+/* find */
+.find .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:stretch}
+.find img{border-radius:var(--r);width:100%;height:100%;min-height:280px;object-fit:cover}
+.find dl{margin:24px 0 28px;display:grid;grid-template-columns:auto 1fr;gap:12px 24px}
+.find dt{font-weight:600}
+.find dd{margin:0;color:var(--muted)}
+footer{padding:40px 0 56px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.concept{margin-top:12px;font-size:13px}
+
+/* panel */
+#dash{display:none;padding:40px 0 80px}
+body.dash #site{display:none}body.dash #dash{display:block}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:24px 0}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px}
+.kpi b{display:block;font-family:"Lora",serif;font-size:32px;color:var(--green);font-weight:600;line-height:1.2}
+.kpi span{font-size:14px;color:var(--muted)}
+.panels{display:grid;grid-template-columns:1.3fr 1fr;gap:16px}
+.box{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px;min-width:0}
+.box h3{font-size:18px;margin-bottom:12px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:start;font-size:13px;color:var(--muted);font-weight:600;padding:8px 8px 8px 0;border-bottom:1px solid var(--line)}
+td{padding:10px 8px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+html[lang=ar] th,html[lang=ar] td{padding-inline:0 8px}
+.st{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:999px;background:var(--blush-soft);color:#8A3550;white-space:nowrap}
+.st.ok{background:#E5F0DA;color:#3C5E17}
+.st.wait{background:#F3EEE2;color:#6B5A2E}
+.bars div{display:grid;grid-template-columns:130px 1fr 56px;gap:12px;align-items:center;padding:8px 0;font-size:15px}
+.bars i{display:block;height:10px;border-radius:5px;background:var(--line);position:relative;overflow:hidden}
+.bars i::after{content:"";position:absolute;inset:0;width:var(--w);background:var(--green);border-radius:5px}
+html[lang=ar] .bars i::after{inset-inline-start:0;inset-inline-end:auto;right:0;left:auto}
+.bars small{color:var(--muted);text-align:end}
+.note-ill{font-size:13px;color:var(--muted);margin-top:20px}
+.table-scroll{overflow-x:auto}
+
+@media (max-width:900px){
+ nav.links{display:none}
+ .hero .grid,.prog,.visit .grid,.carnet .grid,.find .grid,.panels{grid-template-columns:1fr;gap:36px}
+ .hero{padding:32px 0 56px}
+ .hero figcaption{inset-inline-start:12px;bottom:12px}
+ .mosaic{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px}
+ .mosaic figure{grid-column:auto!important;grid-row:span 1!important}
+ .mosaic .m1{grid-column:1/3!important;grid-row:span 2!important}
+ .m6{grid-column:1/3!important;padding:16px 20px}
+ .timeline{grid-template-columns:repeat(2,1fr);border-top:0}
+ .timeline div{border-top:2px solid var(--lime);padding:14px 12px 18px 0}
+ .kpis{grid-template-columns:repeat(2,1fr)}
+ section{padding:56px 0}
+ .head{display:block}.head p{margin-top:12px}
+}
+@media (max-width:520px){
+ .wrap{padding:0 20px}
+ .brand small{display:none}
+ .bar{flex-wrap:wrap;height:auto;padding-block:10px;row-gap:8px}
+ .tools{width:100%;justify-content:space-between}
+ .seg button{padding:0 10px;font-size:13px}
+ .row{grid-template-columns:1fr}
+ .prog li{grid-template-columns:1fr;gap:4px}
+ .bars div{grid-template-columns:96px 1fr 44px}
+ form{padding:20px}
+ .find dl{grid-template-columns:1fr;gap:2px 0}.find dd{margin-bottom:10px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top" aria-label="Ma Maisonnette">
+   <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 19 20 6l16 13" fill="none" stroke="#1F4D36" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 18v15h18V18" fill="none" stroke="#9BC53D" stroke-width="2.6" stroke-linejoin="round"/><circle cx="20" cy="25" r="3.2" fill="#E8A1B3"/></svg>
+   <span><b>Ma Maisonnette</b><small><span class="en">Nursery &amp; preschool · Sheikh Zayed</span><span class="ar">حضانة وما قبل المدرسة · الشيخ زايد</span></small></span>
+  </a>
+  <nav class="links" aria-label="Sections">
+   <a href="#house"><span class="en">The house</span><span class="ar">المكان</span></a>
+   <a href="#programmes"><span class="en">Programmes</span><span class="ar">البرامج</span></a>
+   <a href="#visit"><span class="en">Book a visit</span><span class="ar">احجزوا زيارة</span></a>
+   <a href="#find"><span class="en">Find us</span><span class="ar">العنوان</span></a>
+  </nav>
+  <div class="tools">
+   <div class="seg" role="tablist" aria-label="View"><button role="tab" data-view="site" aria-selected="true"><span class="en">Website</span><span class="ar">الموقع</span></button><button role="tab" data-view="dash" aria-selected="false"><span class="en">Nursery panel</span><span class="ar">لوحة الحضانة</span></button></div>
+   <button class="lang" id="lang" type="button" aria-label="Switch language">ع</button>
+  </div>
+ </div>
+</header>
+
+<main id="site">
+ <div class="hero" id="top">
+  <div class="wrap grid">
+   <div>
+    <p class="fr">Maternelle francophone</p>
+    <h1><span class="en">A small house where little ones grow at their own pace</span><span class="ar">بيت صغير يكبر فيه أطفالكم على مهلهم</span></h1>
+    <p class="lead"><span class="en">A French-speaking nursery and preschool for children from 3 months to 5 years, with bright classrooms that open onto our own garden in Beverly Hills, Sheikh Zayed.</span><span class="ar">حضانة وما قبل المدرسة بالفرنساوي للأطفال من 3 شهور لحد 5 سنين، فصولها منوّرة وبتفتح على جنينة الحضانة في بيفرلي هيلز، الشيخ زايد.</span></p>
+    <div class="cta">
+     <a class="btn" href="#visit"><span class="en">Book a visit</span><span class="ar">احجزوا زيارة</span></a>
+     <a class="btn ghost" id="waTop" href="https://wa.me/201101234377" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3a.5.5 0 0 0 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.5-.3Z"/></svg><bdi dir="ltr">011 0123 4377</bdi></a>
+    </div>
+    <div class="facts">
+     <div><b><span class="en">3 months – 5 years</span><span class="ar">من 3 شهور لـ 5 سنين</span></b><span class="en">Nursery &amp; preschool</span><span class="ar">حضانة وما قبل المدرسة</span></div>
+     <div><b>Français · English</b><span class="en">Every day</span><span class="ar">كل يوم</span></div>
+     <div><b><span class="en">Saturdays too</span><span class="ar">والسبت كمان</span></b><span class="en">Full day, 8 AM – 4 PM</span><span class="ar">يوم كامل 8 ص – 4 م</span></div>
+    </div>
+   </div>
+   <figure>
+    <img src="classroom.jpg" alt="A Ma Maisonnette classroom with blue tables and low shelves, glass wall onto the garden" width="1550" height="1060">
+    <figcaption><b><span class="en">Our classroom</span><span class="ar">فصلنا</span></b> — <span class="en">low shelves, real books, the garden right outside.</span><span class="ar">رفوف واطية وكتب حقيقية، والجنينة قدام الباب.</span></figcaption>
+   </figure>
+  </div>
+ </div>
+
+ <section class="house" id="house">
+  <div class="wrap">
+   <div class="head">
+    <h2><span class="en">Inside the house</span><span class="ar">جوّه البيت</span></h2>
+    <p><span class="en">Everything is at a child's height: shelves they can reach, chairs their size, a garden they can run in. These are photos of the nursery as it is.</span><span class="ar">كل حاجة على قد الطفل: رفوف يوصلها، كراسي على مقاسه، وجنينة يجري فيها. دي صور الحضانة زي ما هي.</span></p>
+   </div>
+   <div class="mosaic">
+    <figure class="m1"><img src="garden.jpg" alt="Garden with a playhouse, slides and soft mats" loading="lazy"><figcaption><span class="en">The garden</span><span class="ar">الجنينة</span></figcaption></figure>
+    <figure class="m2"><img src="library.jpg" alt="House-shaped bookshelf and cubbies on a shapes rug" loading="lazy"><figcaption><span class="en">Reading corner</span><span class="ar">ركن القراءة</span></figcaption></figure>
+    <figure class="m3"><img src="softplay.jpg" alt="Soft play room with foam blocks" loading="lazy"><figcaption><span class="en">Soft play</span><span class="ar">غرفة اللعب</span></figcaption></figure>
+    <figure class="m4"><img src="dining.jpg" alt="Dining table with red gingham cloth and small chairs" loading="lazy"><figcaption><span class="en">Lunch table</span><span class="ar">ترابيزة الغدا</span></figcaption></figure>
+    <figure class="m5"><img src="playground.jpg" alt="Wooden climbing frame and swings on grass" loading="lazy"><figcaption><span class="en">Climbing frame</span><span class="ar">ألعاب التسلق</span></figcaption></figure>
+    <div class="m6"><span class="en">« Une petite maison » — that is the whole idea</span><span class="ar">« بيت صغير » — ودي الفكرة كلها</span></div>
+   </div>
+  </div>
+ </section>
+
+ <section id="programmes">
+  <div class="wrap prog">
+   <div>
+    <h2><span class="en">Programmes</span><span class="ar">البرامج</span></h2>
+    <p style="color:var(--muted);margin-top:12px"><span class="en">Ask us for this year's groups, hours and fees when you visit.</span><span class="ar">اسألونا عن مجموعات السنة دي والمواعيد والمصاريف وقت الزيارة.</span></p>
+    <aside style="margin-top:28px"><img src="letters.jpg" alt="Classroom with hanging letters and a colourful rug" loading="lazy"><p><span class="en">Letters, shapes and colours hang where children can see them.</span><span class="ar">الحروف والأشكال والألوان متعلقة قدام عين الطفل.</span></p></aside>
+   </div>
+   <ol>
+    <li><span class="age"><span class="en">From 3 months</span><span class="ar">من 3 شهور</span></span><div><h3><span class="en">Nursery</span><span class="ar">الحضانة</span></h3><p><span class="en">Small groups, a calm routine and a daily note home, so you know how the day went.</span><span class="ar">مجموعات صغيرة وروتين هادي ونوتة يومية للأهل تعرفوا منها اليوم عدّى إزاي.</span></p></div></li>
+    <li><span class="age"><span class="en">Up to 5 years</span><span class="ar">لحد 5 سنين</span></span><div><h3><span class="en">Preschool</span><span class="ar">ما قبل المدرسة</span></h3><p><span class="en">A Montessori-inspired room in French and English: practical life, early letters and numbers, and lots of time outdoors.</span><span class="ar">فصل مستوحى من مونتيسوري بالفرنساوي والإنجليزي: مهارات الحياة، أول الحروف والأرقام، ووقت كتير برّه.</span></p></div></li>
+    <li><span class="age"><span class="en">Saturdays</span><span class="ar">السبت</span></span><div><h3><span class="en">Saturday nursery day</span><span class="ar">يوم السبت في الحضانة</span></h3><p><span class="en">A full day from 8 AM to 4 PM with learning, activities and care, added at parents' request.</span><span class="ar">يوم كامل من 8 الصبح لـ 4 العصر فيه تعليم وأنشطة ورعاية، اتضاف بطلب من الأهالي.</span></p></div></li>
+    <li><span class="age"><span class="en">Holidays</span><span class="ar">الإجازات</span></span><div><h3><span class="en">Camps &amp; French clubs</span><span class="ar">الكامبات ونوادي الفرنساوي</span></h3><p><span class="en">Seasonal camps and French sessions when they run; dates go up on our Instagram.</span><span class="ar">كامبات موسمية وحصص فرنساوي لما تكون متاحة، والمواعيد بتتعلن على إنستجرام.</span></p></div></li>
+   </ol>
+  </div>
+ </section>
+
+ <section class="day">
+  <div class="wrap">
+   <div class="head">
+    <h2><span class="en">A day at the house</span><span class="ar">يوم في البيت</span></h2>
+    <p><span class="en">An example of how a preschool day can run. Your child's group shares its own timetable.</span><span class="ar">مثال لشكل يوم ما قبل المدرسة. كل مجموعة ليها جدولها.</span></p>
+   </div>
+   <div class="timeline">
+    <div><time>8:00</time><span class="en">Arrival in the garden, a calm goodbye</span><span class="ar">الوصول في الجنينة ووداع هادي</span></div>
+    <div><time>9:00</time><span class="en">Circle time: bonjour, songs, the day's plan</span><span class="ar">حلقة الصباح: bonjour وأغاني وخطة اليوم</span></div>
+    <div><time>9:45</time><span class="en">Work time at the shelves</span><span class="ar">وقت الشغل على الرفوف</span></div>
+    <div><time>11:00</time><span class="en">Outside: climbing, sand, running</span><span class="ar">برّه: تسلق ورمل وجري</span></div>
+    <div><time>12:30</time><span class="en">Lunch together at the long table</span><span class="ar">الغدا سوا على الترابيزة الطويلة</span></div>
+    <div><time>1:30</time><span class="en">Rest, stories, then pick-up</span><span class="ar">راحة وحكايات وبعدين الاستلام</span></div>
+   </div>
+   <small><span class="en">Times are illustrative.</span><span class="ar">المواعيد توضيحية.</span></small>
+  </div>
+ </section>
+
+ <section class="visit" id="visit">
+  <div class="wrap grid">
+   <div>
+    <h2><span class="en">Come and see the house</span><span class="ar">تعالوا شوفوا البيت</span></h2>
+    <p style="color:var(--muted);margin-top:12px"><span class="en">Pick a morning, tell us a little about your child, and we'll confirm on WhatsApp.</span><span class="ar">اختاروا صباح، احكولنا شوية عن طفلكم، وهنأكد معاكم على واتساب.</span></p>
+    <ul>
+     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><span class="en">A 30-minute tour of the classrooms and garden</span><span class="ar">جولة 30 دقيقة في الفصول والجنينة</span></span></li>
+     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><span class="en">Meet the teacher of your child's age group</span><span class="ar">تقابلوا مدرّسة مجموعة طفلكم</span></span></li>
+     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><span class="en">Children are welcome to come along</span><span class="ar">الأطفال أهلًا بيهم ييجوا معاكم</span></span></li>
+    </ul>
+   </div>
+   <form id="visitForm" novalidate>
+    <div class="field"><span class="lbl" style="display:block;font-size:14px;font-weight:700;margin-bottom:8px"><span class="en">Interested in</span><span class="ar">مهتمين بـ</span></span>
+     <div class="chips" id="progChips">
+      <label><input type="radio" name="prog" value="Nursery|الحضانة" checked><span><span class="en">Nursery</span><span class="ar">الحضانة</span></span></label>
+      <label><input type="radio" name="prog" value="Preschool|ما قبل المدرسة"><span><span class="en">Preschool</span><span class="ar">ما قبل المدرسة</span></span></label>
+      <label><input type="radio" name="prog" value="Saturday day|يوم السبت"><span><span class="en">Saturday day</span><span class="ar">يوم السبت</span></span></label>
+      <label><input type="radio" name="prog" value="Camp|كامب"><span><span class="en">Camp</span><span class="ar">كامب</span></span></label>
+     </div>
+    </div>
+    <div class="row">
+     <div class="field"><label for="child"><span class="en">Child's first name</span><span class="ar">اسم الطفل</span></label><input id="child" autocomplete="off"></div>
+     <div class="field"><label for="age"><span class="en">Age</span><span class="ar">السن</span></label>
+      <select id="age"><option value="Under 1|أقل من سنة">Under 1 · أقل من سنة</option><option value="1–2 years|سنة لسنتين">1–2 · سنة–سنتين</option><option value="2–3 years|2–3 سنين">2–3 · 2–3 سنين</option><option value="3–4 years|3–4 سنين">3–4 · 3–4 سنين</option><option value="4–5 years|4–5 سنين">4–5 · 4–5 سنين</option></select></div>
+    </div>
+    <div class="row">
+     <div class="field"><label for="day"><span class="en">Visit day</span><span class="ar">يوم الزيارة</span></label><select id="day"></select></div>
+     <div class="field"><label for="time"><span class="en">Time</span><span class="ar">الساعة</span></label><select id="time"><option>9:30</option><option>10:30</option><option>11:30</option></select></div>
+    </div>
+    <div class="row">
+     <div class="field"><label for="parent"><span class="en">Your name</span><span class="ar">اسمك</span></label><input id="parent" autocomplete="name"></div>
+     <div class="field"><label for="start"><span class="en">Hoping to start</span><span class="ar">عايزين نبدأ</span></label><select id="start"><option value="As soon as possible|في أقرب وقت">ASAP · في أقرب وقت</option><option value="February 2027|فبراير 2027">Feb 2027 · فبراير</option><option value="September 2027|سبتمبر 2027">Sep 2027 · سبتمبر</option></select></div>
+    </div>
+    <button class="btn" type="submit" style="width:100%"><span class="en">Send visit request on WhatsApp</span><span class="ar">ابعتوا طلب الزيارة على واتساب</span></button>
+    <p class="hint"><span class="en">Opens WhatsApp with your request written out, to 011 0123 4377. Nothing is sent until you press send.</span><span class="ar">بيفتح واتساب والطلب مكتوب، على 01101234377. مفيش حاجة بتتبعت غير لما تضغطوا إرسال.</span></p>
+   </form>
+  </div>
+ </section>
+
+ <section class="carnet">
+  <div class="wrap grid">
+   <div>
+    <p class="fr">Le carnet du jour</p>
+    <h2><span class="en">The day's note, on your phone</span><span class="ar">نوتة اليوم على موبايلكم</span></h2>
+    <p style="color:var(--muted);margin-top:12px"><span class="en">Instead of scattered messages, each family gets one simple page per day from the teacher: meals, sleep, what they did, a photo.</span><span class="ar">بدل رسايل متفرقة، كل عيلة بتوصلها صفحة واحدة بسيطة كل يوم من المدرّسة: الأكل والنوم وعملوا إيه وصورة.</span></p>
+    <ul>
+     <li><b><span class="en">Teachers</span><span class="ar">المدرّسات</span></b> — <span class="en">tick meals and nap in a few taps from a tablet.</span><span class="ar">يعلّموا الأكل والنوم بكام لمسة من التابلت.</span></li>
+     <li><b><span class="en">Parents</span><span class="ar">الأهل</span></b> — <span class="en">open it from a link, no app to install.</span><span class="ar">يفتحوها من لينك، من غير تطبيق.</span></li>
+     <li><b><span class="en">The office</span><span class="ar">الإدارة</span></b> — <span class="en">sees who is in today and which notes are still to send.</span><span class="ar">تشوف مين حاضر النهارده وأنهي نوتة لسه متبعتتش.</span></li>
+    </ul>
+   </div>
+   <div class="phone" aria-label="Example daily note">
+    <header><b>Lina · <span class="en">Tuesday</span><span class="ar">الثلاثاء</span></b><span class="en">Preschool</span><span class="ar">ما قبل المدرسة</span></header>
+    <div class="entry"><time>9:10</time><p><span class="en">Arrived happy, straight to the reading corner.</span><span class="ar">وصلت مبسوطة وراحت على ركن القراءة على طول.</span></p></div>
+    <div class="entry"><time>11:00</time><div><p><span class="en">Garden time: slide and sand.</span><span class="ar">وقت الجنينة: زحليقة ورمل.</span></p><img src="garden-table.jpg" alt="Classroom table by the glass wall onto the garden" loading="lazy"></div></div>
+    <div class="entry"><time>12:30</time><p><span class="en">Lunch: ate most of it. Water: 2 cups.</span><span class="ar">الغدا: كلت أغلبه. مية: كوبايتين.</span></p></div>
+    <div class="entry"><time>1:30</time><p><span class="en">Rest 40 min. Learned «le chat».</span><span class="ar">نامت 40 دقيقة. اتعلمت «le chat».</span></p></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="find" id="find">
+  <div class="wrap grid">
+   <div>
+    <h2><span class="en">Find us</span><span class="ar">العنوان</span></h2>
+    <dl>
+     <dt><span class="en">Address</span><span class="ar">العنوان</span></dt><dd><span class="en">4Mix Mall – A18, Beverly Hills, Second Al Sheikh Zayed</span><span class="ar">4Mix مول – A18، بيفرلي هيلز، الشيخ زايد الثانية</span></dd>
+     <dt><span class="en">Phone</span><span class="ar">التليفون</span></dt><dd dir="ltr" style="text-align:start">011 0123 4377</dd>
+     <dt><span class="en">Opens</span><span class="ar">بنفتح</span></dt><dd><span class="en">8 AM · Saturday full day 8 AM – 4 PM</span><span class="ar">8 الصبح · السبت يوم كامل 8 ص – 4 م</span></dd>
+    </dl>
+    <div class="cta" style="display:flex;flex-wrap:wrap;gap:12px">
+     <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Ma+Maisonnette+Nursery+Sheikh+Zayed" target="_blank" rel="noopener"><span class="en">Open in Google Maps</span><span class="ar">افتحوا على خرائط جوجل</span></a>
+     <a class="btn ghost" href="https://www.instagram.com/mamaisonnette_/" target="_blank" rel="noopener">Instagram</a>
+    </div>
+   </div>
+   <img src="front.jpg" alt="The Ma Maisonnette building with its green sign and garden" loading="lazy">
+  </div>
+ </section>
+</main>
+
+<main id="dash">
+ <div class="wrap">
+  <h2><span class="en">Nursery panel</span><span class="ar">لوحة الحضانة</span></h2>
+  <p style="color:var(--muted);margin-top:8px"><span class="en">What the office would see each morning. All names and figures below are illustrative.</span><span class="ar">اللي الإدارة هتشوفه كل صبح. كل الأسامي والأرقام تحت توضيحية.</span></p>
+  <div class="kpis">
+   <div class="kpi"><b>41</b><span class="en">Children in today</span><span class="ar">أطفال حاضرين النهارده</span></div>
+   <div class="kpi"><b>6</b><span class="en">New visit requests</span><span class="ar">طلبات زيارة جديدة</span></div>
+   <div class="kpi"><b>3</b><span class="en">Visits this week</span><span class="ar">زيارات الأسبوع ده</span></div>
+   <div class="kpi"><b>9</b><span class="en">Day notes still to send</span><span class="ar">نوتات لسه متبعتتش</span></div>
+  </div>
+  <div class="panels">
+   <div class="box">
+    <h3><span class="en">Visit requests</span><span class="ar">طلبات الزيارة</span></h3>
+    <div class="table-scroll"><table>
+     <thead><tr><th><span class="en">Family</span><span class="ar">العيلة</span></th><th><span class="en">Child</span><span class="ar">الطفل</span></th><th><span class="en">Visit</span><span class="ar">الزيارة</span></th><th><span class="en">Status</span><span class="ar">الحالة</span></th></tr></thead>
+     <tbody>
+      <tr><td>Nour H.</td><td><span class="en">Preschool · 3y</span><span class="ar">ما قبل المدرسة · 3 سنين</span></td><td><span class="en">Wed 9:30</span><span class="ar">الأربع 9:30</span></td><td><span class="st ok"><span class="en">Confirmed</span><span class="ar">متأكد</span></span></td></tr>
+      <tr><td>Karim S.</td><td><span class="en">Nursery · 10m</span><span class="ar">حضانة · 10 شهور</span></td><td><span class="en">Thu 10:30</span><span class="ar">الخميس 10:30</span></td><td><span class="st"><span class="en">To call</span><span class="ar">نكلمه</span></span></td></tr>
+      <tr><td>Mariam A.</td><td><span class="en">Saturday · 4y</span><span class="ar">السبت · 4 سنين</span></td><td><span class="en">Sat 9:30</span><span class="ar">السبت 9:30</span></td><td><span class="st ok"><span class="en">Confirmed</span><span class="ar">متأكد</span></span></td></tr>
+      <tr><td>Youssef T.</td><td><span class="en">Preschool · 2y</span><span class="ar">ما قبل المدرسة · سنتين</span></td><td>—</td><td><span class="st wait"><span class="en">Waitlist</span><span class="ar">قايمة انتظار</span></span></td></tr>
+     </tbody>
+    </table></div>
+   </div>
+   <div class="box">
+    <h3><span class="en">Places by group</span><span class="ar">الأماكن حسب المجموعة</span></h3>
+    <div class="bars">
+     <div><span class="en">Babies</span><span class="ar">الرُضّع</span><i style="--w:75%"></i><small>6/8</small></div>
+     <div><span class="en">Toddlers</span><span class="ar">الصغيرين</span><i style="--w:92%"></i><small>11/12</small></div>
+     <div><span class="en">Petite section</span><span class="ar">Petite section</span><i style="--w:100%"></i><small>14/14</small></div>
+     <div><span class="en">Moyenne section</span><span class="ar">Moyenne section</span><i style="--w:71%"></i><small>10/14</small></div>
+    </div>
+    <h3 style="margin-top:24px"><span class="en">Today</span><span class="ar">النهارده</span></h3>
+    <table>
+     <tbody>
+      <tr><td><span class="en">Absent, parents told us</span><span class="ar">غياب بإبلاغ الأهل</span></td><td>3</td></tr>
+      <tr><td><span class="en">Late pick-up after 4 PM</span><span class="ar">استلام متأخر بعد 4</span></td><td>2</td></tr>
+      <tr><td><span class="en">Fees due this week</span><span class="ar">مصاريف مستحقة الأسبوع ده</span></td><td>5</td></tr>
+     </tbody>
+    </table>
+   </div>
+  </div>
+  <p class="note-ill"><span class="en">Group names and capacities are examples; we would set them up with you.</span><span class="ar">أسامي المجموعات والأعداد أمثلة، بنظبطها معاكم.</span></p>
+ </div>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div>Ma Maisonnette · <span class="en">Nursery &amp; preschool, Sheikh Zayed</span><span class="ar">حضانة وما قبل المدرسة، الشيخ زايد</span></div>
+  <p class="concept"><span class="en">A concept by O2S Labs for Ma Maisonnette. Photos are the nursery's own from its Google Maps page; the day plan, daily note and panel figures are illustrative examples.</span><span class="ar">ده تصميم تجريبي (Concept) من O2S Labs لـ Ma Maisonnette. الصور من صفحة الحضانة على خرائط جوجل، وجدول اليوم والنوتة اليومية وأرقام اللوحة أمثلة توضيحية.</span></p>
+ </div>
+</footer>
+
+<script>
+const H=document.documentElement,WA="201101234377";
+const ar=()=>H.lang==="ar";
+const pick=v=>{const [e,a]=v.split("|");return ar()&&a?a:e};
+function days(){const s=document.getElementById("day"),cur=s.value;s.innerHTML="";const d=new Date();let n=0;
+ const en=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],arD=["الأحد","الاثنين","الثلاثاء","الأربعاء","الخميس","الجمعة","السبت"];
+ while(s.options.length<6){d.setDate(d.getDate()+1);if(d.getDay()===5)continue;const o=document.createElement("option");
+  o.value=d.toISOString().slice(0,10);o.textContent=(ar()?arD:en)[d.getDay()]+" "+d.getDate()+"/"+(d.getMonth()+1);s.appendChild(o)}
+ if(cur)s.value=cur}
+days();
+document.getElementById("lang").addEventListener("click",()=>{H.lang=ar()?"en":"ar";H.dir=ar()?"rtl":"ltr";document.getElementById("lang").textContent=ar()?"EN":"ع";days()});
+document.querySelectorAll("[data-view]").forEach(b=>b.addEventListener("click",()=>{
+ document.querySelectorAll("[data-view]").forEach(x=>x.setAttribute("aria-selected",x===b));
+ document.body.classList.toggle("dash",b.dataset.view==="dash");window.scrollTo(0,0)}));
+document.querySelectorAll("nav.links a,.hero a[href^='#']").forEach(a=>a.addEventListener("click",()=>{if(document.body.classList.contains("dash"))document.querySelector("[data-view=site]").click()}));
+document.getElementById("visitForm").addEventListener("submit",e=>{e.preventDefault();
+ const g=id=>document.getElementById(id),prog=pick(document.querySelector("[name=prog]:checked").value),
+  day=g("day").selectedOptions[0].textContent,child=g("child").value.trim(),parent=g("parent").value.trim();
+ const t=ar()
+  ?`أهلاً Ma Maisonnette، حابين نحجز زيارة للحضانة.\nالبرنامج: ${prog}\nالطفل: ${child||"—"} (${pick(g("age").value)})\nالزيارة: ${day} الساعة ${g("time").value}\nعايزين نبدأ: ${pick(g("start").value)}\nالاسم: ${parent||"—"}`
+  :`Bonjour Ma Maisonnette, we'd like to book a visit.\nProgramme: ${prog}\nChild: ${child||"—"} (${pick(g("age").value)})\nVisit: ${day} at ${g("time").value}\nHoping to start: ${pick(g("start").value)}\nName: ${parent||"—"}`;
+ window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(t),"_blank","noopener")});
+</script>
+<!-- o2s-beacon --><script>(function(){try{if(/[?&]team=1/.test(location.search))localStorage.setItem("o2s_team","1");if(localStorage.getItem("o2s_team")||navigator.webdriver||/Headless/i.test(navigator.userAgent)||location.protocol==="file:"||/^(localhost|127\.)/.test(location.hostname))return;navigator.sendBeacon("https://o2s-hooks.otwoslabs.workers.dev/t",JSON.stringify({d:"ma-maisonnette-nursery",p:location.pathname,r:document.referrer}))}catch(e){}})();</script></body>
+</html>
