@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Pet Shine · بت شاين — عيادة بيطرية في مدينة نصر</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#FBF6EE; --paper-2:#F4ECDF; --ink:#1C2340; --muted:#5E6275; --line:#E9DFD0;
+  --red:#B8231B; --red-ink:#951B14; --sun:#F29A1F; --white:#fff; --ok:#2F6B3A;
+  --head:"Baloo Bhaijaan 2",system-ui,sans-serif; --body:"IBM Plex Sans Arabic",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{font-family:var(--body);background:var(--paper);color:var(--ink);font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased}
+html[lang=en] body{font-size:16px;line-height:1.6}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+html[lang=ar] .en,html[lang=en] .ar{display:none!important}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+h1,h2,h3{text-wrap:balance;font-family:var(--head);font-weight:600;line-height:1.15;color:var(--ink)}
+h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:12px}
+h3{font-size:20px;font-weight:600}
+.lead{color:var(--muted);max-width:58ch}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px;border-radius:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:12px;border:0;cursor:pointer;font-weight:600;text-decoration:none;font-size:16px;transition:background .18s ease}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-ink)}
+.btn-line{background:transparent;border:1.5px solid var(--ink);color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:#fff}
+section{padding:88px 0}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(251,246,238,.96);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:16px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-inline-end:auto}
+.brand svg{width:40px;height:26px}
+.brand b{font-family:var(--head);font-size:23px;color:var(--red);font-weight:600;line-height:1}
+.brand small{display:block;font-size:11.5px;color:var(--muted);font-weight:500;line-height:1.2;margin-top:3px}
+nav.links{display:flex;gap:24px}
+nav.links a{text-decoration:none;font-weight:500;font-size:15px;color:var(--muted)}
+nav.links a:hover{color:var(--ink)}
+.tog{min-height:40px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:#fff;cursor:pointer;font-weight:600;font-size:14px}
+.tog[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+/* hero */
+.hero{padding:56px 0 72px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero-grid>*{min-width:0}
+.open{display:flex;align-items:center;gap:10px;font-size:15px;color:var(--muted);margin-bottom:20px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--ok);flex:none}
+.dot.off{background:#B9B3A6}
+.hero h1{font-size:clamp(38px,5.4vw,64px);margin-bottom:20px}
+.hero .lead{font-size:18.5px;margin-bottom:28px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:32px;padding-top:24px;border-top:1px solid var(--line);font-size:15px;color:var(--muted)}
+.facts b{color:var(--ink);font-weight:600}
+.hero-photo{position:relative}
+.hero-photo img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 35%;border-radius:18px}
+.hero-photo .tagline{position:absolute;inset-inline-start:-24px;bottom:28px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px;max-width:250px;font-size:14.5px;line-height:1.5}
+.hero-photo .tagline b{display:block;font-family:var(--head);font-size:17px;color:var(--red)}
+
+/* ways */
+.ways{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.ways-grid{display:grid;grid-template-columns:1fr 1fr 1fr;margin-top:36px;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.way{padding:28px 28px 32px;display:flex;flex-direction:column;gap:10px}
+.way+.way{border-inline-start:1px solid var(--line)}
+.way .n{font-family:var(--head);font-size:15px;color:var(--red);font-weight:600}
+.way p{color:var(--muted);font-size:15.5px;flex:1}
+.way a{font-weight:600;color:var(--red);text-decoration:none;font-size:15.5px}
+.way a:hover{text-decoration:underline}
+.way.home{background:var(--paper)}
+
+/* services */
+.svc-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.svc-grid>*{min-width:0}
+.svc-photos{display:grid;grid-template-columns:1fr 1fr;gap:12px;position:sticky;top:92px}
+.svc-photos img{width:100%;height:100%;object-fit:cover;border-radius:14px}
+.svc-photos .tall{grid-row:span 2;aspect-ratio:3/5}
+.svc-photos .sq{aspect-ratio:1/1}
+.svc-list{list-style:none;margin-top:24px}
+.svc-list li{display:grid;grid-template-columns:44px 1fr;gap:16px;padding:20px 0;border-top:1px solid var(--line)}
+.svc-list li:last-child{border-bottom:1px solid var(--line)}
+.ico{width:44px;height:44px;border-radius:12px;background:var(--paper-2);display:grid;place-items:center;color:var(--red)}
+.ico svg{width:22px;height:22px}
+.svc-list p{color:var(--muted);font-size:15.5px;margin-top:2px}
+
+/* booking */
+.book-sec{background:var(--ink);color:#E8E9F0}
+.book-sec h2{color:#fff}
+.book-sec .lead{color:#B9BCCB}
+.book{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+.book>*{min-width:0}
+.book-aside ol{list-style:none;margin-top:28px;display:grid;gap:20px;counter-reset:s}
+.book-aside li{counter-increment:s;display:grid;grid-template-columns:36px 1fr;gap:16px;font-size:15.5px;color:#C9CCD8}
+.book-aside li::before{content:counter(s);width:36px;height:36px;border-radius:50%;border:1.5px solid var(--sun);color:var(--sun);display:grid;place-items:center;font-weight:600;font-size:15px}
+.book-aside li b{display:block;color:#fff;font-weight:600}
+form.card{background:#fff;color:var(--ink);border-radius:18px;padding:32px}
+.field{margin-bottom:20px}
+.field>label,.field>.lbl{display:block;font-weight:600;font-size:15px;margin-bottom:8px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button,.days button,.slots button{min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--paper);cursor:pointer;font-weight:500;font-size:15px}
+.seg button[aria-pressed=true],.days button[aria-pressed=true],.slots button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.days button{padding:6px 0;line-height:1.3;font-size:13px}
+.days button b{display:block;font-size:17px;font-weight:600}
+.slots{display:flex;flex-wrap:wrap;gap:8px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.row2>*{min-width:0}
+input,select,textarea{width:100%;min-height:48px;padding:10px 16px;border:1px solid var(--line);border-radius:10px;background:#fff;font-size:16px}
+textarea{min-height:84px;resize:vertical}
+.hide{display:none}
+.err{color:var(--red);font-weight:600;font-size:15px;min-height:24px;margin-bottom:6px}
+.fine{font-size:13.5px;color:var(--muted);margin-top:12px}
+.stay-note{background:var(--paper);border-radius:10px;padding:12px 16px;font-size:14.5px;color:var(--muted);margin-bottom:20px}
+
+/* first visit */
+.first{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.first>*{min-width:0}
+.first img{border-radius:18px;width:100%;aspect-ratio:1/1;object-fit:cover}
+.checks{list-style:none;margin-top:24px}
+.checks li{display:flex;gap:12px;padding:12px 0;border-bottom:1px dashed var(--line);font-size:16px}
+.checks li svg{width:22px;height:22px;flex:none;color:var(--ok);margin-top:3px}
+.src{font-size:13.5px;color:var(--muted);margin-top:16px}
+
+/* shop */
+.shop{background:#fff;border-top:1px solid var(--line)}
+.shop-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+.shop-grid>*{min-width:0}
+.shop-grid img{border-radius:18px;width:100%;aspect-ratio:4/3;object-fit:cover}
+.ask{display:flex;gap:10px;margin-top:24px}
+.ask input{flex:1;min-width:0}
+
+/* visit */
+.visit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line);margin-top:32px}
+.visit-grid>div{padding:24px 0;padding-inline-end:24px}
+.visit-grid h3{font-size:17px;margin-bottom:4px}
+.visit-grid p{color:var(--muted);font-size:15.5px}
+.visit-grid a{color:var(--red);font-weight:600;text-decoration:none}
+
+footer{background:var(--ink);color:#B9BCCB;padding:44px 0;font-size:14.5px}
+footer .f-grid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+footer b{color:#fff}
+.concept{margin-top:28px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);font-size:13px;color:#9EA2B5}
+
+/* panel */
+.panel-only{display:none}
+body.panel .site-only{display:none}
+body.panel .panel-only{display:block}
+.p-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;padding:40px 0 24px}
+.p-head h1{font-size:clamp(28px,3.5vw,38px)}
+.p-head p{color:var(--muted)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px}
+.kpi span{font-size:14px;color:var(--muted)}
+.kpi b{display:block;font-family:var(--head);font-size:32px;line-height:1.2}
+.kpi small{color:var(--muted);font-size:13px}
+.p-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:16px;margin:16px 0 60px}
+.p-grid>*{min-width:0}
+.box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px}
+.box h3{font-size:18px;margin-bottom:12px}
+.box+.box{margin-top:16px}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th{text-align:start;font-weight:600;color:var(--muted);font-size:13px;padding:6px 8px;border-bottom:1px solid var(--line)}
+td[dir=ltr]{white-space:nowrap}
+td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.st{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 8px;border-radius:6px;background:var(--paper-2);white-space:nowrap}
+.st.in{background:#E3EFE5;color:var(--ok)}
+.st.go{background:#FBE6D0;color:#8A4B06}
+.kennels{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+.kennels div{aspect-ratio:1/1;border-radius:8px;border:1px solid var(--line);display:grid;place-items:center;font-size:12px;font-weight:600;color:var(--muted)}
+.kennels .full{background:var(--ink);color:#fff;border-color:var(--ink)}
+.mini{list-style:none;font-size:14.5px}
+.mini li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.mini li span:last-child{color:var(--muted);white-space:nowrap}
+.tbl-wrap{overflow-x:auto}
+
+@media (max-width:960px){
+  nav.links{display:none}
+  .hero-grid,.svc-grid,.book,.first,.shop-grid,.p-grid{grid-template-columns:1fr;gap:32px}
+  .hero-photo .tagline{inset-inline-start:12px}
+  .svc-photos{position:static}
+  .ways-grid{grid-template-columns:1fr}
+  .way+.way{border-inline-start:0;border-top:1px solid var(--line)}
+  .kpis{grid-template-columns:1fr 1fr}
+  .visit-grid{grid-template-columns:1fr}
+  section{padding:64px 0}
+}
+@media (max-width:520px){
+  .bar{gap:8px}
+  .brand small{display:none}
+  .tog{padding:0 10px}
+  .row2{grid-template-columns:1fr}
+  form.card{padding:20px}
+  .days{grid-template-columns:repeat(4,1fr)}
+  .hero-photo img{aspect-ratio:1/1}
+  .hero-photo .tagline{position:static;max-width:none;margin-top:12px}
+  .ask{flex-direction:column}
+  .kennels{grid-template-columns:repeat(4,1fr)}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3Z"/></symbol>
+  <symbol id="i-steth" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3v5a5 5 0 0 0 10 0V3"/><path d="M10 13v2a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="11" r="2"/></symbol>
+  <symbol id="i-syringe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m18 2 4 4M17 7l3-3M19 9 8.7 19.3a2.4 2.4 0 0 1-3.4 0l-.6-.6a2.4 2.4 0 0 1 0-3.4L15 5M9 11l4 4M5 19l-3 3M14 4l6 6"/></symbol>
+  <symbol id="i-scan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2M7 12h10"/></symbol>
+  <symbol id="i-bed" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4v16M2 8h18a2 2 0 0 1 2 2v10M2 17h20M6 8v9"/></symbol>
+  <symbol id="i-scissors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1Z"/></symbol>
+  <symbol id="i-tooth" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5.5C10.5 4 8 3 6 4S3 8 4 11c.7 2 1 4 1.5 6.5S7 21 8 21s1.5-2 2-4 1-3 2-3 1.5 1 2 3 1 4 2 4 1.9-1 2.5-3.5S19.3 13 20 11c1-3 0-6-2-7s-4.5 0-6 1.5Z"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4ZM3 6h18M16 10a4 4 0 0 1-8 0"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></symbol>
+</svg>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Pet Shine">
+      <svg viewBox="0 0 40 26" aria-hidden="true"><path d="M2 24a18 18 0 0 1 36 0Z" fill="#F29A1F"/><path d="M8 24a12 12 0 0 1 24 0Z" fill="#F7C04A"/></svg>
+      <span><b>Pet Shine</b><small><span class="ar">عيادة بيطرية · مدينة نصر</span><span class="en">Veterinary clinic · Nasr City</span></small></span>
+    </a>
+    <nav class="links site-only" aria-label="sections">
+      <a href="#services"><span class="ar">الخدمات</span><span class="en">Services</span></a>
+      <a href="#book"><span class="ar">الحجز</span><span class="en">Book</span></a>
+      <a href="#shop"><span class="ar">البت شوب</span><span class="en">Pet shop</span></a>
+      <a href="#visit"><span class="ar">العنوان</span><span class="en">Visit</span></a>
+    </nav>
+    <button class="tog" id="viewBtn" data-view="dash" aria-pressed="false"><span class="ar">لوحة العيادة</span><span class="en">Clinic panel</span></button>
+    <button class="tog" id="lang" aria-label="Switch language"><span class="ar">EN</span><span class="en">عربي</span></button>
+  </div>
+</header>
+
+<main id="top">
+<div class="site-only">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="open"><span class="dot" id="openDot"></span><span id="openTxt"></span></p>
+      <h1><span class="ar">كل اللي أليفك محتاجه، في مكان واحد في مدينة نصر</span><span class="en">Everything your pet needs, under one roof in Nasr City</span></h1>
+      <p class="lead"><span class="ar">كشف وتطعيمات وتحاليل، عمليات وسونار وحجز داخلي، جرومنج واستضافة، وزيارات منزلية لو مش عايز تنزّله. احجز معاده من هنا والرسالة توصلنا على واتساب.</span><span class="en">Check-ups, vaccines and lab tests; surgery, ultrasound and in-patient care; grooming and boarding; and home visits when your pet would rather stay in. Book here and the request reaches us on WhatsApp.</span></p>
+      <div class="cta-row">
+        <a class="btn btn-red" href="#book"><span class="ar">احجز معاد</span><span class="en">Book a visit</span></a>
+        <a class="btn btn-line" href="#book" data-mode="home"><span class="ar">زيارة منزلية</span><span class="en">Home visit</span></a>
+      </div>
+      <div class="facts">
+        <span><b><span class="ar">كل يوم</span><span class="en">Every day</span></b> · <bdi dir="ltr">12 PM – 11 PM</bdi></span>
+        <span><b>12</b> <span class="ar">ش عزت سلامة، من عباس العقاد</span><span class="en">Ezzat Salama St, off Abbas El-Akkad</span></span>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="sign.jpg" alt="Pet Shine Veterinary Center shop sign in Nasr City" width="1100" height="1467">
+      <p class="tagline"><b>Caring way everyday</b><span class="ar">كلاب وقطط، من أول تطعيمة لحد آخر متابعة</span><span class="en">Dogs and cats, from the first vaccine to the last follow-up</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="ways">
+  <div class="wrap">
+    <h2><span class="ar">تلات طرق نخدم بيها أليفك</span><span class="en">Three ways we can see your pet</span></h2>
+    <p class="lead"><span class="ar">اختار اللي يناسبك، والحجز في كل حالة بياخد دقيقة</span><span class="en">Pick what suits you; each one takes a minute to book</span></p>
+    <div class="ways-grid">
+      <div class="way"><span class="n">01</span><h3><span class="ar">في العيادة</span><span class="en">At the clinic</span></h3><p><span class="ar">كشف، تطعيم، تحاليل وسونار. تيجي في معادك من غير انتظار طويل.</span><span class="en">Exams, vaccines, lab tests and ultrasound. Come at your slot without a long wait.</span></p><a href="#book" data-mode="clinic"><span class="ar">احجز كشف</span><span class="en">Book a clinic visit</span></a></div>
+      <div class="way home"><span class="n">02</span><h3><span class="ar">وفّرنالك المشوار</span><span class="en">We come to you</span></h3><p><span class="ar">الدكتور يجيلك البيت للكشف والتطعيم، مناسب للقطط اللي بتتوتر من المشوار وللحيوانات الكبيرة في السن</span><span class="en">A vet visits your home for check-ups and vaccines; easier for anxious cats and older pets</span></p><a href="#book" data-mode="home"><span class="ar">اطلب زيارة منزلية</span><span class="en">Request a home visit</span></a></div>
+      <div class="way"><span class="n">03</span><h3><span class="ar">يقعد معانا</span><span class="en">Stays with us</span></h3><p><span class="ar">استضافة وأنت مسافر، أو حجز داخلي بعد عملية تحت عين الدكتور</span><span class="en">Boarding while you travel, or an in-patient stay after surgery under a vet's eye</span></p><a href="#book" data-mode="stay"><span class="ar">احجز استضافة</span><span class="en">Book a stay</span></a></div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap svc-grid">
+    <div class="svc-photos">
+      <img class="tall" src="corridor.jpg" alt="Pet Shine reception and corridor" loading="lazy">
+      <img class="sq" src="bath.jpg" alt="Grooming and bath area at Pet Shine" loading="lazy">
+      <img class="sq" src="recovery.jpg" alt="A dog resting with a leg cast after treatment" loading="lazy">
+    </div>
+    <div>
+      <h2><span class="ar">الخدمات</span><span class="en">Services</span></h2>
+      <p class="lead"><span class="ar">للكلاب والقطط. ابعتلنا لو محتاج تعرف السعر أو المعاد المتاح.</span><span class="en">For dogs and cats. Message us for prices and the next free slot.</span></p>
+      <ul class="svc-list">
+        <li><span class="ico"><svg><use href="#i-steth"/></svg></span><div><h3><span class="ar">كشف وتحاليل</span><span class="en">Check-ups and lab tests</span></h3><p><span class="ar">كشف شامل وتحاليل معملية علشان نطمن على صحته</span><span class="en">Full examinations and lab analyses to check on their health</span></p></div></li>
+        <li><span class="ico"><svg><use href="#i-syringe"/></svg></span><div><h3><span class="ar">تطعيمات</span><span class="en">Vaccinations</span></h3><p><span class="ar">جدول تطعيمات من أول زيارة، ونفكرك بالجرعة الجاية</span><span class="en">A vaccine plan from the first visit, with a reminder for the next dose</span></p></div></li>
+        <li><span class="ico"><svg><use href="#i-scan"/></svg></span><div><h3><span class="ar">عمليات وسونار</span><span class="en">Surgery and ultrasound</span></h3><p><span class="ar">عمليات متخصصة وسونار في نفس المكان</span><span class="en">Specialised surgery and ultrasound in the same place</span></p></div></li>
+        <li><span class="ico"><svg><use href="#i-bed"/></svg></span><div><h3><span class="ar">حجز داخلي</span><span class="en">In-patient care</span></h3><p><span class="ar">للحالات اللي محتاجة متابعة بعد العملية أو رعاية حرجة</span><span class="en">For cases that need watching after surgery or critical care</span></p></div></li>
+        <li><span class="ico"><svg><use href="#i-scissors"/></svg></span><div><h3><span class="ar">جرومنج واستضافة</span><span class="en">Grooming and boarding</span></h3><p><span class="ar">حمام وجرومنج، واستضافة آمنة وأنت مش موجود</span><span class="en">Bath and grooming, and safe boarding while you're away</span></p></div></li>
+        <li><span class="ico"><svg><use href="#i-tooth"/></svg></span><div><h3><span class="ar">أسنان</span><span class="en">Dental care</span></h3><p><span class="ar">تنظيف وعلاج الأسنان</span><span class="en">Cleaning and treatment for teeth</span></p></div></li>
+        <li><span class="ico"><svg><use href="#i-home"/></svg></span><div><h3><span class="ar">زيارات منزلية</span><span class="en">Home visits</span></h3><p><span class="ar">عالج أليفك وأنت في بيتك</span><span class="en">Treatment at home, without the trip</span></p></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="book-sec" id="book">
+  <div class="wrap book">
+    <div class="book-aside">
+      <h2><span class="ar">احجز في دقيقة</span><span class="en">Book in a minute</span></h2>
+      <p class="lead"><span class="ar">مفيش تسجيل ولا تطبيق. الحجز بيتبعت رسالة واتساب جاهزة لرقم العيادة.</span><span class="en">No sign-up, no app. Your request becomes a ready WhatsApp message to the clinic.</span></p>
+      <ol>
+        <li><span><b><span class="ar">اختار نوع الزيارة</span><span class="en">Choose the visit type</span></b><span class="ar">في العيادة، في البيت، أو استضافة</span><span class="en">Clinic, home or a stay</span></span></li>
+        <li><span><b><span class="ar">اليوم والساعة</span><span class="en">Day and time</span></b><span class="ar">من 12 الضهر لـ 11 بالليل، كل يوم</span><span class="en">12 PM to 11 PM, every day</span></span></li>
+        <li><span><b><span class="ar">نأكدلك على واتساب</span><span class="en">We confirm on WhatsApp</span></b><span class="ar">والعيادة بتبعتلك تذكير قبل المعاد</span><span class="en">And the clinic sends a reminder before the visit</span></span></li>
+      </ol>
+    </div>
+    <form class="card" id="bookForm" novalidate>
+      <div class="field"><span class="lbl"><span class="ar">نوع الزيارة</span><span class="en">Visit type</span></span>
+        <div class="seg" data-group="mode">
+          <button type="button" data-v="clinic" aria-pressed="true"><span class="ar">في العيادة</span><span class="en">Clinic</span></button>
+          <button type="button" data-v="home" aria-pressed="false"><span class="ar">زيارة منزلية</span><span class="en">Home visit</span></button>
+          <button type="button" data-v="stay" aria-pressed="false"><span class="ar">استضافة</span><span class="en">Boarding</span></button>
+        </div></div>
+      <div class="field"><span class="lbl"><span class="ar">أليفك</span><span class="en">Your pet</span></span>
+        <div class="seg" data-group="pet">
+          <button type="button" data-v="cat" aria-pressed="true"><span class="ar">قطة</span><span class="en">Cat</span></button>
+          <button type="button" data-v="dog" aria-pressed="false"><span class="ar">كلب</span><span class="en">Dog</span></button>
+        </div></div>
+      <div class="field" id="reasonRow"><label for="reason"><span class="ar">سبب الزيارة</span><span class="en">Reason</span></label>
+        <select id="reason">
+          <option data-ar="كشف عام" data-en="General check-up">كشف عام</option>
+          <option data-ar="تطعيم" data-en="Vaccination">تطعيم</option>
+          <option data-ar="تعبان / مش بياكل" data-en="Unwell / not eating">تعبان / مش بياكل</option>
+          <option data-ar="متابعة بعد عملية" data-en="Post-surgery follow-up">متابعة بعد عملية</option>
+          <option data-ar="سونار أو تحاليل" data-en="Ultrasound or lab tests">سونار أو تحاليل</option>
+          <option data-ar="جرومنج وحمام" data-en="Grooming and bath">جرومنج وحمام</option>
+          <option data-ar="أسنان" data-en="Dental">أسنان</option>
+        </select></div>
+      <div class="field"><span class="lbl" id="dayLbl"><span class="ar">اليوم</span><span class="en">Day</span></span><div class="days" id="days"></div></div>
+      <div class="field" id="slotRow"><span class="lbl"><span class="ar">الساعة</span><span class="en">Time</span></span><div class="slots" id="slots"></div></div>
+      <div class="field hide" id="nightsRow"><label for="nights"><span class="ar">كام ليلة؟</span><span class="en">How many nights?</span></label>
+        <select id="nights"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>7</option><option>10</option><option>14</option></select></div>
+      <p class="stay-note hide" id="stayNote"><span class="ar">هات معاه أكله المعتاد وكارت التطعيمات. لو بياخد علاج، اكتبه في الملاحظات.</span><span class="en">Bring their usual food and vaccine card. If they take medication, add it in the notes.</span></p>
+      <div class="field hide" id="addrRow"><label for="addr"><span class="ar">العنوان</span><span class="en">Address</span></label><input id="addr" autocomplete="street-address"></div>
+      <div class="row2">
+        <div class="field"><label for="pname"><span class="ar">اسم أليفك</span><span class="en">Pet's name</span></label><input id="pname"></div>
+        <div class="field"><label for="oname"><span class="ar">اسمك</span><span class="en">Your name</span></label><input id="oname" autocomplete="name"></div>
+      </div>
+      <div class="field"><label for="notes"><span class="ar">ملاحظات (اختياري)</span><span class="en">Notes (optional)</span></label><textarea id="notes"></textarea></div>
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn btn-red" type="submit" style="width:100%"><svg><use href="#i-wa"/></svg><span class="ar">ابعت الحجز على واتساب</span><span class="en">Send booking on WhatsApp</span></button>
+      <p class="fine"><span class="ar">بيفتح واتساب على رقم العيادة 010 1516 4841 والرسالة جاهزة. أنت اللي بتدوس إرسال.</span><span class="en">Opens WhatsApp to the clinic on 010 1516 4841 with the message ready. You press send.</span></p>
+    </form>
+  </div>
+</section>
+
+<section id="first">
+  <div class="wrap first">
+    <img src="reception.jpg" alt="Pet Shine reception desk" loading="lazy">
+    <div>
+      <h2><span class="ar">أول زيارة لـ <bdi>Pet Shine</bdi>؟</span><span class="en">First visit to Pet Shine?</span></h2>
+      <p class="lead"><span class="ar">شوية حاجات بسيطة قبل ما تنزل من البيت تفرق في راحة أليفك</span><span class="en">A few small things before you leave home make the visit easier for your pet</span></p>
+      <ul class="checks">
+        <li><svg><use href="#i-check"/></svg><span><span class="ar">القطط في شنطة نقل مقفولة، والكلاب بطوق وسلسلة</span><span class="en">Cats in a closed carrier, dogs on a collar and lead</span></span></li>
+        <li><svg><use href="#i-check"/></svg><span><span class="ar">هات كارت التطعيمات وأي تحاليل أو أشعة قديمة</span><span class="en">Bring the vaccine card and any earlier tests or scans</span></span></li>
+        <li><svg><use href="#i-check"/></svg><span><span class="ar">اكتب الأدوية اللي بياخدها وإمتى بدأت الأعراض</span><span class="en">Note any medication and when the symptoms started</span></span></li>
+        <li><svg><use href="#i-check"/></svg><span><span class="ar">لو فيه سونار أو عملية، اسأل الأول لو لازم يكون صايم</span><span class="en">For ultrasound or surgery, ask first whether they need to fast</span></span></li>
+      </ul>
+      <p class="src"><span class="ar">من نوع البوستات اللي العيادة بتنزلها على إنستجرام، متحوّلة لصفحة ثابتة</span><span class="en">Built from the kind of tips the clinic already posts on Instagram, turned into a page that stays</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="shop" id="shop">
+  <div class="wrap shop-grid">
+    <img src="shop.jpg" alt="Pet shop shelves with food and accessories at Pet Shine" loading="lazy">
+    <div>
+      <h2><span class="ar">البت شوب</span><span class="en">The pet shop</span></h2>
+      <p class="lead"><span class="ar">أكل، رمل، مستلزمات وإكسسوارات. اكتب اللي بتدور عليه ونقولك لو متوفر قبل ما تيجي.</span><span class="en">Food, litter, supplies and accessories. Tell us what you're after and we'll say if it's in stock before you come.</span></p>
+      <form class="ask" id="askForm">
+        <label for="item" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Item / المنتج</label>
+        <input id="item" data-ph-ar="مثلاً: أكل قطط كيتن 2 كيلو" data-ph-en="e.g. kitten food, 2 kg">
+        <button class="btn btn-line" type="submit"><span class="ar">متوفر؟</span><span class="en">In stock?</span></button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap">
+    <h2><span class="ar">تعالى زورنا</span><span class="en">Visit us</span></h2>
+    <div class="visit-grid">
+      <div><h3><span class="ar">العنوان</span><span class="en">Address</span></h3><p><span class="ar">12 ش عزت سلامة، متفرع من عباس العقاد، مدينة نصر</span><span class="en">12 Ezzat Salama St, off Abbas El-Akkad, Nasr City</span></p><a href="https://maps.google.com/?q=Pet+Shine+veterinary+clinic+Nasr+City" target="_blank" rel="noopener"><span class="ar">افتح الخريطة</span><span class="en">Open in Maps</span></a></div>
+      <div><h3><span class="ar">المواعيد</span><span class="en">Hours</span></h3><p><span class="ar">كل يوم من 12 الضهر لـ 11 بالليل</span><span class="en">Every day, 12 PM – 11 PM</span></p></div>
+      <div><h3><span class="ar">التليفون</span><span class="en">Phone</span></h3><p><a href="tel:+201015164841" dir="ltr">010 1516 4841</a> · <a href="tel:+201159596908" dir="ltr">011 5959 6908</a></p></div>
+    </div>
+  </div>
+</section>
+</div>
+
+<div class="panel-only">
+  <div class="wrap">
+    <div class="p-head">
+      <div><h1><span class="ar">لوحة العيادة</span><span class="en">Clinic panel</span></h1><p><span class="ar">اللي الفريق بيشوفه: الحجوزات اللي جاية من الموقع، الزيارات المنزلية، الاستضافة، والتذكيرات</span><span class="en">What the team sees: bookings from the site, home visits, boarding and reminders</span></p></div>
+      <button class="btn btn-line" id="backBtn" type="button"><span class="ar">رجوع للموقع</span><span class="en">Back to the site</span></button>
+    </div>
+    <div class="kpis">
+      <div class="kpi"><span><span class="ar">حجوزات النهارده</span><span class="en">Today's bookings</span></span><b>14</b><small><span class="ar">9 منها من الموقع</span><span class="en">9 from the site</span></small></div>
+      <div class="kpi"><span><span class="ar">زيارات منزلية</span><span class="en">Home visits</span></span><b>3</b><small><span class="ar">أول واحدة 2:00 م</span><span class="en">first at 2:00 PM</span></small></div>
+      <div class="kpi"><span><span class="ar">في الاستضافة</span><span class="en">Boarding now</span></span><b>7/12</b><small><span class="ar">2 خروج بكرة</span><span class="en">2 go home tomorrow</span></small></div>
+      <div class="kpi"><span><span class="ar">تطعيمات مستحقة الأسبوع ده</span><span class="en">Vaccines due this week</span></span><b>21</b><small><span class="ar">اتبعتلهم تذكير</span><span class="en">reminders sent</span></small></div>
+    </div>
+    <div class="p-grid">
+      <div class="box">
+        <h3><span class="ar">جدول النهارده</span><span class="en">Today's schedule</span></h3>
+        <div class="tbl-wrap"><table>
+          <thead><tr><th><span class="ar">الساعة</span><span class="en">Time</span></th><th><span class="ar">الحيوان</span><span class="en">Pet</span></th><th><span class="ar">السبب</span><span class="en">Reason</span></th><th><span class="ar">الحالة</span><span class="en">Status</span></th></tr></thead>
+          <tbody>
+            <tr><td dir="ltr">12:30 PM</td><td><span class="ar">لولو · قطة</span><span class="en">Lulu · cat</span></td><td><span class="ar">تطعيم</span><span class="en">Vaccine</span></td><td><span class="st in"><span class="ar">وصل</span><span class="en">Arrived</span></span></td></tr>
+            <tr><td dir="ltr">2:00 PM</td><td><span class="ar">ماكس · كلب</span><span class="en">Max · dog</span></td><td><span class="ar">زيارة منزلية · الحي السابع</span><span class="en">Home visit · 7th District</span></td><td><span class="st go"><span class="ar">في الطريق</span><span class="en">On the way</span></span></td></tr>
+            <tr><td dir="ltr">4:00 PM</td><td><span class="ar">سمسم · قطة</span><span class="en">Simsim · cat</span></td><td><span class="ar">سونار</span><span class="en">Ultrasound</span></td><td><span class="st"><span class="ar">مؤكد</span><span class="en">Confirmed</span></span></td></tr>
+            <tr><td dir="ltr">5:30 PM</td><td><span class="ar">روكي · كلب</span><span class="en">Rocky · dog</span></td><td><span class="ar">متابعة بعد عملية</span><span class="en">Post-op check</span></td><td><span class="st"><span class="ar">مؤكد</span><span class="en">Confirmed</span></span></td></tr>
+            <tr><td dir="ltr">7:00 PM</td><td><span class="ar">بندق · قطة</span><span class="en">Bondo · cat</span></td><td><span class="ar">جرومنج وحمام</span><span class="en">Grooming</span></td><td><span class="st"><span class="ar">مستني تأكيد</span><span class="en">Awaiting reply</span></span></td></tr>
+            <tr><td dir="ltr">9:30 PM</td><td><span class="ar">جاك · كلب</span><span class="en">Jack · dog</span></td><td><span class="ar">مش بياكل</span><span class="en">Not eating</span></td><td><span class="st"><span class="ar">مؤكد</span><span class="en">Confirmed</span></span></td></tr>
+          </tbody>
+        </table></div>
+      </div>
+      <div>
+        <div class="box">
+          <h3><span class="ar">الاستضافة والحجز الداخلي</span><span class="en">Boarding and in-patients</span></h3>
+          <div class="kennels" aria-label="12 kennels, 7 occupied">
+            <div class="full">1</div><div class="full">2</div><div class="full">3</div><div>4</div><div class="full">5</div><div>6</div>
+            <div class="full">7</div><div>8</div><div class="full">9</div><div>10</div><div class="full">11</div><div>12</div>
+          </div>
+        </div>
+        <div class="box">
+          <h3><span class="ar">البت شوب: قرب يخلص</span><span class="en">Pet shop: running low</span></h3>
+          <ul class="mini">
+            <li><span><span class="ar">رمل قطط 10 لتر</span><span class="en">Cat litter 10 L</span></span><span><span class="ar">باقي 4</span><span class="en">4 left</span></span></li>
+            <li><span><span class="ar">أكل كيتن 2 كيلو</span><span class="en">Kitten food 2 kg</span></span><span><span class="ar">باقي 3</span><span class="en">3 left</span></span></li>
+            <li><span><span class="ar">قطرة عين</span><span class="en">Eye drops</span></span><span><span class="ar">باقي 2</span><span class="en">2 left</span></span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <span><b>Pet Shine</b> · <span class="ar">عيادة بيطرية، مدينة نصر</span><span class="en">Veterinary clinic, Nasr City</span></span>
+      <span dir="ltr">010 1516 4841 · 011 5959 6908 · @petshineclinic</span>
+    </div>
+    <p class="concept"><span class="ar">ده تصميم تجريبي (Concept) من O2S Labs لعيادة Pet Shine. الصور من صفحة العيادة على خرايط جوجل، وأرقام وأسماء لوحة العيادة أمثلة توضيحية.</span><span class="en">A concept by O2S Labs for Pet Shine. Photos come from the clinic's own Google Maps page; the names and figures in the clinic panel are illustrative examples.</span></p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var html=document.documentElement, WA="201015164841", lang="ar";
+  function setLang(l){lang=l;html.lang=l;html.dir=l==="ar"?"rtl":"ltr";
+    document.querySelectorAll("option[data-ar]").forEach(function(o){o.textContent=o.dataset[l]});
+    var it=document.getElementById("item");it.placeholder=it.dataset["ph"+(l==="ar"?"Ar":"En")];
+    renderDays();renderOpen();}
+  document.getElementById("lang").onclick=function(){setLang(lang==="ar"?"en":"ar")};
+  var vb=document.getElementById("viewBtn");
+  function setView(p){document.body.classList.toggle("panel",p);vb.setAttribute("aria-pressed",p);window.scrollTo(0,0)}
+  vb.onclick=function(){setView(!document.body.classList.contains("panel"))};
+  document.getElementById("backBtn").onclick=function(){setView(false)};
+
+  function renderOpen(){var h=new Date().getHours(),on=h>=12&&h<23;
+    document.getElementById("openDot").className="dot"+(on?"":" off");
+    document.getElementById("openTxt").textContent=lang==="ar"?(on?"مفتوح دلوقتي · لحد 11 بالليل":"مقفول دلوقتي · بنفتح 12 الضهر"):(on?"Open now · until 11 PM":"Closed now · opens at 12 PM");}
+
+  var state={mode:"clinic",pet:"cat",day:null,slot:null};
+  document.querySelectorAll(".seg").forEach(function(g){g.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;
+    g.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});state[g.dataset.group]=b.dataset.v;
+    if(g.dataset.group==="mode")applyMode();})});
+  function applyMode(){var m=state.mode;
+    document.getElementById("addrRow").classList.toggle("hide",m!=="home");
+    document.getElementById("nightsRow").classList.toggle("hide",m!=="stay");
+    document.getElementById("stayNote").classList.toggle("hide",m!=="stay");
+    document.getElementById("reasonRow").classList.toggle("hide",m==="stay");
+    renderSlots();}
+  document.querySelectorAll("[data-mode]").forEach(function(a){a.addEventListener("click",function(){
+    document.querySelector('.seg[data-group="mode"] [data-v="'+a.dataset.mode+'"]').click()})});
+
+  var DA=["الأحد","الاتنين","التلات","الأربع","الخميس","الجمعة","السبت"],DE=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+  var days=[];for(var i=0;i<7;i++){var d=new Date();d.setDate(d.getDate()+i);days.push(d)}
+  function renderDays(){var box=document.getElementById("days");box.innerHTML="";
+    days.forEach(function(d,i){var b=document.createElement("button");b.type="button";
+      var name=i===0?(lang==="ar"?"النهارده":"Today"):(lang==="ar"?DA[d.getDay()]:DE[d.getDay()]);
+      b.innerHTML=name+"<b>"+d.getDate()+"</b>";b.setAttribute("aria-pressed",state.day===i);
+      b.onclick=function(){state.day=i;renderDays()};box.appendChild(b)});}
+  function renderSlots(){var box=document.getElementById("slots");box.innerHTML="";state.slot=null;
+    var s=state.mode==="home"?["2:00 PM","4:00 PM","6:00 PM","8:00 PM"]:state.mode==="stay"?["12:00 PM","3:00 PM","6:00 PM","9:00 PM"]:["12:30 PM","2:00 PM","3:30 PM","5:00 PM","6:30 PM","8:00 PM","9:30 PM"];
+    s.forEach(function(t){var b=document.createElement("button");b.type="button";b.textContent=t;b.setAttribute("aria-pressed","false");b.dir="ltr";
+      b.onclick=function(){state.slot=t;box.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===b)})};box.appendChild(b)});}
+  renderDays();renderSlots();setLang("ar");
+
+  function openWA(lines){window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(lines.join("\n")),"_blank","noopener")}
+  document.getElementById("bookForm").addEventListener("submit",function(e){e.preventDefault();
+    var err=document.getElementById("err");err.textContent="";var ar=lang==="ar";
+    var on=document.getElementById("oname").value.trim(),pn=document.getElementById("pname").value.trim(),addr=document.getElementById("addr").value.trim();
+    if(state.day===null||!state.slot){err.textContent=ar?"اختار اليوم والساعة.":"Choose a day and a time.";return}
+    if(!on){err.textContent=ar?"اكتب اسمك.":"Add your name.";document.getElementById("oname").focus();return}
+    if(state.mode==="home"&&!addr){err.textContent=ar?"اكتب العنوان للزيارة المنزلية.":"Add the address for the home visit.";document.getElementById("addr").focus();return}
+    var pets={cat:ar?"قطة":"Cat",dog:ar?"كلب":"Dog"};
+    var d=days[state.day],date=d.getDate()+"/"+(d.getMonth()+1);
+    var r=document.getElementById("reason"),reason=r.options[r.selectedIndex].dataset[lang];
+    var kind={clinic:ar?"كشف في العيادة":"Clinic visit",home:ar?"زيارة منزلية":"Home visit",stay:ar?"استضافة":"Boarding"}[state.mode];
+    var lines=[ar?"أهلاً Pet Shine، عايز أحجز:":"Hello Pet Shine, I'd like to book:",
+      kind+(state.mode==="stay"?" · "+document.getElementById("nights").value+(ar?" ليالي":" nights"):" · "+reason),
+      (ar?"الحيوان: ":"Pet: ")+pets[state.pet]+(pn?" ("+pn+")":""),
+      (ar?(state.mode==="stay"?"الدخول: ":"المعاد: "):(state.mode==="stay"?"Drop-off: ":"When: "))+date+" · "+state.slot];
+    if(state.mode==="home")lines.push((ar?"العنوان: ":"Address: ")+addr);
+    var nt=document.getElementById("notes").value.trim();if(nt)lines.push((ar?"ملاحظة: ":"Note: ")+nt);
+    lines.push((ar?"الاسم: ":"Name: ")+on);openWA(lines);});
+  document.getElementById("askForm").addEventListener("submit",function(e){e.preventDefault();
+    var v=document.getElementById("item").value.trim();if(!v){document.getElementById("item").focus();return}
+    openWA([lang==="ar"?"أهلاً Pet Shine، عندكم ده في البت شوب؟":"Hello Pet Shine, do you have this in the shop?",v]);});
+})();
+</script>
+<!-- o2s-beacon --><script>(function(){try{if(/[?&]team=1/.test(location.search))localStorage.setItem("o2s_team","1");if(localStorage.getItem("o2s_team")||navigator.webdriver||/Headless/i.test(navigator.userAgent)||location.protocol==="file:"||/^(localhost|127\.)/.test(location.hostname))return;navigator.sendBeacon("https://o2s-hooks.otwoslabs.workers.dev/t",JSON.stringify({d:"pet-shine",p:location.pathname,r:document.referrer}))}catch(e){}})();</script></body>
+</html>
