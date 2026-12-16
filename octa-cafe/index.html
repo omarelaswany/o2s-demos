@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Octa Cafe & Restaurant, Tahrir Square</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Blinker:wght@400;600&family=Elsie+Swash+Caps:wght@400;900&family=El+Messiri:wght@600&family=Readex+Pro:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--green:#0b6353;--deep:#084a3f;--copper:#ad784c;--brown:#85502a;--paper:#f1eae1;--ink:#24302c;--mute:#5b6661;--line:#d9cfc2;--chair:#1f5f86;--bad:#a5321f;
+--f:"Blinker",system-ui,sans-serif;--d:"Elsie Swash Caps",Georgia,serif}
+html[lang=ar]{--f:"Readex Pro",system-ui,sans-serif;--d:"El Messiri",system-ui,serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{font-family:var(--f);color:var(--ink);background:#fff;font-size:18px;line-height:1.5;overflow-x:hidden;font-variant-numeric:tabular-nums}
+html[lang=ar] body{font-size:16px;line-height:1.8}
+html[lang=ar] .en,html[lang=en] .ar{display:none!important}
+a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--copper);outline-offset:2px}
+h1,h2,h3{font-family:var(--d);font-weight:900;line-height:1.08;color:var(--green)}
+html[lang=ar] :is(h1,h2,h3){font-weight:600;line-height:1.4}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.ltr{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+.note{background:var(--deep);color:#dce8e3;font-size:15px;text-align:center;padding:8px 16px}
+html[lang=ar] .note{font-size:13px}
+header{background:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:24px;height:72px}
+.bar img{height:56px;width:auto;display:block}
+.bar nav{display:flex;gap:24px;margin-inline-end:auto}
+.bar nav a{text-decoration:none;padding:8px 0}.bar nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.views{display:flex;border:1px solid var(--green);border-radius:4px;overflow:hidden}
+.views button,#lang{border:0;background:#fff;min-height:44px;padding:0 16px;color:var(--green)}
+.views button[aria-pressed=true]{background:var(--green);color:#fff}
+#lang{border:1px solid var(--line);border-radius:4px;min-width:44px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:4px;border:1px solid transparent;text-decoration:none;font-weight:600}
+html[lang=ar] .btn{font-weight:500}
+.b1{background:var(--copper);background:#8f5a31;color:#fff}.b1:hover{background:#774823}
+.b2{border-color:rgba(255,255,255,.6);color:#fff}.b2:hover{background:rgba(255,255,255,.12)}
+.check{height:32px;background:conic-gradient(var(--green) 25%,#fff 0 50%,var(--green) 0 75%,#fff 0);background-size:32px 32px}
+
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr) 200px;min-height:560px}
+.hl{background:var(--green);color:#fff;display:flex;flex-direction:column;justify-content:center;padding:56px 48px 56px max(24px,calc((100vw - 1152px)/2))}
+html[lang=ar] .hl{padding:56px max(24px,calc((100vw - 1152px)/2)) 56px 48px}
+.hl h1{color:#fff;font-size:clamp(44px,5vw,72px);text-wrap:balance}
+html[lang=ar] .hl h1{font-size:clamp(36px,4.2vw,60px)}
+.hl p{margin:24px 0 32px;max-width:34ch;font-size:20px;color:#e6efeb}
+html[lang=ar] .hl p{font-size:18px}
+.hl div{display:flex;flex-wrap:wrap;gap:12px}
+.hp{background:linear-gradient(to right,var(--green) 50%,#8f5a31 50%);padding:40px 0}
+html[lang=ar] .hp{background:linear-gradient(to left,var(--green) 50%,#8f5a31 50%)}
+.hp img{width:100%;height:100%;object-fit:cover;object-position:62% 50%;display:block;border-radius:160px 0 160px 0;min-height:420px;max-height:560px}
+.hb{background:#8f5a31;color:#fff;display:flex;flex-direction:column;justify-content:center;padding:0 24px}
+.hb button{background:none;border:0;border-top:1px solid rgba(255,255,255,.4);text-align:start;padding:20px 0;color:#fff;font-family:var(--d);font-size:24px;line-height:1.2}
+.hb button:last-child{border-bottom:1px solid rgba(255,255,255,.4)}
+.hb button:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
+
+.menu{padding:80px 0 96px}
+.mh{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:24px}
+h2{font-size:clamp(36px,4vw,52px)}
+html[lang=ar] h2{font-size:clamp(30px,3.4vw,42px)}
+.mh input{border:1px solid #8d8678;border-radius:4px;height:48px;padding:0 16px;width:280px;background:#fff}
+.mg{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:56px;align-items:start}
+.cats{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:17px;border-bottom:2px solid var(--green);margin-bottom:24px}
+.cats button{background:none;border:0;min-height:44px;color:var(--mute);border-bottom:4px solid transparent;margin-bottom:-2px}
+.cats button[aria-pressed=true]{color:var(--green);border-color:var(--green);font-weight:600}
+.feat{display:flex;align-items:center;gap:20px;background:var(--paper);border-radius:0 64px 0 64px;padding:20px 28px;margin-bottom:16px}
+html[lang=ar] .feat{border-radius:64px 0 64px 0}
+.feat img{width:120px;height:120px;border-radius:50%;object-fit:cover;flex:none}
+.feat>div{flex:1;min-width:0}.feat .p{font-weight:600}.feat .add{flex:none}.feat h3{font-size:26px}.feat p{color:var(--mute)}
+.it{display:grid;grid-template-columns:minmax(0,1fr) auto 44px;gap:0 16px;align-items:center;padding:12px 0;border-bottom:1px dotted #b9a893}
+.it b{color:var(--brown);font-weight:600;font-size:19px}
+html[lang=ar] .it b{font-weight:500;font-size:17px}
+.it small{display:block;color:var(--mute);font-size:16px;line-height:1.4}
+html[lang=ar] .it small{font-size:14px;line-height:1.7}
+.it .p{font-weight:600;white-space:nowrap}
+.add{width:44px;height:44px;border-radius:50%;border:1px solid var(--green);background:#fff;color:var(--green);display:grid;place-items:center}
+.add:hover,.add.on{background:var(--green);color:#fff}
+.add svg{width:18px;height:18px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round}
+.it.out b,.it.out .p{color:#76706a;text-decoration:line-through}.it.out .add{visibility:hidden}
+.tax{margin-top:16px;color:var(--mute);font-size:16px}html[lang=ar] .tax{font-size:14px}
+
+.side{position:sticky;top:88px;background:var(--paper);border-radius:8px;padding:24px}
+.side h3{font-size:28px}
+.side>p{color:var(--mute);margin-top:4px}
+#table{width:100%;display:block;margin:8px 0}
+.guest{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.step{display:flex;align-items:center;gap:4px}
+.step button{width:44px;height:44px;border:1px solid #8d8678;background:#fff;border-radius:4px;font-size:20px;line-height:1}
+.step output{min-width:36px;text-align:center;font-weight:600}
+#picked{list-style:none;margin:12px 0;border-top:1px solid var(--line)}
+#picked li{display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--line);padding:2px 0}
+#picked li span:first-child{flex:1;min-width:0}
+#picked button{width:44px;height:40px;border:0;background:none;font-size:20px;color:var(--green)}
+.tot{display:flex;justify-content:space-between;font-weight:600;margin:12px 0}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.side label{display:block;margin-top:12px}
+.side label span.l{display:block;font-size:16px;color:var(--mute)}html[lang=ar] .side label span.l{font-size:14px}
+.side :is(select,input){width:100%;height:48px;border:1px solid #8d8678;border-radius:4px;background:#fff;padding:0 12px;min-width:0}
+.side .btn{width:100%;margin-top:16px}
+#err{color:var(--bad);margin-top:8px;min-height:0}
+.fine{font-size:15px;color:var(--mute);margin-top:8px}html[lang=ar] .fine{font-size:13px}
+
+.room{background:var(--green);color:#fff;padding:80px 0}
+.room h2{color:#fff;max-width:16ch}
+.rg{display:grid;grid-template-columns:7fr 5fr;gap:24px;margin-top:40px}
+.rg img{width:100%;height:100%;object-fit:cover;display:block}
+.rg .a{grid-row:span 2;border-radius:0 120px 0 120px;max-height:640px}
+.rg .b{aspect-ratio:3/2}.rg .c{aspect-ratio:3/2}
+.room .wrap>p{margin-top:16px;max-width:56ch;color:#e6efeb}
+
+.br{padding:80px 0}
+.bl{margin-top:32px;border-top:2px solid var(--green)}
+.bl article{display:grid;grid-template-columns:260px minmax(0,1fr) auto;gap:8px 32px;align-items:center;padding:24px 0;border-bottom:1px solid var(--line)}
+.bl h3{font-size:28px}
+.bl .acts{display:flex;gap:20px;flex-wrap:wrap}
+.bl .acts :is(a,button){background:none;border:0;min-height:44px;display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:4px;color:var(--green);font-weight:600}
+html[lang=ar] .bl .acts :is(a,button){font-weight:500}
+footer{background:var(--deep);color:#dce8e3;padding:32px 0 40px;font-size:16px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}footer p{max-width:62ch}
+#mob{display:none}
+
+#dash{background:var(--paper);min-height:80vh;padding:48px 0 80px}
+#dash h2{font-size:40px}
+.dt{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px}
+.dt p{color:var(--mute);margin-top:8px}
+.dt select{height:48px;border:1px solid #8d8678;border-radius:4px;background:#fff;padding:0 12px}
+.sum{display:flex;flex-wrap:wrap;gap:8px 40px;margin:24px 0;padding:16px 0;border-block:1px solid #c9bcab}
+.sum b{font-size:28px;font-weight:600;color:var(--green);margin-inline-end:8px}
+.dg{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px;align-items:start}
+.pane{background:#fff;border-radius:8px;padding:24px}
+.pane h3{font-size:26px;margin-bottom:12px}
+.bk{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:4px 16px;padding:14px 0;border-top:1px solid var(--line)}
+.bk time{font-weight:600;color:var(--green)}
+.bk small{grid-column:2;color:var(--mute);font-size:16px}html[lang=ar] .bk small{font-size:14px}
+.bk .st{grid-row:1/span 2;align-self:center;grid-column:3;border:1px solid #8d8678;background:#fff;border-radius:4px;min-height:40px;padding:0 12px}
+.bk .st[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.kt{display:flex;justify-content:space-between;padding:10px 0;border-top:1px solid var(--line)}
+.ed{display:grid;grid-template-columns:minmax(0,1fr) 88px auto;gap:12px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
+.ed input{width:100%;height:44px;border:1px solid #8d8678;border-radius:4px;padding:0 8px;text-align:center}
+.ed button{min-height:44px;min-width:96px;border:1px solid #8d8678;border-radius:4px;background:#fff}
+.ed button[aria-pressed=true]{background:var(--bad);border-color:var(--bad);color:#fff}
+[hidden]{display:none!important}
+@keyframes land{from{transform:translateY(-10px);opacity:0}}
+.land{animation:land .25s ease-out}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+
+@media (max-width:980px){
+ .hero{grid-template-columns:1fr}
+ .hl,html[lang=ar] .hl{padding:48px 24px 32px}
+ .hp,html[lang=ar] .hp{padding:0 24px;background:linear-gradient(var(--green) 50%,#8f5a31 50%)}
+ .hp img{min-height:0;height:300px;border-radius:96px 0 96px 0}
+ .hb{padding:24px}.hb button{padding:14px 0;font-size:22px}
+ .mg,.dg{grid-template-columns:minmax(0,1fr)}.side{position:static}
+ .bl article{grid-template-columns:1fr}
+ #mob{display:flex;position:fixed;inset-inline:0;bottom:0;z-index:15;background:var(--green);color:#fff;align-items:center;justify-content:space-between;padding:10px 24px;border:0;width:100%;min-height:56px;text-align:start}
+ body{padding-bottom:56px}
+}
+@media (max-width:640px){
+ .bar{gap:8px;height:64px}.bar img{height:48px;margin-inline-end:auto}.bar nav{display:none}
+ .views button{padding:0 12px}.wrap{padding:0 20px}
+ .menu,.room,.br{padding:56px 0}
+ .mh input{width:100%}.mh>div{width:100%}
+ .cats{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.cats button{white-space:nowrap}
+ .side{margin-inline:-8px;padding:20px 16px}
+ .feat{padding:16px 20px;gap:16px}.feat img{width:88px;height:88px}
+ .rg{grid-template-columns:1fr 1fr;gap:12px}.rg .a{grid-column:span 2;grid-row:auto;border-radius:0 72px 0 72px;aspect-ratio:4/3}
+ .pane{padding:20px 16px}.ed{grid-template-columns:minmax(0,1fr) 72px auto;gap:8px}
+}
+</style>
+</head>
+<body>
+<div class="note"><span class="en">A design concept by O2S Labs for Octa. Photos, booking times and panel figures are illustrative.</span><span class="ar">تصور من O2S Labs لأوكتا. الصور ومواعيد الحجز وأرقام لوحة الإدارة للتوضيح.</span></div>
+<header><div class="wrap bar">
+ <img src="logo.png" alt="Octa" width="183" height="240">
+ <nav><a href="#menu"><span class="en">Menu</span><span class="ar">المنيو</span></a><a href="#branches"><span class="en">Branches</span><span class="ar">الفروع</span></a></nav>
+ <div class="views"><button data-view="site" aria-pressed="true"><span class="en">Site</span><span class="ar">الموقع</span></button><button data-view="dash" aria-pressed="false"><span class="en">Panel</span><span class="ar">الإدارة</span></button></div>
+ <button id="lang" aria-label="العربية / English"><span class="en" lang="ar">ع</span><span class="ar">EN</span></button>
+</div></header>
+
+<main id="site">
+<section class="hero">
+ <div class="hl">
+  <h1><span class="en">A table on Tahrir Square</span><span class="ar">ترابيزتك على ميدان التحرير</span></h1>
+  <p><span class="en">Breakfast, pasta, grills and good coffee at 1&nbsp;Talaat&nbsp;Harb&nbsp;Street, with branches in New Cairo and Alexandria.</span><span class="ar">فطار وباستا ومشويات وقهوة حلوة في 1 شارع طلعت حرب، وفروعنا في التجمع والإسكندرية.</span></p>
+  <div><a class="btn b1" href="#menu"><span class="en">Set your table</span><span class="ar">جهّز ترابيزتك</span></a><a class="btn b2" href="tel:+201065888236"><span class="ltr">010 6588 8236</span></a></div>
+ </div>
+ <div class="hp"><img src="window.jpg" alt="Window table at Octa at night, with the Tahrir obelisk outside" width="1400" height="932"></div>
+ <div class="hb" id="hb"></div>
+</section>
+<div class="check"></div>
+
+<section class="menu" id="menu"><div class="wrap">
+ <div class="mh"><h2><span class="en">The table menu</span><span class="ar">منيو الترابيزة</span></h2>
+ <div><input id="q" type="search" aria-label="Search the menu"></div></div>
+ <div class="mg">
+  <div><div class="cats" id="cats"></div><div id="feat"></div><div id="list" aria-live="polite"></div>
+  <p class="tax"><span class="en">Prices include tax and don't include service.</span><span class="ar">الأسعار شاملة الضريبة وغير شاملة الخدمة.</span></p></div>
+  <form class="side" id="side" novalidate>
+   <h3><span class="en">Your table</span><span class="ar">ترابيزتك</span></h3>
+   <p><span class="en">Add a seat for each guest. Dishes are optional.</span><span class="ar">زوّد كرسي لكل فرد، والأكل اختياري.</span></p>
+   <svg id="table" viewBox="0 0 400 360" role="img"></svg>
+   <div class="guest"><span><span class="en">Guests</span><span class="ar">عدد الأفراد</span></span><div class="step"><button type="button" id="gm" aria-label="Fewer guests">−</button><output id="gn">2</output><button type="button" id="gp" aria-label="More guests">+</button></div></div>
+   <ul id="picked"></ul>
+   <div class="tot" id="tot"></div>
+   <label><span class="l"><span class="en">Branch</span><span class="ar">الفرع</span></span><select id="b"></select></label>
+   <div class="row"><label><span class="l"><span class="en">Day</span><span class="ar">اليوم</span></span><input id="d" type="date"></label>
+   <label><span class="l"><span class="en">Time</span><span class="ar">الساعة</span></span><select id="t"></select></label></div>
+   <label><span class="l"><span class="en">Name</span><span class="ar">الاسم</span></span><input id="n" autocomplete="name"></label>
+   <p id="err" role="alert"></p>
+   <button class="btn b1"><span class="en">Request on WhatsApp</span><span class="ar">ابعت الطلب على واتساب</span></button>
+   <p class="fine"><span class="en">Opens a ready message to the branch. Nothing is confirmed until they reply.</span><span class="ar">بيفتح رسالة جاهزة للفرع، والحجز بيتأكد لما يردوا عليك.</span></p>
+  </form>
+ </div>
+</div></section>
+
+<section class="room"><div class="wrap">
+ <h2><span class="en">Velvet booths, palms and a wall of water</span><span class="ar">كنب قطيفة ونخل وشلال على الإزاز</span></h2>
+ <div class="rg"><img class="a" src="rain.jpg" alt="Tables in front of the glass water wall at Octa" loading="lazy"><img class="b" src="velvet.jpg" alt="Round green velvet booth with palms" loading="lazy"><img class="c" src="bar.jpg" alt="Green tiled coffee bar" loading="lazy"></div>
+</div></section>
+
+<section class="br" id="branches"><div class="wrap"><h2><span class="en">Three branches</span><span class="ar">تلات فروع</span></h2><div class="bl" id="bl"></div></div></section>
+<button id="mob" type="button"></button>
+</main>
+
+<main id="dash" hidden><div class="wrap">
+ <div class="dt"><div><h2><span class="en">Tonight at Octa</span><span class="ar">النهارده في أوكتا</span></h2><p><span class="en">Sample bookings. Change a price or mark a dish sold out, then go back to the site to see it.</span><span class="ar">حجوزات للتوضيح. غيّر سعر أو علّم صنف إنه خلص، وارجع للموقع هتلاقيه اتغيّر.</span></p></div>
+ <select id="db" aria-label="Branch"></select></div>
+ <div class="sum" id="sum"></div>
+ <div class="dg"><div class="pane"><h3><span class="en">Bookings</span><span class="ar">الحجوزات</span></h3><div id="bks"></div></div>
+ <div><div class="pane"><h3><span class="en">Ordered ahead</span><span class="ar">طلبات مسبقة للمطبخ</span></h3><div id="kit"></div></div>
+ <div class="pane" style="margin-top:24px"><h3><span class="en">Menu today</span><span class="ar">منيو النهارده</span></h3><div id="ed"></div></div></div></div>
+</div></main>
+<footer><div class="wrap"><p><span class="en">Concept by O2S Labs, not Octa's official site. Menu names and prices are from Octa's own current menu.</span><span class="ar">تصور من O2S Labs وليس الموقع الرسمي لأوكتا. الأصناف والأسعار من منيو أوكتا الحالي.</span></p><a href="https://otwoslabs.com">otwoslabs.com</a></div></footer>
+
+<script>
+const $=s=>document.getElementById(s);let lang='en';const L=(e,a)=>lang==='en'?e:a;
+const B=[{e:'Tahrir Square',a:'ميدان التحرير',ad:'1 Talaat Harb St, Tahrir Square, Cairo',aa:'1 شارع طلعت حرب، ميدان التحرير، القاهرة',p:'010 6588 8236'},
+{e:'New Cairo',a:'القاهرة الجديدة',ad:'Muse Mall, North 90th St with El Sadat Axis',aa:'ميوز مول، شارع التسعين الشمالي مع محور السادات',p:'010 0712 0990'},
+{e:'Alexandria',a:'الإسكندرية',ad:'El Geish Rd, San Stefano, in front of 26th of July Hotel',aa:'طريق الجيش، سان ستيفانو، قدام فندق 26 يوليو',p:'010 0035 1317'}];
+// [en, ar, price, description en, description ar, thumb]
+const M=[
+{e:'Breakfast',a:'فطار',i:[['Octa Breakfast','فطار أوكتا',275,'Vegetable egg roll, red cheddar, wedges, sausage, mushroom, salad, bread','رول بيض بالخضار، شيدر أحمر، ويدجز، سوسيس، مشروم، سلطة وعيش','morning'],['Treble B','تريبل بي',310,'Minced beef and mushroom omelette, cheddar, salami, wedges, salad, bread','أومليت لحمة مفرومة ومشروم، شيدر، سلامي، ويدجز، سلطة وعيش'],['Spanish Omelette','أومليت إسباني',225,'Cheddar, chicken sausage, wedges, salad, bread','شيدر، سوسيس فراخ، ويدجز، سلطة وعيش'],['American Breakfast','فطار أمريكاني',225,'Omelette, smoked beef, cheddar, salad, bread','أومليت، لحم مدخن، شيدر، سلطة وعيش'],['Parisian Breakfast','فطار باريسي',330,'',''],['Salmon Bagel','بيجل سالمون',320,'',''],['Croissant','كرواسون',115,'','','croissant'],['Mix Cheese Croissant','كرواسون ميكس جبن',190,'','']]},
+{e:'Starters',a:'مقبلات',i:[['Combo Octa','كومبو أوكتا',450,'Spring rolls, fried mozzarella, onion rings, crispy chicken, wedges, mozzarella bread','سبرينج رول، موتزاريلا مقلية، أونيون رينجز، فراخ كريسبي، ويدجز وعيش بالموتزاريلا','combo'],['Dynamite Shrimp','ديناميت شريمب',465,'Crispy shrimp with sriracha sauce','جمبري كريسبي بصوص سيراتشا'],['Beef Nachos','ناتشوز لحمة',250,'Minced beef, cheddar sauce, jalapeño','لحمة مفرومة، صوص شيدر، هالبينو'],['Arancini Potato','بطاطس أرانشيني',155,'Potato balls with basil, cheese and smoked turkey','كور بطاطس بالريحان والجبنة والتركي المدخن'],['Fried Mozzarella','موتزاريلا مقلية',145,'With cocktail sauce','مع صوص كوكتيل'],['Onion Rings','أونيون رينجز',110,'With sweet chili sauce','مع صوص سويت تشيلي']]},
+{e:'Soup and salad',a:'شوربة وسلطة',i:[['Seafood Soup','شوربة سي فود',352,'Shrimp, calamari, crab stick, mussels, garlic bread','جمبري، كاليماري، كراب، بلح بحر وعيش بالتوم','soup'],['Mushroom Chicken Soup','شوربة فراخ ومشروم',132,'With garlic bread','مع عيش بالتوم'],['Lentil Soup','شوربة عدس',97,'With toast','مع توست'],['Noah Roquefort Salad','سلطة نوح روكفور',250,'Lettuce, blue cheese, apple, walnut','خس، جبنة زرقا، تفاح، عين جمل','salad'],['Salmon Salad','سلطة سالمون',310,'Smoked salmon, avocado, walnut, honey mustard','سالمون مدخن، أفوكادو، عين جمل، هاني ماسترد'],['Chicken Caesar Salad','سيزر فراخ',245,'Chicken, croutons, parmesan, Caesar sauce','فراخ، كروتون، بارميزان، صوص سيزر'],['Greek Salad','سلطة يوناني',150,'Feta, cucumber, green olives, vinaigrette','فيتا، خيار، زيتون أخضر، فينيجريت']]},
+{e:'Pasta',a:'باستا',i:[['Octa Pasta','باستا أوكتا',335,'Smoked beef, salami, chicken, mozzarella, jalapeño, white sauce','لحم مدخن، سلامي، فراخ، موتزاريلا، هالبينو، وايت صوص'],['Frutti di Mare','فروتي دي ماري',450,'Shrimp, calamari, crab, mussels, pink sauce','جمبري، كاليماري، كراب، بلح بحر، بينك صوص'],['Steak Pepper Pasta','باستا ستيك بيبر',375,'Rigatoni, beef steak, mushroom, pepper sauce','ريجاتوني، ستيك، مشروم، بيبر صوص'],['Fettuccine Alfredo','فيتوتشيني ألفريدو',295,'Chicken, mushroom, parmesan','فراخ، مشروم، بارميزان'],['Spaghetti Bolognese','سباجيتي بولونيز',210,'Minced beef, tomato, parmesan','لحمة مفرومة، طماطم، بارميزان'],['Napolitana','نابوليتانا',155,'Pepper, olives, basil, tomato','فلفل، زيتون، ريحان، طماطم'],['Shrimp Risotto','ريزوتو جمبري',510,'','']]},
+{e:'Mains',a:'أطباق رئيسية',i:[['Chicken Sweet & Sour','فراخ سويت آند ساور',390,'Crispy chicken, bell pepper, sesame, rice and vegetables','فراخ كريسبي، فلفل ألوان، سمسم، رز وخضار','sweetsour'],['Chicken Octa','فراخ أوكتا',420,'Sausage, chicken, walnut, orange juice, purée, sautéed vegetables','سوسيس، فراخ، عين جمل، عصير برتقال، بوريه وخضار سوتيه'],['Octa Fillet','فيليه أوكتا',700,'Three pieces of beef fillet, special sauce','تلات قطع فيليه بصوص خاص'],['Rib Eye','ريب آي',790,'With mushroom, pepper or blue cheese sauce','بصوص مشروم أو بيبر أو بلو تشيز'],['Beef Stroganoff','بيف ستروجانوف',580,'Beef, onion, bell pepper, mushroom, brown sauce','لحمة، بصل، فلفل، مشروم، براون صوص'],['Cordon Bleu','كوردون بلو',390,'Fried chicken, smoked beef, turkey, mozzarella, red cheddar','فراخ مقلية، لحم مدخن، تركي، موتزاريلا، شيدر أحمر'],['Chicken Piccata','بيكاتا فراخ',390,'Mushroom, peas, white sauce','مشروم، بسلة، وايت صوص'],['Mix Fajita','ميكس فاهيتا',595,'Chicken, beef, bell pepper, onion, olives','فراخ، لحمة، فلفل، بصل، زيتون']]},
+{e:'Burgers and pizza',a:'برجر وبيتزا',i:[['New York Burger','نيويورك برجر',350,'Salami, mushroom, pickles, Octa sauce, cheddar sauce','سلامي، مشروم، مخلل، صوص أوكتا، صوص شيدر','burger'],['Nevada Burger','نيفادا برجر',340,'Mushroom, cheddar, pickles, Octa sauce','مشروم، شيدر، مخلل، صوص أوكتا'],['Cheese Steak','تشيز ستيك',355,'Beef, bell pepper, mushroom, cheddar sauce','لحمة، فلفل، مشروم، صوص شيدر'],['Diavolla','بيتزا ديافولا',320,'Mozzarella, tomato, salami, olives, hot chilli','موتزاريلا، طماطم، سلامي، زيتون، فلفل حار','pizza'],['Quattro Formaggi','بيتزا كواترو فورماجي',355,'Mozzarella, cheddar, Rumi, Roquefort','موتزاريلا، شيدر، رومي، روكفور'],['Pacific','بيتزا باسيفيك',455,'Salmon, onion, olives, capers, cream sauce','سالمون، بصل، زيتون، كابري، صوص كريمة'],['Margherita','بيتزا مارجريتا',255,'Buffalo mozzarella, tomato','موتزاريلا بافلو، طماطم']]},
+{e:'Dessert',a:'حلو',i:[['San Sebastian','سان سباستيان',195,'',''],['Pistachio Cheesecake','تشيز كيك بيستاشيو',220,'',''],['Molten Cake Nutella','مولتن كيك نوتيلا',220,'',''],['Tiramisu','تيراميسو',195,'',''],['Lotus Chocolate Cake','كيك لوتس وشوكولاتة',195,'',''],['Honey Cake','هاني كيك',185,'',''],['Banana Split','بنانا سبليت',180,'Vanilla, mango, strawberry and banana','فانيليا، مانجا، فراولة وموز']]},
+{e:'Drinks',a:'مشروبات',dr:1,i:[['Peach Iced Tea','آيس تي خوخ',130,'','','tea'],['Spanish Latte','سبانيش لاتيه',115,'',''],['Cappuccino','كابتشينو',105,'',''],['Turkish Coffee','قهوة تركي',50,'Single. Double is 70 LE','سنجل، والدوبل بـ 70 جنيه'],['Octa Frappe','فرابيه أوكتا',170,'Espresso, milk, condensed milk','إسبريسو، لبن، لبن مكثف'],['Nutella Hot Chocolate','هوت شوكليت نوتيلا',125,'',''],['Octa Mocktail','موكتيل أوكتا',160,'Banana, coconut milk, blue curaçao syrup, vanilla','موز، لبن جوز هند، بلو كوراساو، فانيليا'],['Octa Blue Ocean Mojito','موهيتو بلو أوشن',150,'',''],['Pistachio Milkshake','ميلك شيك بيستاشيو',185,'',''],['Mango Juice','عصير مانجا',125,'','']]}];
+const ALL=[];M.forEach((c,ci)=>c.i.forEach(x=>ALL.push({id:ALL.length,c:ci,e:x[0],a:x[1],p:x[2],de:x[3],da:x[4],im:x[5],dr:c.dr,out:false})));
+const nm=o=>L(o.e,o.a),le=n=>n.toLocaleString('en-US')+L(' LE',' جنيه');
+let cat=0,guests=2,pick=new Map(),last=-1;
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const PLUS='<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 2v14M2 9h14"/></svg>';
+
+function drawMenu(){
+ const q=$('q').value.trim().toLowerCase();
+ $('cats').innerHTML=M.map((c,i)=>`<button type="button" data-c="${i}" aria-pressed="${!q&&i===cat}">${L(c.e,c.a)}</button>`).join('');
+ const items=ALL.filter(o=>q?(o.e+' '+o.a+' '+o.de+' '+o.da).toLowerCase().includes(q):o.c===cat);
+ const f=!q&&items.find(o=>o.im&&!o.out);
+ $('feat').innerHTML=f?`<div class="feat"><img src="t-${f.im}.jpg" alt="${esc(nm(f))}"><div><h3>${esc(nm(f))}</h3><p>${esc(L(f.de,f.da))}</p><span class="p">${le(f.p)}</span></div><button type="button" class="add${pick.has(f.id)?' on':''}" data-a="${f.id}" aria-label="${L('Add','ضيف')} ${esc(nm(f))}">${PLUS}</button></div>`:'';
+ $('list').innerHTML=items.filter(o=>o!==f).map(o=>`<div class="it${o.out?' out':''}"><div><b>${esc(nm(o))}</b>${o.out?`<small>${L('Sold out today','خلص النهارده')}</small>`:(L(o.de,o.da)?`<small>${esc(L(o.de,o.da))}</small>`:'')}</div><span class="p">${le(o.p)}</span><button type="button" class="add${pick.has(o.id)?' on':''}" data-a="${o.id}" aria-label="${L('Add','ضيف')} ${esc(nm(o))}">${PLUS}</button></div>`).join('')||`<p>${L('Nothing on the menu matches that. Try "pasta" or "latte".','مفيش صنف بالاسم ده. جرّب "باستا" أو "لاتيه".')}</p>`;
+}
+function drawTable(){
+ const cx=200,cy=180,pt=(r,d)=>{const t=d*Math.PI/180;return[cx+r*Math.cos(t),cy+r*Math.sin(t)]};
+ const oct=r=>[...Array(8)].map((_,i)=>pt(r,22.5+45*i).map(v=>v.toFixed(1)).join()).join(' ');
+ const order=[6,2,0,4,7,3,1,5];let s='<defs>';
+ const it=[...pick].slice(0,8);
+ it.forEach(([id],k)=>{const[x,y]=pt(83,-90+45*order[k]);s+=`<clipPath id="k${k}"><circle cx="${x}" cy="${y}" r="26"/></clipPath>`});
+ s+='</defs>';
+ order.forEach((o,i)=>{const d=45*o,[x,y]=pt(152,d),on=i<guests;
+  s+=`<g transform="translate(${x} ${y}) rotate(${d+90})"><path d="M-27 15V-4a14 14 0 0 1 14-14h26a14 14 0 0 1 14 14v19z" fill="${on?'#1f5f86':'none'}" stroke="${on?'#1f5f86':'#a89a88'}" stroke-width="2" ${on?'':'stroke-dasharray="5 5"'}/></g>`});
+ s+=`<polygon points="${oct(134)}" fill="#fbf6ee" stroke="#ad784c" stroke-width="5" stroke-linejoin="round"/>`;
+ it.forEach(([id,n],k)=>{const o=ALL[id],[x,y]=pt(83,-90+45*order[k]);
+  s+=`<g class="${id===last?'land':''}"><circle cx="${x}" cy="${y}" r="31" fill="#4f6f78"/>`;
+  if(o.im)s+=`<image href="t-${o.im}.jpg" x="${x-26}" y="${y-26}" width="52" height="52" preserveAspectRatio="xMidYMid slice" clip-path="url(#k${k})"/>`;
+  else if(o.dr)s+=`<circle cx="${x}" cy="${y}" r="26" fill="#fff"/><circle cx="${x}" cy="${y}" r="15" fill="#85502a" stroke="#d9cfc2" stroke-width="3"/><path d="M${x+16} ${y-4}h6v8h-6" fill="none" stroke="#b9a893" stroke-width="3"/>`;
+  else s+=`<circle cx="${x}" cy="${y}" r="26" fill="#fff"/><text x="${x}" y="${y+7}" text-anchor="middle" font-size="20" font-weight="600" fill="#0b6353">${esc(nm(o)[0])}</text>`;
+  s+='</g>'});
+ it.forEach(([id,n],k)=>{if(n<2)return;const[x,y]=pt(83,-90+45*order[k]);s+=`<circle cx="${x+20}" cy="${y-20}" r="12" fill="#0b6353"/><text x="${x+20}" y="${y-15}" text-anchor="middle" font-size="15" fill="#fff">${n}</text>`});
+ const c=[...pick.values()].reduce((a,b)=>a+b,0);
+ s+=`<text x="200" y="${c?176:180}" text-anchor="middle" font-size="30" font-weight="600" fill="#0b6353">${guests}</text><text x="200" y="${c?196:200}" text-anchor="middle" font-size="16" fill="#5b6661">${L(guests>1?'guests':'guest',guests<3?'فرد':'أفراد')}</text>`;
+ if(pick.size>8)s+=`<text x="200" y="216" text-anchor="middle" font-size="15" direction="ltr" fill="#5b6661">+${pick.size-8}</text>`;
+ $('table').innerHTML=s;$('table').setAttribute('aria-label',L(`Octagonal table, ${guests} guests, ${c} dishes`,`ترابيزة مثمنة، ${guests} أفراد، ${c} أصناف`));
+ $('gn').textContent=guests;
+ $('picked').innerHTML=[...pick].map(([id,n])=>`<li><span>${esc(nm(ALL[id]))}</span><button type="button" data-m="${id}" aria-label="${L('Remove one','شيل واحد')}">−</button><span>${n}</span><button type="button" data-a="${id}" aria-label="${L('Add one','زوّد واحد')}">+</button></li>`).join('');
+ $('picked').hidden=!pick.size;
+ const sum=[...pick].reduce((a,[id,n])=>a+ALL[id].p*n,0);
+ $('tot').hidden=!pick.size;$('tot').innerHTML=`<span>${L('Dishes, before service','الأكل قبل الخدمة')}</span><span>${le(sum)}</span>`;
+ $('mob').innerHTML=`<span>${c?L(`${c} on the table, `,`${c} على الترابيزة، `)+le(sum):L(`Table for ${guests}`,`ترابيزة لـ ${guests}`)}</span><span style="text-decoration:underline;text-underline-offset:4px">${L('Book','احجز')}</span>`;
+}
+function statics(){
+ $('q').placeholder=L('Search: latte, shrimp, pizza','دوّر: لاتيه، جمبري، بيتزا');
+ const opt=B.map((b,i)=>`<option value="${i}">${L(b.e,b.a)}</option>`).join('');
+ let v=$('b').value||0;$('b').innerHTML=opt;$('b').value=v;
+ v=$('db').value||'all';$('db').innerHTML=`<option value="all">${L('All branches','كل الفروع')}</option>`+opt;$('db').value=v;
+ v=$('t').value||'20:00';let h='';for(let m=600;m<=1410;m+=30){const H=m/60|0,k=String(H).padStart(2,0)+':'+String(m%60).padStart(2,0);h+=`<option value="${k}">${(H%12||12)+':'+String(m%60).padStart(2,0)} ${H<12?L('AM','ص'):L('PM','م')}</option>`}
+ $('t').innerHTML=h;$('t').value=v;
+ $('hb').innerHTML=B.map((b,i)=>`<button type="button" data-b="${i}">${L(b.e,b.a)}</button>`).join('');
+ $('bl').innerHTML=B.map((b,i)=>`<article><h3>${L(b.e,b.a)}</h3><p>${L(b.ad,b.aa)}</p><div class="acts"><a href="tel:+2${b.p.replace(/ /g,'')}"><span class="ltr">${b.p}</span></a><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent('Octa cafe '+b.ad)}">${L('Directions','الاتجاهات')}</a><button type="button" data-b="${i}">${L('Book here','احجز هنا')}</button></div></article>`).join('');
+}
+// illustrative bookings: branch, time, name, guests, {item name: qty}
+const K=[[0,'18:30','Nadine','نادين',2,{'San Sebastian':1,'Spanish Latte':2}],[1,'19:00','Karim','كريم',5,{'Combo Octa':1,'Diavolla':2}],[0,'19:30','Laura','لورا',4,{'Chicken Octa':2,'Seafood Soup':1}],[2,'20:00','Youssef','يوسف',6,{'Combo Octa':2,'Mix Fajita':2}],[0,'20:30','Salma','سلمى',3,{}],[1,'21:00','Hana','هنا',2,{'Tiramisu':1,'Cappuccino':2}],[0,'21:30','Tarek','طارق',8,{'Combo Octa':2,'Margherita':2,'Octa Mocktail':4}]].map(k=>({b:k[0],t:k[1],e:k[2],a:k[3],g:k[4],o:k[5],in:false}));
+function drawDash(){
+ const f=$('db').value,r=K.filter(k=>f==='all'||k.b==f),tal={};
+ r.forEach(k=>Object.entries(k.o).forEach(([n,q])=>tal[n]=(tal[n]||0)+q));
+ const by=n=>ALL.find(o=>o.e===n),pre=Object.entries(tal).reduce((a,[n,q])=>a+by(n).p*q,0);
+ $('sum').innerHTML=[[r.length,L('tables booked','ترابيزة محجوزة')],[r.reduce((a,k)=>a+k.g,0),L('guests','فرد')],[r.filter(k=>k.in).length,L('seated','وصلوا')],[le(pre),L('ordered ahead','طلبات مسبقة')]].map(x=>`<span><b>${x[0]}</b>${x[1]}</span>`).join('');
+ $('bks').innerHTML=r.map(k=>`<div class="bk"><time>${k.t}</time><span>${L(k.e+',',k.a+'،')} ${k.g} ${L('guests',k.g>2?'أفراد':'فرد')}</span><button class="st" data-k="${K.indexOf(k)}" aria-pressed="${k.in}">${k.in?L('Seated','وصلوا'):L('Seat','قعّدهم')}</button><small>${L(B[k.b].e,B[k.b].a)}${Object.entries(k.o).map(([n,q])=>L('; ','؛ ')+q+' × '+nm(by(n))).join('')||L('; ordering at the table','؛ هيطلبوا على الترابيزة')}</small></div>`).join('');
+ $('kit').innerHTML=Object.entries(tal).sort((a,b)=>b[1]-a[1]).map(([n,q])=>`<div class="kt"><span>${nm(by(n))}</span><b>${q}</b></div>`).join('')||L('Nothing yet','لسه مفيش');
+ $('ed').innerHTML=['Chicken Octa','Seafood Soup','San Sebastian','Octa Breakfast','Combo Octa'].map(by).map(o=>`<div class="ed"><span>${nm(o)}</span><input type="number" min="0" value="${o.p}" data-p="${o.id}" aria-label="${L('Price of','سعر')} ${nm(o)}"><button data-o="${o.id}" aria-pressed="${o.out}">${o.out?L('Sold out','خلص'):L('Available','متاح')}</button></div>`).join('');
+}
+const book=i=>{$('b').value=i;$('side').scrollIntoView({block:'start'})};
+document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;const d=t.dataset;
+ if(d.c!==undefined){cat=+d.c;$('q').value='';drawMenu()}
+ else if(d.a!==undefined){last=+d.a;pick.set(last,(pick.get(last)||0)+1);drawMenu();drawTable();last=-1}
+ else if(d.m!==undefined){const i=+d.m,n=pick.get(i)-1;n?pick.set(i,n):pick.delete(i);drawMenu();drawTable()}
+ else if(d.b!==undefined)book(d.b)
+ else if(d.k!==undefined){K[d.k].in=!K[d.k].in;drawDash()}
+ else if(d.o!==undefined){const o=ALL[d.o];o.out=!o.out;if(o.out)pick.delete(o.id);drawDash();drawMenu();drawTable()}
+ else if(d.view){$('site').hidden=d.view!=='site';$('dash').hidden=d.view!=='dash';document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',b===t));scrollTo(0,0)}
+ else if(t.id==='gm'&&guests>1){guests--;drawTable()}
+ else if(t.id==='gp'&&guests<8){guests++;drawTable()}
+ else if(t.id==='mob')$('side').scrollIntoView()
+ else if(t.id==='lang'){lang=lang==='en'?'ar':'en';document.documentElement.lang=lang;document.documentElement.dir=L('ltr','rtl');$('err').textContent='';all()}
+});
+$('dash').addEventListener('change',e=>{const p=e.target.dataset.p;if(p!==undefined){ALL[p].p=Math.max(0,+e.target.value||0);drawMenu();drawTable()}drawDash()});
+$('q').oninput=drawMenu;
+$('side').onsubmit=e=>{e.preventDefault();const n=$('n').value.trim(),d=$('d').value;
+ if(!d||d<$('d').min){$('err').textContent=L('Pick a day from today on.','اختار يوم من النهارده ورايح.');$('d').focus();return}
+ if(!n){$('err').textContent=L('Add a name for the table.','اكتب اسم للحجز.');$('n').focus();return}
+ $('err').textContent='';const b=B[$('b').value],day=new Date(d+'T12:00').toLocaleDateString(L('en-GB','ar-EG-u-nu-latn'),{weekday:'long',day:'numeric',month:'long'}),tm=$('t').selectedOptions[0].text;
+ const it=[...pick].map(([i,q])=>`- ${q} × ${nm(ALL[i])}`).join('\n');
+ const m=L(`Hello Octa ${b.e}, I'd like a table for ${guests} on ${day} at ${tm}.`,`أهلاً أوكتا ${b.a}، ممكن أحجز ترابيزة لـ ${guests} يوم ${day} الساعة ${tm}.`)+(it?'\n'+L('To start:','نبدأ بـ:')+'\n'+it:'')+'\n'+L('Name: ','الاسم: ')+n;
+ window.open('https://wa.me/2'+b.p.replace(/ /g,'')+'?text='+encodeURIComponent(m),'_blank','noopener')};
+const now=new Date(),iso=new Date(now-now.getTimezoneOffset()*6e4).toISOString().slice(0,10);$('d').min=iso;$('d').value=now.getHours()<19?iso:new Date(Date.parse(iso)+864e5).toISOString().slice(0,10);
+function all(){statics();drawMenu();drawTable();drawDash()}all();
+</script>
+</body></html>
