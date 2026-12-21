@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>FESIO · فيزيو — علاج طبيعي للسيدات</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;600&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--mag:#B8286F;--mag-d:#951f59;--navy:#1F2A6B;--blush:#FBEFF4;--paper:#FFFDFC;--line:#EED6E1;--mute:#5a5875;--ok:#1d7a4f;
+--f:"IBM Plex Sans Arabic",system-ui,sans-serif;--d:"Alexandria",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:var(--f);color:var(--navy);background:var(--paper);font-size:17px;line-height:1.7;overflow-x:hidden}
+html[lang=en] body{line-height:1.55}
+html[lang=ar] .en,html[lang=en] .ar{display:none!important}
+a{color:inherit}button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--mag);outline-offset:2px}
+h1,h2,h3{font-family:var(--d);font-weight:600;line-height:1.25}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.ltr{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+.note{background:var(--navy);color:#e6e8f5;font-size:13px;text-align:center;padding:7px 16px}
+header{position:sticky;top:0;z-index:20;background:rgba(255,253,252,.97);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:20px;height:68px}
+.logo{font-family:var(--d);font-weight:600;font-size:28px;color:var(--mag);letter-spacing:.02em;text-decoration:none;direction:ltr}
+.logo small{display:block;font-size:11px;color:var(--navy);font-weight:500;letter-spacing:0;margin-top:-6px}
+.bar nav{display:flex;gap:22px;margin-inline-end:auto;margin-inline-start:12px}
+.bar nav a{text-decoration:none;padding:8px 0;font-size:15px}.bar nav a:hover{color:var(--mag)}
+.views{display:flex;border:1px solid var(--navy);border-radius:10px;overflow:hidden}
+.views button,#lang{border:0;background:#fff;min-height:42px;padding:0 14px;font-size:15px}
+.views button[aria-pressed=true]{background:var(--navy);color:#fff}
+#lang{border:1px solid var(--line);border-radius:10px;min-width:44px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:10px;border:1.5px solid transparent;text-decoration:none;font-weight:600;font-size:16px;transition:background-color .15s ease}
+.b1{background:var(--mag);color:#fff}.b1:hover{background:var(--mag-d)}
+.b2{border-color:var(--navy);color:var(--navy);background:#fff}.b2:hover{background:var(--blush)}
+/* hero */
+.hero{padding:56px 0 40px}
+.hero .g{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,58px);color:var(--navy)}
+.hero h1 b{color:var(--mag);font-weight:600}
+.hero p.lead{font-size:19px;color:var(--mute);margin:18px 0 28px;max-width:34em}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:34px;padding-top:22px;border-top:1px solid var(--line);font-size:15px}
+.facts strong{display:block;font-family:var(--d);font-size:22px;color:var(--mag)}
+.ph{position:relative}
+.ph img{width:100%;display:block;border-radius:18px;aspect-ratio:4/5;max-height:580px;object-fit:cover}
+.ph .tag{position:absolute;inset-inline-start:-18px;bottom:28px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 16px;font-size:14px;max-width:230px;box-shadow:0 8px 24px rgba(31,42,107,.08)}
+.ph .tag b{color:var(--mag)}
+/* spine rule motif */
+.spine{height:22px;background:radial-gradient(circle,var(--mag) 3px,transparent 3.5px) 0 50%/22px 22px repeat-x;opacity:.5;margin:0 auto;max-width:1160px}
+section{padding:72px 0}
+.sh{max-width:640px;margin-bottom:34px}
+.sh h2{font-size:clamp(26px,3.4vw,38px)}
+.sh p{color:var(--mute);margin-top:8px}
+/* body map */
+.map{background:var(--blush)}
+.map .g{display:grid;grid-template-columns:360px 1fr;gap:48px;align-items:start}
+.body{background:#fff;border-radius:18px;padding:18px;border:1px solid var(--line)}
+.body svg{width:100%;height:auto;display:block}
+.hot{cursor:pointer}
+.hot circle.r{fill:#fff;stroke:var(--mag);stroke-width:2.5}
+.hot circle.c{fill:var(--mag)}
+.hot:hover circle.r,.hot[aria-pressed=true] circle.r{fill:var(--mag)}
+.hot[aria-pressed=true] circle.c,.hot:hover circle.c{fill:#fff}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.areas button{border:1.5px solid var(--navy);background:#fff;border-radius:10px;min-height:44px;padding:0 16px;font-size:15px}
+.areas button[aria-pressed=true]{background:var(--navy);color:#fff}
+.cond{background:#fff;border-radius:18px;border:1px solid var(--line);padding:28px}
+.cond h3{font-size:26px;color:var(--mag)}
+.cond .en-t{font-size:14px;color:var(--mute);direction:ltr;text-align:end}
+.cond p{margin:12px 0 18px}
+.cond ul{list-style:none;display:grid;gap:10px;margin-bottom:22px}
+.cond li{padding-inline-start:22px;position:relative}
+.cond li::before{content:"";position:absolute;inset-inline-start:0;top:.7em;width:9px;height:9px;border-radius:50%;background:var(--mag)}
+.small{font-size:13px;color:var(--mute)}
+/* shockwave */
+.sw{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.sw .box{border:1.5px solid var(--navy);border-radius:18px;padding:30px;position:relative;overflow:hidden}
+.sw .box h3{font-size:28px}
+.sw .box .k{font-family:var(--d);color:var(--mag);font-size:15px}
+.sw .box p{margin-top:10px;color:var(--mute)}
+.sw img{width:100%;border-radius:18px;display:block;aspect-ratio:4/3;object-fit:cover}
+/* branches */
+.br{display:grid;grid-template-columns:repeat(5,1fr);gap:0;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff}
+.br button{border:0;border-inline-end:1px solid var(--line);background:#fff;text-align:start;padding:22px 18px;min-height:130px;display:flex;flex-direction:column;gap:6px}
+.br button:last-child{border-inline-end:0}
+.br button .n{font-family:var(--d);font-size:30px;color:var(--line);line-height:1}
+.br button b{font-family:var(--d);font-size:18px}
+.br button span{font-size:14px;color:var(--mute)}
+.br button[aria-pressed=true]{background:var(--mag);color:#fff}
+.br button[aria-pressed=true] .n{color:rgba(255,255,255,.45)}.br button[aria-pressed=true] span{color:#fde6f0}
+.brinfo{margin-top:16px;font-size:15px;color:var(--mute)}
+/* booking */
+.book{background:var(--navy);color:#fff}
+.book .sh p{color:#c9cdea}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:18px 24px;background:#fff;color:var(--navy);border-radius:18px;padding:30px}
+.form label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+.form select,.form input{width:100%;min-height:50px;border:1.5px solid var(--line);border-radius:12px;padding:0 14px;background:#fff}
+.form .full{grid-column:1/-1}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{border:1.5px solid var(--line);background:#fff;border-radius:10px;min-height:44px;padding:0 14px;font-size:15px}
+.chips button[aria-pressed=true]{border-color:var(--mag);background:var(--blush);color:var(--mag-d);font-weight:600}
+.chips button:disabled{opacity:.35;text-decoration:line-through;cursor:not-allowed}
+.sum{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:20px}
+.sum p{font-size:15px;color:var(--mute)}
+.err{color:#b3261e;font-size:14px;min-height:1em}
+footer{padding:40px 0;font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+/* panel */
+#dash{display:none;padding:40px 0 70px;background:#f6f5fa;min-height:80vh}
+body.dash #site{display:none}body.dash #dash{display:block}
+.ptop{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.ptop h2{font-size:30px}
+.kp{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:22px}
+.kp div{background:#fff;border:1px solid #e4e3ee;border-radius:14px;padding:18px}
+.kp b{display:block;font-family:var(--d);font-size:30px;color:var(--navy)}
+.kp span{font-size:14px;color:var(--mute)}
+.pg{display:grid;grid-template-columns:1.4fr 1fr;gap:16px}
+.card{background:#fff;border:1px solid #e4e3ee;border-radius:14px;padding:20px}
+.card h3{font-size:18px;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:start;font-weight:600;color:var(--mute);font-size:13px;padding:8px 6px;border-bottom:1px solid #e4e3ee}
+td{padding:11px 6px;border-bottom:1px solid #f0eff6;vertical-align:middle}
+.prog{display:flex;align-items:center;gap:8px}
+.prog i{display:block;height:6px;border-radius:3px;background:#ece6f0;width:90px;overflow:hidden}
+.prog i s{display:block;height:100%;background:var(--mag)}
+.st{font-size:13px;padding:3px 9px;border-radius:6px;background:#eef0fa}
+.st.d{background:#e3f3ea;color:var(--ok)}.st.w{background:var(--blush);color:var(--mag-d)}
+.rem{border:1px solid var(--line);background:#fff;border-radius:8px;min-height:36px;padding:0 10px;font-size:13px}
+.rem[aria-pressed=true]{background:var(--ok);color:#fff;border-color:var(--ok)}
+.bars{display:grid;gap:12px}
+.bars div{display:grid;grid-template-columns:110px 1fr 36px;gap:10px;align-items:center;font-size:14px}
+.bars i{height:12px;border-radius:6px;background:#c9cbe0;display:block}
+.bars div.on i{background:var(--mag)}.bars div.on span{font-weight:600}
+.psel{min-height:44px;border:1.5px solid #d9d7e6;border-radius:10px;padding:0 12px;background:#fff}
+@media (max-width:960px){
+ .bar nav{display:none}
+ .hero .g,.map .g,.sw,.pg{grid-template-columns:1fr}
+ .ph{max-width:460px}
+ .br{grid-template-columns:1fr 1fr}.br button{border-bottom:1px solid var(--line)}
+ .kp{grid-template-columns:1fr 1fr}
+}
+@media (max-width:600px){
+ .wrap{padding:0 16px}
+ .bar{gap:10px}.logo{font-size:24px}
+ .views button,#lang{padding:0 10px;font-size:14px}
+ .hero{padding:32px 0}
+ .ph .tag{inset-inline-start:10px;bottom:10px}
+ section{padding:52px 0}
+ .form{grid-template-columns:1fr;padding:20px}
+ .br{grid-template-columns:1fr}.br button{min-height:auto;flex-direction:row;align-items:baseline;gap:12px;flex-wrap:wrap}
+ .body{max-width:300px}
+ table{font-size:14px}.hide-s{display:none}
+ .bars div{grid-template-columns:90px 1fr 30px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="note"><span class="ar">تصور تصميم من O2S Labs لفيزيو. مواعيد الحجز وأرقام لوحة الفروع للتوضيح فقط.</span><span class="en">A design concept by O2S Labs for FESIO. Booking times and panel figures are illustrative.</span></div>
+<header><div class="wrap bar">
+ <a class="logo" href="#top">FESIO<small>Female Physio Therapy</small></a>
+ <nav><a href="#map"><span class="ar">بتشتكي من إيه؟</span><span class="en">What hurts?</span></a><a href="#branches"><span class="ar">الفروع</span><span class="en">Branches</span></a><a href="#book"><span class="ar">احجزي</span><span class="en">Book</span></a></nav>
+ <div class="views" role="group" aria-label="view"><button data-view="site" aria-pressed="true"><span class="ar">الموقع</span><span class="en">Site</span></button><button data-view="dash" aria-pressed="false"><span class="ar">لوحة الفروع</span><span class="en">Panel</span></button></div>
+ <button id="lang" aria-label="Switch language">EN</button>
+</div></header>
+
+<main id="site">
+<section class="hero" id="top" style="padding-top:56px"><div class="wrap g">
+ <div>
+  <h1><span class="ar">علاج طبيعي <b>للسيدات بس</b>،<br>في أقرب فرع ليكي</span><span class="en">Physiotherapy <b>for women only</b>,<br>at the branch nearest you</span></h1>
+  <p class="lead"><span class="ar">FE يعني Female. فريق أخصائيات علاج طبيعي في خمس فروع في القاهرة والجيزة: الانزلاق الغضروفي، خشونة الركبة، اعوجاج العمود الفقري وإصابات الملاعب.</span><span class="en">FE stands for Female. A team of women physiotherapists across five branches in Cairo and Giza: disc herniation, knee osteoarthritis, scoliosis and sports injuries.</span></p>
+  <div class="acts"><a class="btn b1" href="#book"><span class="ar">احجزي جلسة</span><span class="en">Book a session</span></a><a class="btn b2" href="#map"><span class="ar">حددي مكان الألم</span><span class="en">Show where it hurts</span></a></div>
+  <div class="facts">
+   <div><strong>5</strong><span class="ar">فروع</span><span class="en">branches</span></div>
+   <div><strong><span class="ar">سيدات فقط</span><span class="en">Women only</span></strong><span class="ar">أخصائيات ومريضات</span><span class="en">therapists and patients</span></div>
+   <div><strong>Shock Wave</strong><span class="ar">متاح في كل الفروع</span><span class="en">in every branch</span></div>
+  </div>
+ </div>
+ <div class="ph"><img src="room.jpg" alt="Waiting area at FESIO Zahraa El Maadi" width="900" height="1200"><div class="tag"><span class="ar"><b>فرع زهراء المعادي</b><br>بجوار مول HUB 50</span><span class="en"><b>Zahraa El Maadi branch</b><br>next to HUB 50 mall</span></div></div>
+</div></section>
+<div class="spine" aria-hidden="true"></div>
+
+<section class="map" id="map"><div class="wrap">
+ <div class="sh"><h2><span class="ar">بتشتكي من إيه؟</span><span class="en">Where does it hurt?</span></h2><p><span class="ar">اختاري مكان الألم على الجسم، وهنقولك نوع البرنامج اللي بيتعالج عندنا وتحجزي على طول.</span><span class="en">Pick the area on the body and see the program we treat it with, then book straight away.</span></p></div>
+ <div class="g">
+  <div class="body">
+   <svg viewBox="0 0 200 400" role="group" aria-label="body map">
+    <g fill="none" stroke="#1F2A6B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+     <circle cx="100" cy="42" r="22"/>
+     <path d="M88 64v12M112 64v12"/>
+     <path d="M62 86q38-14 76 0l8 70q-4 40-14 64H68q-10-24-14-64z"/>
+     <path d="M62 88 40 170l-6 52M138 88l22 82 6 52"/>
+     <path d="M74 220l-6 86-4 78M126 220l6 86 4 78"/>
+     <path d="M100 222v80"/>
+     <path d="M64 384h-14M136 384h14"/>
+    </g>
+    <path d="M100 80v128" stroke="#B8286F" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round"/>
+    <g class="hot" data-a="neck" role="button" tabindex="0" aria-pressed="false" aria-label="neck"><circle class="r" cx="100" cy="74" r="10"/><circle class="c" cx="100" cy="74" r="3.5"/></g>
+    <g class="hot" data-a="shoulder" role="button" tabindex="0" aria-pressed="false" aria-label="shoulder"><circle class="r" cx="140" cy="94" r="10"/><circle class="c" cx="140" cy="94" r="3.5"/></g>
+    <g class="hot" data-a="spine" role="button" tabindex="0" aria-pressed="false" aria-label="spine"><circle class="r" cx="100" cy="138" r="10"/><circle class="c" cx="100" cy="138" r="3.5"/></g>
+    <g class="hot" data-a="back" role="button" tabindex="0" aria-pressed="true" aria-label="lower back"><circle class="r" cx="100" cy="196" r="10"/><circle class="c" cx="100" cy="196" r="3.5"/></g>
+    <g class="hot" data-a="knee" role="button" tabindex="0" aria-pressed="false" aria-label="knee"><circle class="r" cx="69" cy="300" r="10"/><circle class="c" cx="69" cy="300" r="3.5"/></g>
+    <g class="hot" data-a="ankle" role="button" tabindex="0" aria-pressed="false" aria-label="ankle"><circle class="r" cx="134" cy="372" r="10"/><circle class="c" cx="134" cy="372" r="3.5"/></g>
+   </svg>
+  </div>
+  <div>
+   <div class="areas" id="areas"></div>
+   <div class="cond" id="cond" aria-live="polite"></div>
+  </div>
+ </div>
+</div></section>
+
+<section><div class="wrap sw">
+ <div class="box">
+  <div class="k"><span class="ar">متاح الآن في عيادات فيزيو</span><span class="en">Now at every FESIO branch</span></div>
+  <h3><span class="ar">جهاز الموجات التصادمية</span><span class="en">Shock wave therapy</span></h3>
+  <p><span class="ar">الجهاز موجود في الفروع الخمسة. الأخصائية هي اللي بتحدد بعد الكشف إذا كان مناسب لحالتك وعدد الجلسات.</span><span class="en">The device is available at all five branches. Your physiotherapist decides after the assessment whether it suits your case and how many sessions you need.</span></p>
+  <a class="btn b2" href="#book" style="margin-top:20px" data-pick="shock"><span class="ar">اسألي عن جلسة Shock Wave</span><span class="en">Ask about a shock wave session</span></a>
+ </div>
+ <img src="sign.jpg" alt="FESIO Female Physio Therapy sign" width="1000" height="675" loading="lazy">
+</div></section>
+
+<section id="branches" style="padding-top:0"><div class="wrap">
+ <div class="sh"><h2><span class="ar">زورينا في أقرب فرع ليكي</span><span class="en">Visit the branch nearest you</span></h2><p><span class="ar">خمس فروع في القاهرة والجيزة. اختاري الفرع وهيتحط في الحجز.</span><span class="en">Five branches in Cairo and Giza. Pick one and it goes into your booking.</span></p></div>
+ <div class="br" id="br"></div>
+ <p class="brinfo" id="brinfo"></p>
+</div></section>
+
+<section class="book" id="book"><div class="wrap">
+ <div class="sh"><h2><span class="ar">احجزي جلستك</span><span class="en">Book your session</span></h2><p><span class="ar">اختاري الشكوى والفرع والميعاد، والطلب هيتبعت لنا على واتساب ونأكد معاكي.</span><span class="en">Choose the complaint, branch and time. The request goes to us on WhatsApp and we confirm with you.</span></p></div>
+ <div class="form">
+  <div><label for="fc"><span class="ar">الشكوى</span><span class="en">Complaint</span></label><select id="fc"></select></div>
+  <div><label for="fb"><span class="ar">الفرع</span><span class="en">Branch</span></label><select id="fb"></select></div>
+  <div class="full"><label><span class="ar">اليوم</span><span class="en">Day</span></label><div class="chips" id="days"></div></div>
+  <div class="full"><label><span class="ar">الميعاد</span><span class="en">Time</span></label><div class="chips" id="times"></div></div>
+  <div><label for="fn"><span class="ar">الاسم</span><span class="en">Name</span></label><input id="fn" autocomplete="name"></div>
+  <div><label for="fv"><span class="ar">أول زيارة؟</span><span class="en">First visit?</span></label><select id="fv"><option value="1" data-ar="أيوه، أول مرة (كشف وتقييم)" data-en="Yes, first time (assessment)"></option><option value="0" data-ar="لا، متابعة جلسات" data-en="No, follow-up session"></option></select></div>
+  <div class="sum"><p id="sum"></p><div><p class="err" id="err"></p><button class="btn b1" id="send"><span class="ar">ابعتي الطلب على واتساب</span><span class="en">Send request on WhatsApp</span></button></div></div>
+ </div>
+</div></section>
+</main>
+
+<main id="dash"><div class="wrap">
+ <div class="ptop"><div><h2><span class="ar">لوحة الفروع</span><span class="en">Branch panel</span></h2><p class="small"><span class="ar">مثال لشاشة الإدارة: حجوزات اليوم، خطة علاج كل مريضة، والتذكير على واتساب. الأرقام للتوضيح.</span><span class="en">Example admin screen: today's bookings, each patient's treatment plan and WhatsApp reminders. Figures are illustrative.</span></p></div>
+ <select class="psel" id="pb" aria-label="branch"></select></div>
+ <div class="kp">
+  <div><b id="k1">0</b><span class="ar">جلسات النهارده</span><span class="en">sessions today</span></div>
+  <div><b id="k2">0</b><span class="ar">كشف جديد</span><span class="en">new assessments</span></div>
+  <div><b id="k3">0</b><span class="ar">مواعيد فاضية</span><span class="en">open slots</span></div>
+  <div><b id="k4">0</b><span class="ar">جلسات Shock Wave</span><span class="en">shock wave sessions</span></div>
+ </div>
+ <div class="pg">
+  <div class="card"><h3><span class="ar">جدول النهارده</span><span class="en">Today's schedule</span></h3>
+   <table><thead><tr><th><span class="ar">الميعاد</span><span class="en">Time</span></th><th><span class="ar">المريضة</span><span class="en">Patient</span></th><th class="hide-s"><span class="ar">الحالة</span><span class="en">Case</span></th><th><span class="ar">الخطة</span><span class="en">Plan</span></th><th><span class="ar">تذكير</span><span class="en">Reminder</span></th></tr></thead><tbody id="tb"></tbody></table>
+  </div>
+  <div class="card"><h3><span class="ar">الجلسات الأسبوع ده لكل فرع</span><span class="en">Sessions this week by branch</span></h3><div class="bars" id="bars"></div>
+   <p class="small" style="margin-top:18px"><span class="ar">الفرع المختار باللون الوردي. أي مريضة محجزتش الجلسة الجاية في خطتها بيظهر لها زرار "ذكّريها" في الجدول، والتذكير بيروح لها على واتساب.</span><span class="en">The selected branch is in pink. Any patient without her next plan session booked gets a "Remind" button in the schedule, and the reminder goes to her on WhatsApp.</span></p>
+  </div>
+ </div>
+</div></main>
+
+<footer><div class="wrap"><div><b style="font-family:var(--d);color:var(--mag)">FESIO</b> · <span class="ar">علاج طبيعي للسيدات فقط</span><span class="en">Female physiotherapy</span></div><div><span class="ar">حجز:</span><span class="en">Bookings:</span> <span class="ltr">015 5269 2388</span> · <span class="ar">واتساب:</span><span class="en">WhatsApp:</span> <span class="ltr">010 9622 6220</span></div></div></footer>
+
+<script>
+const WA="201096226220";
+const T=(ar,en)=>document.documentElement.lang==="ar"?ar:en;
+const AREAS={
+ neck:{ar:"الرقبة",en:"Neck",t:["آلام الرقبة والانزلاق الغضروفي العنقي","Neck pain and cervical disc problems"],d:["ألم بيوصل للكتف أو تنميل في الإيد ممكن يكون من غضروف في الرقبة. بنبدأ بكشف وتقييم، وبعدها خطة جلسات.","Pain running to the shoulder or tingling in the hand can come from a cervical disc. We start with an assessment, then a session plan."],l:[["تقييم الحركة ومكان الألم","Movement and pain assessment"],["تمارين علاجية للرقبة والكتف","Therapeutic neck and shoulder exercises"],["متابعة لحد ما الحركة ترجع طبيعي","Follow-up until movement is back to normal"]]},
+ shoulder:{ar:"الكتف",en:"Shoulder",t:["إصابات الكتف","Shoulder injuries"],d:["شد أو إصابة في الكتف من الرياضة أو الشغل اليومي.","Strain or injury in the shoulder from sport or daily work."],l:[["تقييم مدى الحركة","Range-of-motion assessment"],["تأهيل وتقوية تدريجي","Gradual rehab and strengthening"],["جلسات Shock Wave لو الأخصائية شايفاها مناسبة","Shock wave sessions if your therapist finds them suitable"]]},
+ spine:{ar:"العمود الفقري",en:"Spine",t:["اعوجاج العمود الفقري","Scoliosis"],d:["برنامج تمارين وتصحيح قوام بيتعمل على قد حالتك وسنك.","An exercise and posture program built around your case and age."],l:[["قياس وتقييم القوام","Posture measurement and assessment"],["تمارين تصحيحية","Corrective exercises"],["خطة متابعة دورية","Regular follow-up plan"]]},
+ back:{ar:"أسفل الظهر",en:"Lower back",t:["الانزلاق الغضروفي","Disc herniation"],d:["ألم أسفل الظهر اللي بينزل على الرجل من أكتر الحالات اللي بنعالجها، من غير جراحة.","Lower-back pain running down the leg is one of the conditions we treat most, without surgery."],l:[["كشف وتقييم أول زيارة","Assessment on the first visit"],["جلسات علاج طبيعي وتمارين","Physiotherapy sessions and exercises"],["تمارين للبيت بين الجلسات","Home exercises between sessions"]]},
+ knee:{ar:"الركبة",en:"Knee",t:["خشونة الركبة","Knee osteoarthritis"],d:["ألم الركبة مع السلم أو القعدة. بنشتغل على تقوية العضلات حوالين الركبة وتقليل الألم.","Knee pain on stairs or when sitting down. We work on strengthening the muscles around the knee and easing the pain."],l:[["تقييم الركبة والمشي","Knee and gait assessment"],["تقوية تدريجية","Gradual strengthening"],["Shock Wave حسب الحالة","Shock wave depending on the case"]]},
+ ankle:{ar:"الكاحل والقدم",en:"Ankle and foot",t:["إصابات الملاعب","Sports injuries"],d:["التواء أو شد بعد التمرين أو الجري. تأهيل يرجعك للرياضة بأمان.","A sprain or strain after training or running. Rehab that gets you back to sport safely."],l:[["تقييم الإصابة","Injury assessment"],["تأهيل وتمارين توازن","Rehab and balance work"],["خطة رجوع للتمرين","Return-to-training plan"]]}
+};
+const BR=[{ar:"الدقي",en:"Dokki",s:["الجيزة","Giza"]},{ar:"الشروق",en:"El Shorouk",s:["شرق القاهرة","East Cairo"]},{ar:"مدينة نصر",en:"Nasr City",s:["القاهرة","Cairo"]},{ar:"زهراء المعادي",en:"Zahraa El Maadi",s:["بجوار مول HUB 50","next to HUB 50 mall"]},{ar:"المعادي الجديدة",en:"New Maadi",s:["المعادي","Maadi"]}];
+const TIMES=["2:00","3:00","4:00","5:00","6:00","7:00","8:00","9:00"];
+let st={a:"back",b:3,day:0,time:null};
+const $=s=>document.querySelector(s);
+function draw(){
+ const lang=document.documentElement.lang;
+ $("#areas").innerHTML=Object.entries(AREAS).map(([k,v])=>`<button data-a="${k}" aria-pressed="${k===st.a}">${v[lang]}</button>`).join("");
+ document.querySelectorAll(".hot").forEach(h=>h.setAttribute("aria-pressed",h.dataset.a===st.a));
+ const A=AREAS[st.a],i=lang==="ar"?0:1;
+ $("#cond").innerHTML=`<h3>${A.t[i]}</h3><p>${A.d[i]}</p><ul>${A.l.map(x=>`<li>${x[i]}</li>`).join("")}</ul><a class="btn b1" href="#book">${T("احجزي لـ "+A.t[0],"Book for "+A.t[1].toLowerCase())}</a><p class="small" style="margin-top:14px">${T("المعلومات دي عامة، والتشخيص بيكون بعد الكشف مع الأخصائية.","General information only; diagnosis comes after the assessment with your therapist.")}</p>`;
+ $("#br").innerHTML=BR.map((b,j)=>`<button data-b="${j}" aria-pressed="${j===st.b}"><span class="n">0${j+1}</span><b>${b[lang]}</b><span>${b.s[i]}</span></button>`).join("");
+ $("#brinfo").innerHTML=st.b===3?T("فرع زهراء المعادي: عمارة 86/9، الشطر الثالث عشر، فوق فودافون والمالكي.","Zahraa El Maadi: building 86/9, 13th sector, above Vodafone and El Malky."):T("العنوان التفصيلي للفرع بيتأكد معاكي على واتساب.","The branch's full address is confirmed with you on WhatsApp.");
+ const opts=Object.entries(AREAS).map(([k,v])=>`<option value="${k}" ${k===st.a?"selected":""}>${v.t[i]}</option>`).join("")+`<option value="shock" ${st.a==="shock"?"selected":""}>${T("جلسة Shock Wave","Shock wave session")}</option>`;
+ $("#fc").innerHTML=opts;
+ $("#fb").innerHTML=BR.map((b,j)=>`<option value="${j}" ${j===st.b?"selected":""}>${b[lang]}</option>`).join("");
+ const now=new Date();
+ $("#days").innerHTML=[...Array(7)].map((_,j)=>{const d=new Date(now);d.setDate(now.getDate()+j);const lab=j===0?T("النهارده","Today"):j===1?T("بكرة","Tomorrow"):d.toLocaleDateString(lang==="ar"?"ar-EG-u-nu-latn":"en-GB",{weekday:"short",day:"numeric"});return `<button data-d="${j}" aria-pressed="${j===st.day}">${lab}</button>`}).join("");
+ $("#times").innerHTML=TIMES.map((t,j)=>{const full=((j*7+st.day*3+st.b)%5)===0;return `<button data-t="${t}" aria-pressed="${t===st.time}" ${full?"disabled":""}><span class="ltr">${t} ${T("م","PM")}</span></button>`}).join("");
+ document.querySelectorAll("#fv option").forEach(o=>o.textContent=o.dataset[lang]);
+ summary();
+ dash();
+}
+function summary(){
+ const lang=document.documentElement.lang,i=lang==="ar"?0:1;
+ const c=st.a==="shock"?T("جلسة Shock Wave","Shock wave session"):AREAS[st.a].t[i];
+ $("#sum").textContent=`${c} · ${BR[st.b][lang]} · ${st.time?st.time+" "+T("م","PM"):T("اختاري ميعاد","pick a time")}`;
+}
+document.addEventListener("click",e=>{
+ const t=e.target.closest("button,[data-pick],.hot");if(!t)return;
+ if(t.dataset.a){st.a=t.dataset.a;draw();if(t.classList.contains("hot"))return;}
+ else if(t.dataset.pick){st.a="shock";draw();}
+ else if(t.dataset.b){st.b=+t.dataset.b;draw();}
+ else if(t.dataset.d){st.day=+t.dataset.d;st.time=null;draw();}
+ else if(t.dataset.t){st.time=t.dataset.t;draw();}
+});
+document.querySelectorAll(".hot").forEach(h=>h.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();st.a=h.dataset.a;draw();}}));
+$("#fc").onchange=e=>{st.a=e.target.value;draw()};
+$("#fb").onchange=e=>{st.b=+e.target.value;draw()};
+$("#send").onclick=()=>{
+ const n=$("#fn").value.trim();
+ if(!st.time){$("#err").textContent=T("اختاري ميعاد الأول","Please pick a time first");return}
+ if(!n){$("#err").textContent=T("اكتبي اسمك","Please add your name");$("#fn").focus();return}
+ $("#err").textContent="";
+ const lang=document.documentElement.lang,i=lang==="ar"?0:1;
+ const c=st.a==="shock"?T("جلسة Shock Wave","Shock wave session"):AREAS[st.a].t[i];
+ const d=document.querySelector("#days [aria-pressed=true]").textContent;
+ const first=$("#fv").value==="1";
+ const msg=lang==="ar"?`أهلاً فيزيو، عايزة أحجز جلسة.\nالاسم: ${n}\nالشكوى: ${c}\nالفرع: ${BR[st.b].ar}\nاليوم: ${d}\nالميعاد: ${st.time} م\n${first?"أول زيارة (كشف وتقييم)":"متابعة جلسات"}`:`Hello FESIO, I'd like to book a session.\nName: ${n}\nComplaint: ${c}\nBranch: ${BR[st.b].en}\nDay: ${d}\nTime: ${st.time} PM\n${first?"First visit (assessment)":"Follow-up session"}`;
+ window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(msg),"_blank","noopener");
+};
+/* panel */
+const PAT=[["2:00",["م. أ.","M. A."],"back",3,10],["3:00",["ن. س.","N. S."],"knee",6,8],["4:00",["ر. ع.","R. A."],"spine",2,12],["5:00",["ه. م.","H. M."],"shock",1,5],["6:00",["س. ك.","S. K."],"ankle",5,6],["7:00",["د. ف.","D. F."],"neck",4,8],["8:00",["ل. ح.","L. H."],"back",8,10]];
+let rem={};
+function dash(){
+ const lang=document.documentElement.lang,i=lang==="ar"?0:1,b=+($("#pb").value||3);
+ $("#pb").innerHTML=BR.map((x,j)=>`<option value="${j}" ${j===b?"selected":""}>${x[lang]}</option>`).join("");
+ const rows=PAT.slice(0,4+(b%4));
+ $("#k1").textContent=rows.length;$("#k2").textContent=1+(b%3);$("#k3").textContent=8-rows.length;$("#k4").textContent=rows.filter(r=>r[2]==="shock"||r[2]==="knee").length;
+ $("#tb").innerHTML=rows.map((r,j)=>{const c=r[2]==="shock"?"Shock Wave":AREAS[r[2]].t[i];const k=b+"-"+j;const done=j<2;return `<tr><td class="ltr">${r[0]}</td><td>${r[1][i]}</td><td class="hide-s">${c}</td><td><div class="prog"><i><s style="width:${r[3]/r[4]*100}%"></s></i><span class="ltr">${r[3]}/${r[4]}</span></div></td><td>${done?`<span class="st d">${T("حضرت","Attended")}</span>`:`<button class="rem" data-r="${k}" aria-pressed="${!!rem[k]}">${rem[k]?T("اتبعت","Sent"):T("ذكّريها","Remind")}</button>`}</td></tr>`}).join("");
+ const w=[34,22,41,29,26];
+ $("#bars").innerHTML=BR.map((x,j)=>`<div class="${j===b?"on":""}"><span>${x[lang]}</span><i style="width:${w[j]/41*100}%"></i><span class="ltr">${w[j]}</span></div>`).join("");
+}
+$("#pb").addEventListener("change",dash);
+document.addEventListener("click",e=>{const r=e.target.closest("[data-r]");if(r){rem[r.dataset.r]=!rem[r.dataset.r];dash();}});
+document.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>{const d=b.dataset.view==="dash";document.body.classList.toggle("dash",d);document.querySelectorAll("[data-view]").forEach(x=>x.setAttribute("aria-pressed",x===b));window.scrollTo(0,0)});
+$("#lang").onclick=()=>{const h=document.documentElement,ar=h.lang!=="ar";h.lang=ar?"ar":"en";h.dir=ar?"rtl":"ltr";$("#lang").textContent=ar?"EN":"ع";draw()};
+draw();
+</script>
+</body></html>
