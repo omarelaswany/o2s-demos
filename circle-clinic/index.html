@@ -180,6 +180,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .num,.lat,.kpi b,.tm,.price{font-variant-numeric:tabular-nums}
 html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3{letter-spacing:0}
 </style>
+<link rel="stylesheet" href="../o2s-kit/ui.css">
+<script src="../o2s-kit/ui.js" defer></script>
 </head>
 <body>
 <div class="note"><span class="ar">تصوّر مقترح من O2S Labs لـ Circle Clinic. الصور من صفحة العيادة على جوجل ماب، والمواعيد وأرقام لوحة العيادة توضيحية.</span><span class="en">A concept by O2S Labs for Circle Clinic. Photos come from the clinic's own Google Maps page; time slots and panel figures are illustrative.</span></div>
@@ -195,7 +197,7 @@ html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3{letter-spacing:0}
  </div>
 </div></header>
 
-<main id="site">
+<main id="site" data-k-site>
 <div class="hero" id="top"><div class="wrap g">
  <div>
   <p class="kicker"><span class="ar">مع د. كيرلس · مكرم عبيد، مدينة نصر</span><span class="en">With Dr. Kirollos · Makram Ebeid, Nasr City</span></p>
@@ -213,7 +215,7 @@ html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3{letter-spacing:0}
  <figure class="photo"><img src="room.jpg" alt="غرفة العلاج في Circle Clinic" width="1600" height="1200"><figcaption><span class="ar">غرفة الجلسات في العيادة</span><span class="en">The clinic's treatment room</span></figcaption></figure>
 </div></div>
 
-<section id="where"><div class="wrap"><div class="finder">
+<section data-k-nav="Where it hurts|فين الألم" id="where"><div class="wrap"><div class="finder">
  <h2><span class="ar">فين الألم؟</span><span class="en">Where does it hurt?</span></h2>
  <p class="sub"><span class="ar">اختار المكان، ونقولك إحنا بنبدأ بإيه عادةً. ساعات الألم بيظهر في مكان وسببه في مكان تاني، زي مفصل الحوض اللي ضهرك هو اللي بيحس بيه.</span><span class="en">Pick the area and see how we usually start. Pain often shows up in one place with its cause in another, like a hip joint problem you feel in your back.</span></p>
  <div class="fg">
@@ -231,13 +233,13 @@ html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3{letter-spacing:0}
  </div>
 </div></div></section>
 
-<section id="methods"><div class="wrap">
+<section data-k-nav="Treatments|العلاجات" id="methods"><div class="wrap">
  <h2><span class="ar">العلاجات في العيادة</span><span class="en">Treatments at the clinic</span></h2>
  <p class="sub"><span class="ar">الخطة بتجمع أكتر من طريقة حسب حالتك. دي الطرق اللي بنشتغل بيها.</span><span class="en">Your plan combines methods to suit your case. These are the ones we work with.</span></p>
  <div class="methods" id="mlist"></div>
 </div></section>
 
-<section id="visit" style="background:#fff;border-block:1px solid var(--line)"><div class="wrap">
+<section data-k-nav="First visit|أول زيارة" id="visit" style="background:#fff;border-block:1px solid var(--line)"><div class="wrap">
  <h2><span class="ar">أول زيارة بتمشي إزاي</span><span class="en">How the first visit goes</span></h2>
  <p class="sub"><span class="ar">علشان تعرف هتدخل على إيه قبل ما تيجي.</span><span class="en">So you know what to expect before you come in.</span></p>
  <div class="steps">
@@ -248,7 +250,7 @@ html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3{letter-spacing:0}
  </div>
 </div></section>
 
-<section id="book"><div class="wrap book">
+<section data-k-nav="Book|احجز" id="book"><div class="wrap book">
  <div class="panel-card">
   <h2 style="font-size:24px;margin-bottom:18px"><span class="ar">احجز جلستك</span><span class="en">Book your session</span></h2>
   <div class="field"><label><span class="ar">الشكوى</span><span class="en">What's bothering you</span></label><div class="chips" id="bArea" role="group"></div></div>
@@ -279,7 +281,7 @@ html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3{letter-spacing:0}
 </div></section>
 </main>
 
-<div id="dash"><div class="wrap">
+<div id="dash" data-k-panel data-k-name="Circle Clinic|Circle Clinic"><div class="wrap">
  <div class="dh">
   <div><h2><span class="ar">لوحة العيادة</span><span class="en">Clinic panel</span></h2><p style="color:var(--mute)"><span class="ar">اللي بيظهر للعيادة بس: الحجوزات، خطط المرضى، والمتابعة. الأرقام توضيحية.</span><span class="en">Only the clinic sees this: bookings, patient plans and follow-ups. Figures are illustrative.</span></p></div>
   <span class="tag"><span class="ar">النهارده</span><span class="en">Today</span></span>

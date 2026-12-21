@@ -167,6 +167,8 @@ html[lang=ar] .dh h2{font-size:32px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 </style>
+<link rel="stylesheet" href="../o2s-kit/ui.css">
+<script src="../o2s-kit/ui.js" defer></script>
 </head>
 <body>
 <div class="note"><span class="en">A concept by O2S Labs for Café Pain des Rois. Menu details, orders and figures are illustrative.</span><span class="ar">تصوّر مقترح من O2S Labs لكافيه Pain des Rois. تفاصيل المنيو والطلبات والأرقام توضيحية.</span></div>
@@ -178,8 +180,8 @@ html[lang=ar] .dh h2{font-size:32px}
  </div>
 </header>
 
-<main id="site">
- <section class="hero" id="top">
+<main id="site" data-k-site>
+ <section data-k-nav="Home|الرئيسية" class="hero" id="top">
   <div class="wrap">
    <div>
     <span class="kicker"><span class="en">French bakery · Zamalek</span><span class="ar">مخبز فرنسي · الزمالك</span></span>
@@ -195,7 +197,7 @@ html[lang=ar] .dh h2{font-size:32px}
     </div>
  </section>
 
- <section class="s">
+ <section data-k-nav="Your day|يومك" class="s">
   <div class="wrap">
    <span class="kicker"><span class="en">Your day, French style</span><span class="ar">يومك على الطريقة الفرنسية</span></span>
    <h2 class="d"><span class="en">From the first croissant to the last coffee</span><span class="ar">من أول كرواسون لحد آخر فنجان قهوة</span></h2>
@@ -207,7 +209,7 @@ html[lang=ar] .dh h2{font-size:32px}
   </div>
  </section>
 
- <section class="s ord" id="order">
+ <section data-k-nav="Order|اطلب" class="s ord" id="order">
   <div class="wrap">
    <span class="kicker"><span class="en">Order ahead</span><span class="ar">اطلب مقدمًا</span></span>
    <h2 class="d"><span class="en">Pick it up warm, or have it delivered</span><span class="ar">استلمه سخن، أو يوصلك لحد البيت</span></h2>
@@ -232,7 +234,7 @@ html[lang=ar] .dh h2{font-size:32px}
   </div>
  </section>
 
- <section class="s" id="boxes">
+ <section data-k-nav="Office boxes|بوكسات المكتب" class="s" id="boxes">
   <div class="wrap">
    <span class="kicker"><span class="en">For meetings & gatherings</span><span class="ar">للاجتماعات والعزومات</span></span>
    <h2 class="d"><span class="en">Breakfast boxes for the office</span><span class="ar">بوكسات فطار للمكتب</span></h2>
@@ -245,7 +247,7 @@ html[lang=ar] .dh h2{font-size:32px}
   </div>
  </section>
 
- <section class="s" style="padding-top:0">
+ <section data-k-nav="Visit|زورنا" class="s" style="padding-top:0">
   <div class="wrap visit">
    <div>
     <span class="kicker"><span class="en">Visit us</span><span class="ar">زورنا</span></span>
@@ -262,7 +264,7 @@ html[lang=ar] .dh h2{font-size:32px}
  </section>
 </main>
 
-<main id="dash" class="hide">
+<main id="dash" class="hide" data-k-panel data-k-name="Pain des Rois|Pain des Rois">
  <div class="wrap">
   <div class="dh"><div><span class="kicker"><span class="en">Owner panel · illustrative data</span><span class="ar">لوحة المالك · بيانات توضيحية</span></span><h2 class="d"><span class="en">Today at Pain des Rois</span><span class="ar">النهارده في Pain des Rois</span></h2></div></div>
   <div class="kpis">

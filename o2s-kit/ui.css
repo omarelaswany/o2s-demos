@@ -1,0 +1,103 @@
+/* O2S demo kit: section sidebar + drawer, panel app shell, reveal motion, button feedback.
+   Colours come from --k-* variables that ui.js reads from the demo (override them in the demo's :root). */
+:root{--k-ease:cubic-bezier(.22,1,.36,1);--k-side-w:248px}
+
+/* ---------- reveal motion ---------- */
+html.k-js .k-rv{opacity:0;translate:0 18px;transition:opacity .6s var(--k-ease),translate .6s var(--k-ease);transition-delay:var(--k-d,0ms)}
+html.k-js .k-rv.k-in{opacity:1;translate:none}
+html.k-js .k-img img{scale:1.06;transition:scale 1.1s var(--k-ease)}
+html.k-js .k-img.k-in img{scale:1}
+.k-flash{animation:k-flash 1.2s var(--k-ease)}
+@keyframes k-flash{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--k-accent) 40%,transparent)}100%{box-shadow:0 0 0 14px transparent}}
+
+/* ---------- button feedback ---------- */
+.k-btn{transition:background-color .2s var(--k-ease),color .2s var(--k-ease),border-color .2s var(--k-ease),box-shadow .2s var(--k-ease),translate .2s var(--k-ease),scale .12s var(--k-ease)}
+.k-btn:hover{translate:0 -1px;box-shadow:0 6px 16px -8px color-mix(in srgb,var(--k-ink) 45%,transparent)}
+.k-btn:active{scale:.97;translate:none;box-shadow:none}
+.k-tog{transition:background-color .2s var(--k-ease),color .2s var(--k-ease),border-color .2s var(--k-ease),scale .12s var(--k-ease)}
+.k-tog:active{scale:.96}
+.k-inkhost{overflow:hidden}
+.k-inkhost.k-rel{position:relative}
+.k-ink{position:absolute;border-radius:50%;pointer-events:none;background:currentColor;opacity:.18;scale:0;animation:k-ink .6s var(--k-ease) forwards}
+@keyframes k-ink{to{scale:1;opacity:0}}
+
+/* ---------- scroll progress ---------- */
+.k-prog{position:fixed;inset-inline:0;top:0;height:2px;z-index:60;pointer-events:none}
+.k-prog i{display:block;height:100%;width:100%;background:var(--k-accent);transform-origin:left;scale:var(--k-p,0) 1}
+html[dir=rtl] .k-prog i{transform-origin:right}
+
+/* ---------- site sidebar (desktop rail) ---------- */
+.k-rail{position:fixed;inset-inline-end:20px;top:50%;translate:0 -50%;z-index:25;display:grid;gap:2px;width:var(--k-rail-w,104px);opacity:0;pointer-events:none;transition:opacity .3s var(--k-ease)}
+.k-rail.k-on{opacity:1;pointer-events:auto}
+.k-rail a{display:flex;align-items:center;gap:8px;padding:6px 0;font-size:13px;line-height:1.3;color:color-mix(in srgb,var(--k-ink) 55%,transparent);text-decoration:none;transition:color .2s var(--k-ease)}
+.k-rail a::before{content:"";flex:none;width:12px;height:1px;background:currentColor;transition:width .25s var(--k-ease),background-color .2s}
+.k-rail a:hover{color:var(--k-ink)}
+.k-rail a[aria-current=true]{color:var(--k-ink)}
+.k-rail a[aria-current=true]::before{width:22px;height:2px;background:var(--k-accent)}
+.k-rail.k-dark a{color:rgba(255,255,255,.6)}.k-rail.k-dark a:hover,.k-rail.k-dark a[aria-current=true]{color:#fff}
+body.k-panel-on .k-rail,body.k-panel-on .k-prog,body.k-panel-on .k-top{display:none}
+
+/* ---------- menu button + drawer ---------- */
+.k-menu{display:none;width:40px;height:40px;border-radius:8px;border:1px solid color-mix(in srgb,currentColor 25%,transparent);background:transparent;color:inherit;cursor:pointer;place-items:center;flex:none;padding:0}
+.k-menu svg{width:18px;height:18px}
+body.k-norail .k-menu{display:grid}
+@media (max-width:980px){.k-menu{display:grid}}
+body.k-panel-on .k-menu{display:none}
+.k-scrim{position:fixed;inset:0;z-index:70;background:rgba(10,12,16,.42);opacity:0;pointer-events:none;transition:opacity .3s var(--k-ease)}
+.k-drawer{position:fixed;top:0;bottom:0;inset-inline-end:0;z-index:71;width:min(340px,86vw);background:var(--k-bg);color:var(--k-ink);display:flex;flex-direction:column;padding:20px;translate:100% 0;transition:translate .35s var(--k-ease);box-shadow:0 0 40px rgba(0,0,0,.18)}
+html[dir=rtl] .k-drawer{translate:-100% 0}
+body.k-open .k-scrim{opacity:1;pointer-events:auto}
+body.k-open .k-drawer{translate:none}
+.k-drawer .k-dh{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+.k-drawer .k-dh b{font-size:16px;font-weight:500}
+.k-drawer .k-x{width:40px;height:40px;border-radius:8px;border:1px solid var(--k-line);background:transparent;color:inherit;cursor:pointer;display:grid;place-items:center}
+.k-drawer nav{display:grid;gap:2px;flex:1;align-content:start;overflow:auto}
+.k-drawer nav a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;padding:0 12px;border-radius:8px;color:inherit;text-decoration:none;font-size:17px;transition:background-color .2s var(--k-ease)}
+.k-drawer nav a:hover,.k-drawer nav a[aria-current=true]{background:color-mix(in srgb,var(--k-accent) 12%,transparent)}
+.k-drawer nav a[aria-current=true]{box-shadow:inset 2px 0 0 var(--k-accent)}
+html[dir=rtl] .k-drawer nav a[aria-current=true]{box-shadow:inset -2px 0 0 var(--k-accent)}
+.k-drawer nav a small{font-size:13px;color:color-mix(in srgb,var(--k-ink) 50%,transparent);font-variant-numeric:tabular-nums}
+.k-drawer .k-cta{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border-radius:10px;background:var(--k-accent);color:var(--k-on-accent,#fff);text-decoration:none;font-weight:500;margin-top:16px}
+.k-drawer .k-cta svg,.k-drawer .k-x svg{width:18px;height:18px}
+
+/* ---------- back to top ---------- */
+.k-top{position:fixed;inset-inline-start:16px;bottom:16px;z-index:29;width:44px;height:44px;border-radius:50%;border:1px solid var(--k-line);background:var(--k-bg);color:var(--k-ink);display:grid;place-items:center;cursor:pointer;opacity:0;translate:0 8px;pointer-events:none;transition:opacity .25s var(--k-ease),translate .25s var(--k-ease);box-shadow:0 4px 12px rgba(0,0,0,.08)}
+.k-top.k-on{opacity:1;translate:none;pointer-events:auto}
+.k-top svg{width:18px;height:18px}
+
+/* ---------- panel app shell ---------- */
+.k-app{display:grid;grid-template-columns:var(--k-side-w) minmax(0,1fr);max-width:1480px;margin:0 auto;align-items:start}
+.k-side{position:sticky;top:var(--k-head,0px);height:calc(100vh - var(--k-head,0px));display:flex;flex-direction:column;gap:4px;padding:24px 16px;border-inline-end:1px solid var(--k-line);background:var(--k-side-bg,var(--k-bg));color:var(--k-ink);overflow:auto}
+.k-side .k-who{display:flex;align-items:center;gap:10px;padding:4px 8px 16px;margin-bottom:8px;border-bottom:1px solid var(--k-line)}
+.k-side .k-who i{width:32px;height:32px;border-radius:8px;background:var(--k-accent);color:var(--k-on-accent,#fff);display:grid;place-items:center;font-style:normal;font-weight:500;font-size:14px;flex:none}
+.k-side .k-who b{display:block;font-size:14px;font-weight:500;line-height:1.3}
+.k-side .k-who small{display:block;font-size:12px;color:color-mix(in srgb,var(--k-ink) 55%,transparent)}
+.k-side .k-lbl{font-size:12px;color:color-mix(in srgb,var(--k-ink) 50%,transparent);padding:12px 10px 4px}
+.k-side a{display:flex;align-items:center;gap:10px;min-height:36px;padding:0 10px;border-radius:8px;color:color-mix(in srgb,var(--k-ink) 78%,transparent);text-decoration:none;font-size:14px;line-height:1.25;transition:background-color .2s var(--k-ease),color .2s var(--k-ease)}
+.k-side a svg{width:16px;height:16px;flex:none;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;opacity:.8}
+.k-side a:hover{background:color-mix(in srgb,var(--k-ink) 6%,transparent);color:var(--k-ink)}
+.k-side a[aria-current=true]{background:color-mix(in srgb,var(--k-accent) 13%,transparent);color:var(--k-ink)}
+.k-side a[aria-current=true] svg{opacity:1;color:var(--k-accent-ink,var(--k-accent))}
+.k-side a .k-n{margin-inline-start:auto;font-size:12px;font-variant-numeric:tabular-nums;color:color-mix(in srgb,var(--k-ink) 55%,transparent)}
+.k-side .k-foot{margin-top:auto;padding-top:16px;border-top:1px solid var(--k-line);display:grid;gap:8px}
+.k-side .k-live{display:flex;align-items:center;gap:8px;font-size:12px;color:color-mix(in srgb,var(--k-ink) 60%,transparent);padding:0 10px}
+.k-side .k-live::before{content:"";width:7px;height:7px;border-radius:50%;background:#3d9a5f;box-shadow:0 0 0 0 rgba(61,154,95,.5);animation:k-live 2.4s ease-out infinite}
+@keyframes k-live{0%{box-shadow:0 0 0 0 rgba(61,154,95,.45)}80%,100%{box-shadow:0 0 0 7px rgba(61,154,95,0)}}
+.k-side .k-back svg{width:16px;height:16px;flex:none}
+.k-side .k-back{display:flex;align-items:center;justify-content:center;gap:8px;min-height:40px;border-radius:8px;border:1px solid var(--k-line);background:transparent;color:inherit;cursor:pointer;font:inherit;font-size:14px}
+.k-main{min-width:0}
+.k-blk{scroll-margin-top:calc(var(--k-head,0px) + 16px)}
+@media (max-width:980px){
+  .k-app{grid-template-columns:minmax(0,1fr)}
+  .k-side{position:sticky;top:var(--k-head,0px);z-index:15;height:auto;flex-direction:row;align-items:center;gap:4px;padding:8px 12px;border-inline-end:0;border-bottom:1px solid var(--k-line);overflow-x:auto;scrollbar-width:none}
+  .k-side::-webkit-scrollbar{display:none}
+  .k-side .k-who,.k-side .k-lbl,.k-side .k-foot{display:none}
+  .k-side a{flex:none;white-space:nowrap;min-height:36px}
+  .k-side a .k-n{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  html.k-js .k-rv{opacity:1;translate:none;transition:none}
+  html.k-js .k-img img{scale:1;transition:none}
+  .k-ink,.k-flash,.k-side .k-live::before{animation:none}
+  .k-drawer,.k-scrim,.k-btn,.k-tog{transition:none}
+}

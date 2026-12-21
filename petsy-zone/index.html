@@ -143,6 +143,8 @@ td button.done{background:var(--teal-s);border-color:var(--teal-s);color:var(--t
  .pic .logo{inset-inline-start:-14px;width:44%}
 }
 </style>
+<link rel="stylesheet" href="../o2s-kit/ui.css">
+<script src="../o2s-kit/ui.js" defer></script>
 </head>
 <body>
 <div class="note"><span class="ar">تصوّر مقترح من O2S Labs لعيادة Petsy Zone. الصور من صفحة العيادة على جوجل ماب، ومثال المتابعة وأرقام لوحة العيادة توضيحية.</span><span class="en">A concept by O2S Labs for Petsy Zone. Photos come from the clinic's own Google Maps page; the follow-up example and panel figures are illustrative.</span></div>
@@ -152,8 +154,8 @@ td button.done{background:var(--teal-s);border-color:var(--teal-s);color:var(--t
  <button class="lang" id="lang" aria-label="Switch to English">EN</button>
 </div></header>
 
-<main class="site">
-<section class="hero"><div class="wrap hw">
+<main class="site" data-k-site>
+<section data-k-nav="Home|الرئيسية" class="hero"><div class="wrap hw">
  <div>
   <span class="open"><i></i><span class="ar">مفتوحين دلوقتي · 24 ساعة كل يوم</span><span class="en">Open now · 24 hours, every day</span></span>
   <h1><span class="ar">عيادة لقطتك وكلبك، شغّالة الساعة 3 الفجر زي الساعة 3 العصر</span><span class="en">A vet for your cat and dog, as open at 3 AM as at 3 PM</span></h1>
@@ -179,7 +181,7 @@ td button.done{background:var(--teal-s);border-color:var(--teal-s);color:var(--t
 </div></div>
 </section>
 
-<section id="care"><div class="wrap">
+<section data-k-nav="Care|الخدمات" id="care"><div class="wrap">
  <div class="hd"><div><h2><span class="ar">بنعمل إيه في العيادة</span><span class="en">What we do at the clinic</span></h2><p><span class="ar">قطط وكلاب، من أول كشف لحد ما يرجع البيت.</span><span class="en">Cats and dogs, from the first check-up until they're home.</span></p></div></div>
  <div class="svc">
   <div><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M6 3v6a6 6 0 0 0 12 0V3"/><path d="M12 15v3a3 3 0 0 0 6 0v-1"/><circle cx="18" cy="15" r="2"/></svg></span><h3><span class="ar">كشف وتشخيص</span><span class="en">Check-ups and diagnosis</span></h3><p><span class="ar">كشف كامل وشرح واضح للحالة والخطة قبل أي علاج.</span><span class="en">A full exam and a clear explanation of the case and plan before any treatment.</span></p></div>
@@ -191,7 +193,7 @@ td button.done{background:var(--teal-s);border-color:var(--teal-s);color:var(--t
  </div>
 </div></section>
 
-<section id="book" style="padding-top:0"><div class="wrap">
+<section data-k-nav="Book|احجز" id="book" style="padding-top:0"><div class="wrap">
  <div class="book">
   <div class="side">
    <h2><span class="ar">احجز في دقيقة</span><span class="en">Book in a minute</span></h2>
@@ -216,7 +218,7 @@ td button.done{background:var(--teal-s);border-color:var(--teal-s);color:var(--t
  </div>
 </div></section>
 
-<section style="background:#fff;border-block:1px solid var(--line)"><div class="wrap stay">
+<section data-k-nav="Overnight stays|الإقامة" style="background:#fff;border-block:1px solid var(--line)"><div class="wrap stay">
  <div class="ph"><img src="ward.jpg" alt="محلول معلّق في العيادة" loading="lazy" width="1000" height="1102"></div>
  <div>
   <h2 style="font-size:clamp(28px,3.4vw,38px)"><span class="ar">حيوانك بايت عندنا؟ مش هتفضل مستني تليفون</span><span class="en">Pet staying overnight? You won't be left waiting for a call</span></h2>
@@ -226,12 +228,12 @@ td button.done{background:var(--teal-s);border-color:var(--teal-s);color:var(--t
  </div>
 </div></section>
 
-<section id="shop"><div class="wrap">
+<section data-k-nav="Shop|المحل" id="shop"><div class="wrap">
  <div class="hd"><div><h2><span class="ar">من المحل</span><span class="en">From the shop</span></h2><p><span class="ar">أكل، أطباق، لبس وألعاب. اسأل عن المتاح والسعر على واتساب وخده وانت خارج من الكشف.</span><span class="en">Food, bowls, clothes and toys. Ask what's in stock and the price on WhatsApp, and pick it up after the visit.</span></p></div></div>
  <div class="shop" id="shopg"></div>
 </div></section>
 
-<section id="visit" style="padding-top:0"><div class="wrap visit">
+<section data-k-nav="Visit|العنوان" id="visit" style="padding-top:0"><div class="wrap visit">
  <div class="box">
   <div class="hours num">24/7</div>
   <p style="margin:8px 0 0;color:var(--muted)"><span class="ar">مفتوحين طول اليوم كل يوم. للكشف العادي يُفضّل تحجز الأول.</span><span class="en">Open all day, every day. For routine visits, booking first is best.</span></p>
@@ -243,7 +245,7 @@ td button.done{background:var(--teal-s);border-color:var(--teal-s);color:var(--t
 </div></section>
 </main>
 
-<section class="dashv" aria-label="Clinic panel"><div class="wrap">
+<section class="dashv" aria-label="Clinic panel" data-k-panel data-k-name="Petsy Zone|Petsy Zone"><div class="wrap">
  <h2 style="font-size:30px"><span class="ar">لوحة العيادة</span><span class="en">Clinic panel</span></h2>
  <p class="small" style="margin:4px 0 0"><span class="ar">مثال توضيحي: الحجوزات اللي جت من واتساب، الحالات المحجوزة، والتذكيرات في مكان واحد.</span><span class="en">Illustrative: WhatsApp bookings, admitted pets and reminders in one place.</span></p>
  <div class="kpis">

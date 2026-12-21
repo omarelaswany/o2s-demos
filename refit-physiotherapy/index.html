@@ -144,6 +144,8 @@ td button,.list button{border:1px solid var(--line);background:#fff;border-radiu
  .alist button{font-size:15px;padding:10px 12px}
 }
 </style>
+<link rel="stylesheet" href="../o2s-kit/ui.css">
+<script src="../o2s-kit/ui.js" defer></script>
 </head>
 <body>
 <div class="note"><span class="en">A concept by O2S Labs for ReFit Clinic. Photos come from the clinic's own Google Maps page; the plan card and panel figures are illustrative.</span><span class="ar">تصوّر مقترح من O2S Labs لعيادة ReFit. الصور من صفحة العيادة على جوجل ماب، وكارت الخطة وأرقام اللوحة توضيحية.</span></div>
@@ -153,8 +155,8 @@ td button,.list button{border:1px solid var(--line);background:#fff;border-radiu
  <button class="lang" id="lang" aria-label="التحويل للعربي">ع</button>
 </div></header>
 
-<main class="site">
-<section class="hero"><div class="wrap hw">
+<main class="site" data-k-site>
+<section data-k-nav="Home|الرئيسية" class="hero"><div class="wrap hw">
  <div>
   <h1><span class="en">Physiotherapy in Dokki that gets you back to the pitch, the gym or just the stairs</span><span class="ar">علاج طبيعي في الدقي يرجّعك للملعب، للجيم، أو حتى للسلم من غير وجع</span></h1>
   <p class="lead"><span class="en">Assessment, a clear treatment plan and hands-on sessions in our rooms and rehab area near Gameat El-Dowal, from neck and back pain to sports injuries.</span><span class="ar">تقييم، خطة علاج واضحة، وجلسات في غرفنا ومنطقة التأهيل قريب من جامعة الدول، من آلام الرقبة والضهر للإصابات الرياضية.</span></p>
@@ -178,7 +180,7 @@ td button,.list button{border:1px solid var(--line);background:#fff;border-radiu
  </div>
 </div></section>
 
-<section id="areas" style="background:#ecebe7"><div class="wrap">
+<section data-k-nav="Where it hurts|فين الألم" id="areas" style="background:#ecebe7"><div class="wrap">
  <div class="hd"><h2><span class="en">Where does it hurt?</span><span class="ar">بيوجعك فين؟</span></h2><p><span class="en">Pick an area to see how a first visit usually goes. The therapist decides the plan after assessing you.</span><span class="ar">اختار المكان وشوف أول زيارة بتمشي إزاي. الخطة بيحددها المعالج بعد التقييم.</span></p></div>
  <div class="areas">
   <div class="alist" id="alist"></div>
@@ -186,7 +188,7 @@ td button,.list button{border:1px solid var(--line);background:#fff;border-radiu
  </div>
 </div></section>
 
-<section id="book"><div class="wrap book">
+<section data-k-nav="Book|احجز" id="book"><div class="wrap book">
  <div class="intro">
   <div class="hd" style="margin-bottom:16px"><h2><span class="en">Book your first assessment</span><span class="ar">احجز أول تقييم</span></h2></div>
   <p><span class="en">Choose the area, a day and a time. The message is written for you and opens in WhatsApp to the clinic's number, and the team confirms the slot.</span><span class="ar">اختار المكان واليوم والوقت. الرسالة بتتكتب لوحدها وتفتح على واتساب العيادة، والفريق يأكدلك الميعاد.</span></p>
@@ -206,7 +208,7 @@ td button,.list button{border:1px solid var(--line);background:#fff;border-radiu
  </div>
 </div></section>
 
-<section style="padding-top:0"><div class="wrap">
+<section data-k-nav="The clinic|العيادة" style="padding-top:0"><div class="wrap">
  <div class="hd"><h2><span class="en">The clinic</span><span class="ar">العيادة</span></h2><p><span class="en">Private treatment rooms, a rehab area with turf and wall bars, and the devices your plan calls for.</span><span class="ar">غرف علاج خاصة، منطقة تأهيل فيها نجيل وعُقل حائط، والأجهزة اللي خطتك محتاجاها.</span></p></div>
  <div class="space">
   <figure class="t"><img src="rehab.jpg" alt="" loading="lazy"><figcaption><span class="en">Rehab area</span><span class="ar">منطقة التأهيل</span></figcaption></figure>
@@ -218,7 +220,7 @@ td button,.list button{border:1px solid var(--line);background:#fff;border-radiu
  </div>
 </div></section>
 
-<section style="padding-top:0"><div class="wrap"><div class="visit">
+<section data-k-nav="Find us|مكاننا" style="padding-top:0"><div class="wrap"><div class="visit">
  <div><h2><span class="en">Find us</span><span class="ar">مكاننا</span></h2><p><span class="en">Above Kheir Zaman on El-Madina El-Monawwara Street in Dokki, a few minutes from Gameat El-Dowal and Mohandessin.</span><span class="ar">فوق خير زمان في شارع المدينة المنورة بالدقي، دقايق من جامعة الدول والمهندسين.</span></p></div>
  <ul>
   <li><svg class="i" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><div><span class="en">9 El-Madina El-Monawwara St, Dokki, Giza</span><span class="ar">9 ش المدينة المنورة، الدقي، الجيزة</span><small><a href="https://www.google.com/maps/search/?api=1&query=ReFit+Physiotherapy+Dokki" target="_blank" rel="noopener"><span class="en">Open in Maps</span><span class="ar">افتح على الخريطة</span></a></small></div></li>
@@ -228,7 +230,7 @@ td button,.list button{border:1px solid var(--line);background:#fff;border-radiu
 </div></div></section>
 </main>
 
-<section class="dashv" aria-label="Clinic panel"><div class="wrap">
+<section class="dashv" aria-label="Clinic panel" data-k-panel data-k-name="ReFit Clinic|ReFit Clinic"><div class="wrap">
  <h2 style="font-size:30px"><span class="en">Clinic panel</span><span class="ar">لوحة العيادة</span></h2>
  <p style="color:var(--muted);margin:4px 0 0;font-size:15px"><span class="en">Illustrative: bookings from WhatsApp, each patient's plan, and who needs a nudge.</span><span class="ar">مثال توضيحي: الحجوزات من واتساب، خطة كل مريض، ومين محتاج تذكير.</span></p>
  <div class="kpis">

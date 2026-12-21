@@ -24,22 +24,22 @@ svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stro
 header{position:sticky;top:0;z-index:30;background:rgba(245,237,227,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;gap:14px;height:70px}
 .brand{display:flex;align-items:center;gap:11px;text-decoration:none;margin-inline-end:auto;min-width:0}
-.roundel{width:46px;height:46px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#9b3a86,var(--plum) 70%);box-shadow:0 0 0 2px var(--cham),0 0 0 3.5px var(--gold);display:grid;place-items:center;flex:none}
+.roundel{width:46px;height:46px;border-radius:50%;background:var(--plum);display:grid;place-items:center;flex:none}
 .roundel span{font-family:"Pinyon Script",cursive;color:#fff;font-size:23px;line-height:1;transform:translateY(2px)}
 .brand b{display:block;font-family:"Cormorant Garamond",serif;font-size:21px;font-weight:600;color:var(--plum);line-height:1.05;white-space:nowrap}
-.brand small{display:block;font-size:11.5px;color:var(--mute);letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
+.brand small{display:block;font-size:11.5px;color:var(--mute);white-space:nowrap}
 html[lang=ar] .brand small{letter-spacing:0;font-size:12px}
-.seg{display:flex;background:var(--cham2);border-radius:999px;padding:3px}
-.seg button{border:0;background:none;padding:8px 14px;border-radius:999px;font-size:14px;cursor:pointer;color:var(--mute);white-space:nowrap;font-weight:600}
+.seg{display:flex;background:var(--cham2);border-radius:10px;padding:3px}
+.seg button{border:0;background:none;padding:8px 14px;border-radius:10px;font-size:14px;cursor:pointer;color:var(--mute);white-space:nowrap;font-weight:600}
 .seg button[aria-selected=true]{background:var(--plum);color:#fff}
-.lang{height:40px;min-width:40px;padding-inline:11px;border:1px solid var(--sand);border-radius:999px;background:transparent;color:var(--plum);font-weight:700;cursor:pointer}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:0 26px;border-radius:999px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:15px;transition:background .2s,transform .15s,box-shadow .2s}
+.lang{height:40px;min-width:40px;padding-inline:11px;border:1px solid var(--sand);border-radius:10px;background:transparent;color:var(--plum);font-weight:500;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:0 26px;border-radius:10px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:15px;transition:background .2s,transform .15s,box-shadow .2s}
 .btn:active{transform:scale(.98)}
 .btn-plum{background:var(--plum);color:#fff}.btn-plum:hover{background:var(--berry)}
 .btn-line{border:1px solid var(--plum);color:var(--plum);background:transparent}.btn-line:hover{background:rgba(74,24,68,.06)}
 .btn-gold{background:var(--gold);color:var(--plum2)}.btn-gold:hover{background:var(--gold2)}
 :is(.btn,.chip,.seg button,.lang,.tab,.slot,.day):focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-.kick{font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--berry);font-weight:700}
+.kick{font-size:12.5px;color:var(--berry);font-weight:500}
 html[lang=ar] .kick{letter-spacing:0;font-size:14px}
 section.s{padding:88px 0}
 .h2{font-size:clamp(34px,4.4vw,54px);line-height:1.08;color:var(--plum);margin:10px 0 14px}
@@ -50,7 +50,6 @@ html[lang=ar] .h2{font-size:clamp(28px,3.4vw,40px);line-height:1.5}
 .hero{padding:56px 0 76px;position:relative;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center}
 .hero h1{font-size:clamp(48px,6.6vw,90px);line-height:.98;color:var(--plum);margin:18px 0 22px}
-.hero h1 .script{font-size:1.08em;color:var(--berry);line-height:.6}
 html[lang=ar] .hero h1{font-size:clamp(36px,4.6vw,58px);line-height:1.45}
 .hero p{font-size:18.5px;color:#5c4d53;max-width:520px}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
@@ -67,7 +66,7 @@ html[lang=ar] .hero h1{font-size:clamp(36px,4.6vw,58px);line-height:1.45}
 
 /* treatments */
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:30px 0 26px}
-.tab{border:1px solid var(--sand);background:transparent;border-radius:999px;padding:10px 20px;cursor:pointer;font-weight:600;color:var(--cocoa)}
+.tab{border:1px solid var(--sand);background:transparent;border-radius:10px;padding:10px 20px;cursor:pointer;font-weight:600;color:var(--cocoa)}
 .tab[aria-selected=true]{background:var(--plum);border-color:var(--plum);color:#fff}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px 24px 20px;display:flex;flex-direction:column;gap:10px;transition:transform .2s,box-shadow .2s}
@@ -75,9 +74,9 @@ html[lang=ar] .hero h1{font-size:clamp(36px,4.6vw,58px);line-height:1.45}
 .card .top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
 .card h3{font-family:"Cormorant Garamond",serif;font-size:26px;font-weight:600;color:var(--plum);line-height:1.1}
 html[lang=ar] .card h3{font-family:"Noto Kufi Arabic",sans-serif;font-size:19px;line-height:1.5}
-.pill{font-size:12px;font-weight:700;background:var(--cham);color:var(--berry);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.pill{font-size:12px;font-weight:500;background:var(--cham);color:var(--berry);border-radius:10px;padding:4px 10px;white-space:nowrap}
 .card p{color:var(--mute);font-size:15px;flex:1}
-.card .go{align-self:flex-start;border:0;background:none;color:var(--berry);font-weight:700;cursor:pointer;display:flex;align-items:center;gap:6px;padding:6px 0}
+.card .go{align-self:flex-start;border:0;background:none;color:var(--berry);font-weight:500;cursor:pointer;display:flex;align-items:center;gap:6px;padding:6px 0}
 html[dir=rtl] .card .go svg{transform:scaleX(-1)}
 
 /* finder */
@@ -85,11 +84,11 @@ html[dir=rtl] .card .go svg{transform:scaleX(-1)}
 .finder .h2{color:#fff}
 .finder .lead{color:#d6bfcd}
 .q{margin-bottom:22px}
-.q label{display:block;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2);margin-bottom:10px;font-weight:700}
+.q label{display:block;font-size:13px;color:var(--gold2);margin-bottom:10px;font-weight:500}
 html[lang=ar] .q label{letter-spacing:0;font-size:14px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{border:1px solid rgba(227,205,159,.45);background:transparent;color:#f3e6ee;border-radius:999px;padding:9px 16px;cursor:pointer;font-size:14.5px}
-.chip[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--plum2);font-weight:700}
+.chip{border:1px solid rgba(227,205,159,.45);background:transparent;color:#f3e6ee;border-radius:10px;padding:9px 16px;cursor:pointer;font-size:14.5px}
+.chip[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--plum2);font-weight:500}
 .result{background:rgba(255,255,255,.07);border:1px solid rgba(227,205,159,.3);border-radius:20px;padding:24px;min-height:200px}
 .result h4{font-size:15px;color:var(--gold2);margin-bottom:12px;font-weight:600}
 .result ul{list-style:none;display:grid;gap:10px}
@@ -110,7 +109,7 @@ html[lang=ar] .q label{letter-spacing:0;font-size:14px}
 .book{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;align-items:start}
 .panel{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px}
 .field{margin-bottom:18px}
-.field>label,.field>.lbl{display:block;font-size:13px;font-weight:700;color:var(--cocoa);margin-bottom:8px}
+.field>label,.field>.lbl{display:block;font-size:13px;font-weight:500;color:var(--cocoa);margin-bottom:8px}
 select,input[type=text],textarea{width:100%;border:1px solid var(--sand);border-radius:14px;padding:12px 14px;background:var(--cham);min-height:48px}
 textarea{min-height:76px;resize:vertical}
 .days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
@@ -164,21 +163,21 @@ table{width:100%;border-collapse:collapse;font-size:14px}
 th{font-size:12px;color:var(--mute);text-align:start;font-weight:600;padding:6px 8px;border-bottom:1px solid var(--line)}
 td{padding:10px 8px;border-bottom:1px solid #f1e7dc;vertical-align:middle}
 tr:last-child td{border-bottom:0}
-.st{font-size:12px;font-weight:700;border-radius:999px;padding:3px 9px;white-space:nowrap}
+.st{font-size:12px;font-weight:500;border-radius:10px;padding:3px 9px;white-space:nowrap}
 .st.ok{background:#e3f1e8;color:var(--ok)}.st.wait{background:#f7ecd6;color:#8a6420}.st.new{background:#f1e1ec;color:var(--berry)}
 .tscroll{overflow-x:auto}
 .pk{display:grid;gap:12px}
 .pk div{display:grid;grid-template-columns:1fr auto;gap:4px 10px;font-size:14px}
 .prog{grid-column:1/-1;height:7px;background:var(--cham2);border-radius:9px;overflow:hidden}
-.prog i{display:block;height:100%;background:linear-gradient(90deg,var(--berry),var(--gold))}
+.prog i{display:block;height:100%;background:var(--berry)}
 .fu{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #f1e7dc;font-size:14px}
 .fu:last-child{border-bottom:0}
 .fu span{flex:1;min-width:0}
 .fu small{display:block;color:var(--mute);font-size:12.5px}
-.mini{border:1px solid var(--sand);background:var(--cham);border-radius:999px;padding:6px 12px;font-size:12.5px;font-weight:700;color:var(--plum);cursor:pointer;white-space:nowrap}
+.mini{border:1px solid var(--sand);background:var(--cham);border-radius:10px;padding:6px 12px;font-size:12.5px;font-weight:500;color:var(--plum);cursor:pointer;white-space:nowrap}
 .bars{display:grid;gap:10px}
 .bars div{display:grid;grid-template-columns:120px 1fr 28px;gap:10px;align-items:center;font-size:13.5px}
-.bars em{height:10px;border-radius:9px;background:linear-gradient(90deg,var(--plum),var(--berry));display:block}
+.bars em{height:10px;border-radius:9px;background:var(--plum);display:block}
 .bars b{font-variant-numeric:tabular-nums;color:var(--plum);text-align:end}
 
 @media (max-width:960px){
@@ -209,6 +208,8 @@ tr:last-child td{border-bottom:0}
 @media (max-width:400px){.brand b{max-width:120px;overflow:hidden;text-overflow:ellipsis}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
+<link rel="stylesheet" href="../o2s-kit/ui.css">
+<script src="../o2s-kit/ui.js" defer></script>
 </head>
 <body>
 <div class="note"><span class="en">A concept by O2S Labs for YOU Clinic. Bookings, availability and figures are illustrative.</span><span class="ar">تصوّر مقترح من O2S Labs لعيادة YOU. الحجوزات والمواعيد المتاحة والأرقام توضيحية.</span></div>
@@ -220,12 +221,12 @@ tr:last-child td{border-bottom:0}
  </div>
 </header>
 
-<main id="site">
-<section class="hero" id="top">
+<main id="site" data-k-site>
+<section data-k-nav="Home|الرئيسية" class="hero" id="top">
  <div class="wrap">
   <div>
    <div class="kick"><span class="en">Dermatology · Aesthetics · Body contouring</span><span class="ar">جلدية · تجميل · نحت الجسم</span></div>
-   <h1 class="d"><span class="en">Revitalize <span class="script">your</span> skin. Reveal <span class="script">your</span> radiance.</span><span class="ar">جدّدي بشرتك، وخلّي إشراقتك تبان.</span></h1>
+   <h1 class="d"><span class="en">Revitalize your skin. Reveal your radiance</span><span class="ar">جدّدي بشرتك، وخلّي إشراقتك تبان</span></h1>
    <p><span class="en">Laser, LPG, Ultraformer, skin boosters and biostimulators by Dr. Rasha Hamed's team, planned around you after a proper consultation. Subtle results, naturally you.</span><span class="ar">ليزر، LPG، ألترافورمر، سكين بوستر ومحفّزات الكولاجين مع فريق د. رشا حامد، بخطة معمولة ليكي بعد كشف واستشارة. نتايج هادية وطبيعية.</span></p>
    <div class="actions"><a class="btn btn-plum" href="#book"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg><span class="en">Book a consultation</span><span class="ar">احجزي استشارة</span></a><a class="btn btn-line" href="#finder"><span class="en">Find your treatment</span><span class="ar">اعرفي العلاج المناسب</span></a></div>
    <div class="facts">
@@ -241,7 +242,7 @@ tr:last-child td{border-bottom:0}
  </div>
 </section>
 
-<section class="s" id="treatments" style="background:#fff">
+<section data-k-nav="Treatments|العلاجات" class="s" id="treatments" style="background:#fff">
  <div class="wrap">
   <div class="kick"><span class="en">Treatments</span><span class="ar">العلاجات</span></div>
   <h2 class="h2 d"><span class="en">Everything you follow us for, in one place.</span><span class="ar">كل اللي بتتابعينا عشانه، في مكان واحد.</span></h2>
@@ -251,7 +252,7 @@ tr:last-child td{border-bottom:0}
  </div>
 </section>
 
-<section class="s" id="finder">
+<section data-k-nav="Find yours|اعرفي علاجك" class="s" id="finder">
  <div class="wrap">
   <div class="finder">
    <div>
@@ -268,7 +269,7 @@ tr:last-child td{border-bottom:0}
  </div>
 </section>
 
-<section class="s" style="padding-top:0">
+<section data-k-nav="How it works|إزاي بنشتغل" class="s" style="padding-top:0">
  <div class="wrap">
   <div class="kick"><span class="en">How a visit works</span><span class="ar">الزيارة بتمشي إزاي</span></div>
   <h2 class="h2 d"><span class="en">Consult, plan, follow through.</span><span class="ar">استشارة، خطة، ومتابعة.</span></h2>
@@ -280,7 +281,7 @@ tr:last-child td{border-bottom:0}
  </div>
 </section>
 
-<section class="s" id="book" style="background:#fff">
+<section data-k-nav="Book|احجزي" class="s" id="book" style="background:#fff">
  <div class="wrap book">
   <div class="side">
    <div class="kick"><span class="en">Book</span><span class="ar">الحجز</span></div>
@@ -307,7 +308,7 @@ tr:last-child td{border-bottom:0}
  </div>
 </section>
 
-<section class="s" id="visit">
+<section data-k-nav="Visit|العنوان" class="s" id="visit">
  <div class="wrap">
   <div class="kick"><span class="en">Visit</span><span class="ar">العنوان</span></div>
   <h2 class="h2 d" style="margin-bottom:28px"><span class="en">Inside Wellcare, New Cairo.</span><span class="ar">داخل مبنى ويل كير، التجمع الخامس.</span></h2>
@@ -329,7 +330,7 @@ tr:last-child td{border-bottom:0}
 <footer><div class="wrap"><b>YOU Clinic</b><span><span class="en">Concept website by O2S Labs (otwoslabs.com) for YOU Clinic. Bookings, availability and figures are illustrative.</span><span class="ar">تصوّر موقع من O2S Labs (otwoslabs.com) لعيادة YOU. الحجوزات والمواعيد والأرقام توضيحية.</span></span></div></footer>
 </main>
 
-<main id="dash">
+<main id="dash" data-k-panel data-k-name="YOU Clinic|YOU Clinic">
  <div class="wrap">
   <div class="dhead"><div><h2 class="d"><span class="en">Today at the clinic</span><span class="ar">النهارده في العيادة</span></h2><p><span class="en">Sample data to show how the panel works.</span><span class="ar">بيانات توضيحية لشكل اللوحة.</span></p></div><span class="st new" id="today"></span></div>
   <div class="kpis">

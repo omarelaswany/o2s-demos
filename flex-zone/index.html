@@ -35,11 +35,11 @@ header{position:sticky;top:0;z-index:20;background:rgba(246,241,231,.97);border-
 .brand svg{width:34px;height:34px;flex:none}
 .brand b{font-family:"Lora",serif;font-weight:600;font-size:21px;white-space:nowrap;direction:ltr}
 .brand small{font-size:13px;color:var(--ink3);white-space:nowrap}
-.tabs{display:flex;gap:4px;border:1px solid var(--line);border-radius:999px;padding:4px;background:var(--paper)}
-.tabs button{border:0;background:none;padding:6px 14px;border-radius:999px;font-size:14px;color:var(--ink2);cursor:pointer;white-space:nowrap;transition:background-color .15s var(--ease),color .15s var(--ease)}
+.tabs{display:flex;gap:4px;border:1px solid var(--line);border-radius:10px;padding:4px;background:var(--paper)}
+.tabs button{border:0;background:none;padding:6px 14px;border-radius:10px;font-size:14px;color:var(--ink2);cursor:pointer;white-space:nowrap;transition:background-color .15s var(--ease),color .15s var(--ease)}
 .tabs button[aria-selected=true]{background:var(--sage);color:#fff}
-.lang{height:38px;min-width:44px;border:1px solid var(--line);border-radius:999px;background:var(--paper);cursor:pointer;padding:0 12px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;border:0;font-weight:500;text-decoration:none;cursor:pointer;font-size:16px;transition:background-color .15s var(--ease),transform .12s var(--ease)}
+.lang{height:38px;min-width:44px;border:1px solid var(--line);border-radius:10px;background:var(--paper);cursor:pointer;padding:0 12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:10px;border:0;font-weight:500;text-decoration:none;cursor:pointer;font-size:16px;transition:background-color .15s var(--ease),transform .12s var(--ease)}
 .btn:active{transform:scale(.98)}
 .btn.mat{background:var(--mat);color:#fff}.btn.mat:hover{background:var(--mat-d)}
 .btn.line{border:1px solid var(--ink);color:var(--ink);background:transparent}.btn.line:hover{background:var(--sand)}
@@ -169,6 +169,8 @@ html[lang=ar] .cap .t{text-align:right;direction:rtl}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
+<link rel="stylesheet" href="../o2s-kit/ui.css">
+<script src="../o2s-kit/ui.js" defer></script>
 </head>
 <body>
 <div class="note"><span class="ar">تصوّر مقترح من O2S Labs لستوديو Flex Zone. الصور وجدول ديسمبر من صفحات الستوديو، وأرقام اللوحة توضيحية.</span><span class="en">A concept by O2S Labs for Flex Zone. Photos and the December timetable come from the studio's own pages; panel figures are illustrative.</span></div>
@@ -178,8 +180,8 @@ html[lang=ar] .cap .t{text-align:right;direction:rtl}
  <button class="lang" id="lang" aria-label="Switch language">EN</button>
 </div></header>
 
-<main id="site">
-<section class="hero" id="top"><div class="wrap hgrid">
+<main id="site" data-k-site>
+<section data-k-nav="Home|الرئيسية" class="hero" id="top"><div class="wrap hgrid">
  <div>
   <h1><span class="ar">مساحتك الخاصة للحركة والهدوء في مصر الجديدة</span><span class="en">Your own space to move and slow down in Heliopolis</span></h1>
   <p><span class="ar">ستوديو للسيدات فقط جنب محطة مترو هليوبوليس. يوجا وبيلاتس ويوجا هوائية وTRX، من غير أجهزة تقليدية — المساحة كلها ليكي. شوفي جدول الأسبوع واحجزي كلاسك من هنا.</span><span class="en">A ladies-only studio by Heliopolis metro station. Yoga, Pilates, aerial yoga and TRX, no traditional machines — the whole room is yours. See this week's timetable and reserve your class here.</span></p>
@@ -196,7 +198,7 @@ html[lang=ar] .cap .t{text-align:right;direction:rtl}
  </div>
 </div></section>
 
-<section class="s" id="practise" style="padding-top:40px"><div class="wrap">
+<section data-k-nav="Classes|الكلاسات" class="s" id="practise" style="padding-top:40px"><div class="wrap">
  <h2><span class="ar">هتتمرني على إيه</span><span class="en">What you'll practise</span></h2>
  <p class="lead"><span class="ar">كلاسات متنوعة بتناسب كل المستويات، من فك الشد للتحمّل العالي.</span><span class="en">A mix of classes for every level, from releasing tension to building stamina.</span></p>
  <div class="prac">
@@ -209,7 +211,7 @@ html[lang=ar] .cap .t{text-align:right;direction:rtl}
  </div>
 </div></section>
 
-<section class="s tt" id="schedule"><div class="wrap">
+<section data-k-nav="Timetable|الجدول" class="s tt" id="schedule"><div class="wrap">
  <h2><span class="ar">جدول ديسمبر</span><span class="en">December timetable</span></h2>
  <p class="lead"><span class="ar">اختاري اليوم، دوسي "احجزي" جنب الكلاس، وكمّلي بياناتك. الحجز بيوصل للستوديو على واتساب ويتأكدلك.</span><span class="en">Pick a day, tap "Reserve" next to a class and add your details. It reaches the studio on WhatsApp and they confirm your spot.</span></p>
  <div class="ttgrid">
@@ -232,7 +234,7 @@ html[lang=ar] .cap .t{text-align:right;direction:rtl}
  </div>
 </div></section>
 
-<section class="s" id="first"><div class="wrap fv">
+<section data-k-nav="First visit|أول زيارة" class="s" id="first"><div class="wrap fv">
  <div class="arch"><img src="aerial-room.jpg" alt="" loading="lazy"></div>
  <div>
   <h2><span class="ar">أول زيارة ليكي</span><span class="en">Your first visit</span></h2>
@@ -245,7 +247,7 @@ html[lang=ar] .cap .t{text-align:right;direction:rtl}
  </div>
 </div></section>
 
-<section class="s visit" id="visit"><div class="wrap">
+<section data-k-nav="Find us|العنوان" class="s visit" id="visit"><div class="wrap">
  <h2><span class="ar">تعالي زورينا</span><span class="en">Find us</span></h2>
  <p class="lead"><span class="ar">في قلب مصر الجديدة، خطوات من محطة مترو هليوبوليس.</span><span class="en">In the heart of Heliopolis, a few steps from Heliopolis metro station.</span></p>
  <div class="vgrid">
@@ -260,7 +262,7 @@ html[lang=ar] .cap .t{text-align:right;direction:rtl}
 <footer><div class="wrap"><span>Flex Zone Yoga &amp; Pilates Studio</span><span><span class="ar">تصوّر موقع من O2S Labs (otwoslabs.com). الأرقام في لوحة الستوديو توضيحية.</span><span class="en">Concept website by O2S Labs (otwoslabs.com). Studio-panel figures are illustrative.</span></span></div></footer>
 </main>
 
-<section id="panel"><div class="wrap">
+<section id="panel" data-k-panel data-k-name="Flex Zone|فلكس زون"><div class="wrap">
  <div class="ph"><h2><span class="ar">لوحة الستوديو — النهارده</span><span class="en">Studio panel — today</span></h2><p><span class="ar">أرقام توضيحية لعرض الفكرة</span><span class="en">Illustrative figures to show the idea</span></p></div>
  <div class="kpis">
   <div class="kpi"><span class="ar">حجوزات النهارده</span><span class="en">Bookings today</span><b class="num">41</b><small><span class="ar">في 7 كلاسات</span><span class="en">across 7 classes</span></small></div>

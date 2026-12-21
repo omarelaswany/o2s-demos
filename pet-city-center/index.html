@@ -33,7 +33,7 @@ h2{font-size:clamp(26px,3.2vw,36px);margin-bottom:12px}
 h3{font-size:19px}
 p.lead{color:var(--muted);max-width:56ch}
 :focus-visible{outline:3px solid var(--coral);outline-offset:2px;border-radius:6px}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:999px;border:0;cursor:pointer;font-weight:600;text-decoration:none;font-family:var(--head);font-size:16px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:10px;border:0;cursor:pointer;font-weight:600;text-decoration:none;font-family:var(--head);font-size:16px}
 .btn-cta{background:var(--coral);color:#fff}
 .btn-cta:hover{background:var(--coral-ink)}
 .btn-line{background:transparent;border:1.5px solid var(--forest);color:var(--forest)}
@@ -52,7 +52,7 @@ nav.main{display:flex;gap:24px}
 nav.main a{text-decoration:none;font-size:15px;color:var(--muted)}
 nav.main a:hover{color:var(--forest)}
 .tog{display:flex;gap:8px}
-.chip{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:14px;font-weight:600}
+.chip{min-height:40px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:14px;font-weight:600}
 .chip[aria-pressed=true]{background:var(--forest);color:#fff;border-color:var(--forest)}
 @media (max-width:900px){nav.main{display:none}}
 .sm{display:none}
@@ -186,6 +186,8 @@ td.t{direction:ltr;text-align:start;white-space:nowrap;color:var(--muted)}
 .tblwrap{overflow-x:auto}
 @media (max-width:900px){.kpis{grid-template-columns:1fr 1fr}.p-grid{grid-template-columns:1fr}}
 </style>
+<link rel="stylesheet" href="../o2s-kit/ui.css">
+<script src="../o2s-kit/ui.js" defer></script>
 </head>
 <body>
 <header>
@@ -207,8 +209,8 @@ td.t{direction:ltr;text-align:start;white-space:nowrap;color:var(--muted)}
   </div>
 </header>
 
-<main id="site">
-  <section class="hero" id="top">
+<main id="site" data-k-site>
+  <section data-k-nav="Home|الرئيسية" class="hero" id="top">
     <div class="wrap hero-grid">
       <div>
         <div class="kicker"><span class="ar">فوق نارديني · شارع 12 · التجمع الأول</span><span class="en">Above Nardino · Street 12 · New Cairo 1</span></div>
@@ -231,7 +233,7 @@ td.t{direction:ltr;text-align:start;white-space:nowrap;color:var(--muted)}
     </div>
   </section>
 
-  <section class="band">
+  <section data-k-nav="A visit|الزيارة" class="band">
     <div class="wrap">
       <h2><span class="ar">الزيارة بتمشي إزاي</span><span class="en">How a visit goes</span></h2>
       <p class="lead"><span class="ar">من أول رسالة لحد المتابعة بعد العلاج، كل خطوة واضحة.</span><span class="en">From the first message to the check-in after treatment, every step is clear.</span></p>
@@ -244,7 +246,7 @@ td.t{direction:ltr;text-align:start;white-space:nowrap;color:var(--muted)}
     </div>
   </section>
 
-  <section id="services">
+  <section data-k-nav="Services|الخدمات" id="services">
     <div class="wrap svc-grid">
       <div>
         <h2><span class="ar">الخدمات</span><span class="en">Services</span></h2>
@@ -264,7 +266,7 @@ td.t{direction:ltr;text-align:start;white-space:nowrap;color:var(--muted)}
     </div>
   </section>
 
-  <section class="band" id="book">
+  <section data-k-nav="Book|احجز" class="band" id="book">
     <div class="wrap book">
       <div class="book-side">
         <h2><span class="ar">احجز ميعاد</span><span class="en">Book a visit</span></h2>
@@ -306,7 +308,7 @@ td.t{direction:ltr;text-align:start;white-space:nowrap;color:var(--muted)}
     </div>
   </section>
 
-  <section id="record">
+  <section data-k-nav="Pet records|ملف الحيوان" id="record">
     <div class="wrap rec">
       <div>
         <h2><span class="ar">ملف لكل حيوان</span><span class="en">A record for every pet</span></h2>
@@ -324,7 +326,7 @@ td.t{direction:ltr;text-align:start;white-space:nowrap;color:var(--muted)}
     </div>
   </section>
 
-  <section class="band">
+  <section data-k-nav="Clinic panel|لوحة العيادة" class="band">
     <div class="wrap">
       <div class="tip">
         
@@ -339,7 +341,7 @@ td.t{direction:ltr;text-align:start;white-space:nowrap;color:var(--muted)}
   </section>
 </main>
 
-<main id="panel" aria-label="Clinic panel">
+<main id="panel" aria-label="Clinic panel" data-k-panel data-k-name="Pet City Center|بت سيتي سنتر">
   <div class="wrap">
     <div class="p-top">
       <div><h2 style="margin-bottom:4px"><span class="ar">لوحة العيادة · النهارده</span><span class="en">Clinic panel · today</span></h2><p><span class="ar">كل الأرقام هنا مثال توضيحي.</span><span class="en">All figures here are illustrative.</span></p></div>
