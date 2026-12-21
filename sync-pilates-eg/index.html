@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Sync · سينك — Pilates studio, Walk of Cairo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500&family=Noto+Kufi+Arabic:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--plaster:#F4EEE6;--sand:#E9DFD3;--cocoa:#7A5238;--cocoa2:#5F3F2B;--walnut:#3E2A1E;--ink:#1C1714;--mute:#675A51;--line:rgba(28,23,20,.12);--f:"Jost",system-ui,sans-serif}
+html[lang=ar]{--f:"Noto Kufi Arabic",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:var(--f);color:var(--ink);background:var(--plaster);font-size:16.5px;line-height:1.65;overflow-x:hidden}
+html[lang=ar] body{line-height:1.85;font-size:16px}
+html[lang=en] .ar,html[lang=ar] .en{display:none!important}
+img{display:block;max-width:100%}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--cocoa);outline-offset:2px}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.num{font-variant-numeric:tabular-nums}
+.note{background:var(--walnut);color:#E9DFD3;font-size:13px;text-align:center;padding:8px 16px}
+header{position:sticky;top:0;z-index:20;background:rgba(244,238,230,.96);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:24px;height:64px}
+.logo{display:flex;align-items:baseline;gap:8px;text-decoration:none;color:var(--ink)}
+.logo b{font-family:"Jost",sans-serif;font-weight:500;font-size:28px;letter-spacing:.01em;line-height:1}
+.logo span{font-family:"Noto Kufi Arabic",sans-serif;font-size:17px}
+nav{display:flex;gap:24px;margin-inline-start:auto}
+nav a{color:var(--ink);text-decoration:none;font-size:15px}
+nav a:hover{color:var(--cocoa)}
+.tg{display:flex;gap:4px}
+.tg button{border:1px solid var(--line);background:transparent;border-radius:8px;padding:4px 12px;font-size:14px}
+.tg button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--plaster)}
+#lang{min-width:40px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:1px solid transparent;border-radius:8px;padding:12px 24px;font-size:15.5px;font-weight:500;text-decoration:none;transition:background-color .2s ease,border-color .2s ease}
+.btn.p{background:var(--cocoa);color:#fff}.btn.p:hover{background:var(--cocoa2)}
+.btn.o{border-color:var(--ink);color:var(--ink)}.btn.o:hover{background:var(--sand)}
+.btn svg{width:18px;height:18px}
+/* arch signature */
+.arch{border-radius:999px 999px 0 0;overflow:hidden}
+/* hero */
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;padding:56px 0 72px}
+.hero h1{font-weight:500;font-size:clamp(38px,5vw,64px);line-height:1.05;letter-spacing:-.01em}
+html[lang=ar] .hero h1{line-height:1.45;letter-spacing:0;font-size:clamp(32px,4vw,50px)}
+.hero p{color:var(--mute);margin:24px 0 32px;max-width:30em;font-size:17px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:32px;margin-top:40px;padding-top:20px;border-top:1px solid var(--line);font-size:14.5px}
+.facts dt{color:var(--mute);font-size:13.5px}
+.hero .ph{position:relative;height:600px}
+.hero .ph img{width:100%;height:100%;object-fit:cover}
+.hero .ph figcaption{position:absolute;bottom:16px;inset-inline-start:16px;background:var(--plaster);padding:8px 12px;border-radius:8px;font-size:13.5px;color:var(--mute)}
+section{padding:88px 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end;margin-bottom:40px}
+h2{font-weight:500;font-size:clamp(30px,3.4vw,44px);line-height:1.15;letter-spacing:-.005em}
+html[lang=ar] h2{line-height:1.5;letter-spacing:0;font-size:clamp(26px,3vw,36px)}
+.sh p{color:var(--mute)}
+/* classes */
+.cls{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:start}
+.cls .big{height:560px;border-radius:16px;overflow:hidden}
+.cls .big img{width:100%;height:100%;object-fit:cover;transition:opacity .3s ease}
+.clist{border-top:1px solid var(--line)}
+.clist button{display:grid;grid-template-columns:1fr auto;gap:4px 16px;width:100%;text-align:start;background:none;border:0;border-bottom:1px solid var(--line);padding:20px 0}
+.clist button b{font-weight:500;font-size:22px}
+.clist button small{grid-column:1/-1;color:var(--mute);font-size:15px;line-height:1.6}
+.clist button i{font-style:normal;color:var(--mute);font-size:14px;align-self:center}
+.clist button[aria-pressed=true] b{color:var(--cocoa)}
+.clist button[aria-pressed=true]{border-bottom-color:var(--cocoa)}
+/* timetable */
+.tt{background:var(--sand)}
+.days{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:8px;overflow-x:auto}
+.days button{background:none;border:0;border-bottom:2px solid transparent;padding:12px 16px;font-size:15px;white-space:nowrap;color:var(--mute)}
+.days button[aria-pressed=true]{color:var(--ink);border-bottom-color:var(--ink)}
+.days button[disabled]{opacity:.45;cursor:default}
+.slots{display:grid}
+.slot{display:grid;grid-template-columns:96px 1fr 150px 140px;gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+.slot time{font-size:19px;font-weight:500}
+.slot b{font-weight:500}
+.slot small{display:block;color:var(--mute);font-size:14px}
+.cap{display:flex;gap:3px}
+.cap i{width:9px;height:14px;border-radius:2px;background:var(--cocoa)}
+.cap i.o{background:transparent;box-shadow:inset 0 0 0 1px var(--cocoa)}
+.cap+small{margin-top:4px}
+.slot button{justify-self:end;border:1px solid var(--ink);background:transparent;border-radius:8px;padding:8px 16px;font-size:14.5px}
+.slot button:hover{background:var(--plaster)}
+.slot button[disabled]{border-color:var(--line);color:var(--mute);cursor:default}
+.ttn{color:var(--mute);font-size:14px;margin-top:16px}
+/* book */
+.book{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.book .ph{height:520px}
+.book .ph img{width:100%;height:100%;object-fit:cover}
+.form{display:grid;gap:20px}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:block;font-size:14px;color:var(--mute);margin-bottom:4px}
+input,select{width:100%;border:1px solid var(--line);border-radius:8px;background:#fff;padding:12px;font-size:15.5px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{border:1px solid var(--line);background:#fff;border-radius:8px;padding:8px 16px;font-size:14.5px}
+.seg button[aria-pressed=true]{border-color:var(--cocoa);box-shadow:inset 0 0 0 1px var(--cocoa);color:var(--cocoa2)}
+.err{color:#9B2C1F;font-size:14px;min-height:1.3em}
+.sumline{background:#fff;border-radius:12px;padding:16px 20px;font-size:15px;color:var(--mute)}
+.sumline b{color:var(--ink);font-weight:500}
+/* training */
+.train{background:var(--walnut);color:#EFE6DB}
+.train .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.train h2{color:#fff}
+.train p{color:#D4C6B6;margin:20px 0 28px}
+.train ul{list-style:none;border-top:1px solid rgba(255,255,255,.14)}
+.train li{padding:16px 0;border-bottom:1px solid rgba(255,255,255,.14);display:grid;grid-template-columns:1fr auto;gap:16px}
+.train li b{color:#fff;font-weight:500;font-size:17px}.train li span{color:#CDBEAD;font-size:14.5px}
+.train .btn.p{background:#EFE6DB;color:var(--walnut)}.train .btn.p:hover{background:#fff}
+/* studio */
+.studio{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:120px;gap:16px}
+.studio figure{border-radius:12px;overflow:hidden;position:relative}
+.studio img{width:100%;height:100%;object-fit:cover}
+.studio figcaption{position:absolute;bottom:12px;inset-inline-start:12px;background:var(--plaster);border-radius:8px;padding:4px 12px;font-size:13.5px}
+.s1{grid-column:span 5;grid-row:span 4}.s2{grid-column:span 4;grid-row:span 2}.s3{grid-column:span 3;grid-row:span 4}.s4{grid-column:span 4;grid-row:span 2}
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.visit .ph{height:540px}
+.visit .ph img{width:100%;height:100%;object-fit:cover}
+dl.dl{border-top:1px solid var(--line);margin:24px 0 32px}
+.dl div{display:grid;grid-template-columns:130px 1fr;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.dl dt{color:var(--mute);font-size:14.5px}
+footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
+footer a{color:var(--ink)}
+/* panel */
+#dash{display:none}
+body.dash #site{display:none}
+body.dash #dash{display:block}
+.dtop{padding:48px 0 24px}
+.dtop h1{font-weight:500;font-size:36px}
+.dtop p{color:var(--mute)}
+.kp{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:24px}
+.kp div{background:#fff;border-radius:12px;padding:20px}
+.kp span{color:var(--mute);font-size:14px}
+.kp b{display:block;font-weight:500;font-size:32px;line-height:1.3}
+.kp small{color:var(--mute);font-size:13px}
+.dgrid{display:grid;grid-template-columns:1.4fr 1fr;gap:16px;padding-bottom:72px}
+.box{background:#fff;border-radius:12px;padding:20px 24px}
+.box h3{font-weight:500;font-size:17px;margin-bottom:12px}
+.drow{display:grid;grid-template-columns:64px 1fr 120px auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.drow:last-child{border:0}
+.bar2{height:6px;background:var(--sand);border-radius:3px;overflow:hidden}
+.bar2 i{display:block;height:100%;background:var(--cocoa)}
+.drow em{font-style:normal;color:var(--mute);font-size:13.5px}
+.wl button{border:1px solid var(--line);background:var(--plaster);border-radius:8px;padding:4px 12px;font-size:13.5px}
+.lst p{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.lst p:last-child{border:0}
+.lst span{color:var(--mute);font-size:14px}
+@media (max-width:900px){
+ nav{display:none}
+ .bar{gap:12px}
+ .hero,.cls,.book,.train .wrap,.visit,.sh,.dgrid{grid-template-columns:1fr;gap:32px}
+ .hero{padding:32px 0 56px}
+ .hero .ph{height:440px;order:2}
+ .facts{grid-template-columns:1fr 1fr;gap:16px}
+ section{padding:64px 0}
+ .cls .big{height:320px}
+ .slot{grid-template-columns:72px 1fr;gap:8px 16px}
+ .slot .cw{grid-column:2}
+ .slot button{grid-column:1/-1;justify-self:stretch}
+ .book .ph,.visit .ph{height:360px}
+ .f2{grid-template-columns:1fr}
+ .studio{grid-template-columns:1fr 1fr;grid-auto-rows:150px;gap:12px}
+ .s1,.s3{grid-column:span 1;grid-row:span 2}.s2,.s4{grid-column:span 2;grid-row:span 1}
+ .kp{grid-template-columns:1fr 1fr}
+ .drow{grid-template-columns:56px 1fr;gap:8px 12px}
+ .drow .bar2,.drow .wl{grid-column:2}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="note"><span class="en">A design concept by O2S Labs for Sync. Photos are from their Google listing; timetable, spots and panel figures are illustrative.</span><span class="ar">تصور تصميم من O2S Labs لستوديو سينك. الصور من صفحتهم على جوجل، والجدول والأماكن وأرقام اللوحة للتوضيح فقط.</span></div>
+<header><div class="wrap bar">
+ <a class="logo" href="#top" aria-label="Sync"><b>sync</b><span>سينك</span></a>
+ <nav aria-label="Sections"><a href="#classes"><span class="en">Classes</span><span class="ar">الكلاسات</span></a><a href="#timetable"><span class="en">Timetable</span><span class="ar">الجدول</span></a><a href="#training"><span class="en">Training</span><span class="ar">التدريب</span></a><a href="#visit"><span class="en">Visit</span><span class="ar">العنوان</span></a></nav>
+ <div class="tg"><button data-view="site" aria-pressed="true"><span class="en">Site</span><span class="ar">الموقع</span></button><button data-view="dash" aria-pressed="false"><span class="en">Studio</span><span class="ar">الإدارة</span></button><button id="lang" aria-label="Language">ع</button></div>
+</div></header>
+
+<main id="site">
+<div class="wrap hero" id="top">
+ <div>
+  <h1><span class="en">Reformer and mat Pilates at Walk of Cairo</span><span class="ar">بيلاتس ريفورمر وماط في ووك أوف كايرو</span></h1>
+  <p><span class="en">See this week's classes, pick a spot and send the booking to the studio on WhatsApp in one step. New to the reformer? Start with a beginner class.</span><span class="ar">شوف كلاسات الأسبوع، اختار مكانك، وابعت الحجز للاستوديو على واتساب في خطوة واحدة. أول مرة على الريفورمر؟ ابدأ بكلاس المبتدئين.</span></p>
+  <div class="cta"><a class="btn p" href="#timetable"><span class="en">Book a class</span><span class="ar">احجز كلاس</span></a><a class="btn o" href="#classes"><span class="en">See the classes</span><span class="ar">الكلاسات</span></a></div>
+  <dl class="facts">
+   <div><dt><span class="en">Where</span><span class="ar">فين</span></dt><dd><span class="en">Walk of Cairo, Gate 4</span><span class="ar">ووك أوف كايرو، بوابة 4</span></dd></div>
+   <div><dt><span class="en">Open</span><span class="ar">المواعيد</span></dt><dd><span class="en">Sat–Thu</span><span class="ar">السبت–الخميس</span> <span class="ltr num">7:00–22:00</span></dd></div>
+   <div><dt><span class="en">Training</span><span class="ar">تدريب المدربين</span></dt><dd><span class="en">Merrithew host centre</span><span class="ar">مركز معتمد من Merrithew</span></dd></div>
+  </dl>
+ </div>
+ <figure class="ph arch"><img src="reformer2.jpg" alt="" width="1400" height="1050"><figcaption><span class="en">The reformer room</span><span class="ar">أوضة الريفورمر</span></figcaption></figure>
+</div>
+
+<section id="classes" style="padding-top:24px"><div class="wrap">
+ <div class="sh"><h2><span class="en">Three ways in</span><span class="ar">تبدأ منين</span></h2><p><span class="en">Pick the class that fits where you are. Not sure? Start with beginner reformer and move up from there.</span><span class="ar">اختار الكلاس اللي يناسبك. مش متأكد؟ ابدأ بريفورمر المبتدئين وكمّل منه.</span></p></div>
+ <div class="cls">
+  <div class="big"><img id="cimg" src="reformer.jpg" alt="" width="1206" height="790"></div>
+  <div class="clist" id="clist"></div>
+ </div>
+</div></section>
+
+<section class="tt" id="timetable"><div class="wrap">
+ <div class="sh"><h2><span class="en">This week</span><span class="ar">الأسبوع ده</span></h2><p><span class="en">Today's open spots at a glance. Tap a class to book it; Friday the studio is closed.</span><span class="ar">الأماكن الفاضية النهارده قدامك. دوس على الكلاس واحجزه، والجمعة الاستوديو مقفول.</span></p></div>
+ <div class="days" id="days" role="tablist"></div>
+ <div class="slots" id="slots"></div>
+ <p class="ttn"><span class="en">On the live site this timetable comes from the studio panel, so the Schedule highlight never goes out of date.</span><span class="ar">في الموقع الحقيقي الجدول ده بيتحدث من لوحة الاستوديو، فمش محتاجين تحدّثوا الهايلايت كل أسبوع.</span></p>
+</div></section>
+
+<section id="book"><div class="wrap book">
+ <figure class="ph arch"><img src="matlogo.jpg" alt="" width="1400" height="1868" loading="lazy"></figure>
+ <div>
+  <h2 style="margin-bottom:24px"><span class="en">Book your spot</span><span class="ar">احجز مكانك</span></h2>
+  <div class="form">
+   <div><label><span class="en">Class</span><span class="ar">الكلاس</span></label><div class="seg" id="bc"></div></div>
+   <div class="f2"><div><label for="bd"><span class="en">Day</span><span class="ar">اليوم</span></label><select id="bd"></select></div><div><label for="bt"><span class="en">Time</span><span class="ar">الميعاد</span></label><select id="bt"></select></div></div>
+   <div><label><span class="en">Have you done reformer before?</span><span class="ar">جربت ريفورمر قبل كده؟</span></label><div class="seg" id="bx"></div></div>
+   <div class="f2"><div><label for="bn"><span class="en">Your name</span><span class="ar">اسمك</span></label><input id="bn" maxlength="40" autocomplete="name"></div><div><label for="bp"><span class="en">Package</span><span class="ar">الباكدج</span></label><select id="bp"></select></div></div>
+   <div class="sumline" id="sum" aria-live="polite"></div>
+   <div><p class="err" id="err" role="alert"></p><button class="btn p" id="send"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span class="en">Send booking on WhatsApp</span><span class="ar">ابعت الحجز على واتساب</span></button></div>
+  </div>
+ </div>
+</div></section>
+
+<section class="train" id="training"><div class="wrap">
+ <div>
+  <h2><span class="en">Training the people who teach</span><span class="ar">بندرّب اللي بيدرّسوا</span></h2>
+  <p><span class="en">Sync is a Merrithew host training centre. Instructors in training and certified teachers come here for courses and continuing-education workshops, like the Posture Analysis workshop.</span><span class="ar">سينك مركز تدريب معتمد من Merrithew. المدربين تحت التدريب والمعتمدين بيجوا هنا للكورسات وورش التعليم المستمر، زي ورشة Posture Analysis.</span></p>
+  <button class="btn p" id="tsend"><span class="en">Ask about the next course</span><span class="ar">اسأل على الكورس الجاي</span></button>
+ </div>
+ <ul>
+  <li><b><span class="en">Instructor training</span><span class="ar">تدريب المدربين</span></b><span><span class="en">Merrithew programme</span><span class="ar">منهج Merrithew</span></span></li>
+  <li><b><span class="en">Posture Analysis workshop</span><span class="ar">ورشة Posture Analysis</span></b><span><span class="en">Continuing education</span><span class="ar">تعليم مستمر</span></span></li>
+  <li><b><span class="en">Teaching jobs</span><span class="ar">وظائف تدريس</span></b><span><span class="en">See the Hiring highlight</span><span class="ar">في هايلايت Hiring</span></span></li>
+ </ul>
+</div></section>
+
+<section><div class="wrap">
+ <div class="sh"><h2><span class="en">The studio</span><span class="ar">الاستوديو</span></h2><p><span class="en">Walnut, plaster and arches: a reformer room, a mat room, a vanity to get ready after class and a coffee corner.</span><span class="ar">خشب وجدران فاتحة وأقواس: أوضة ريفورمر، أوضة ماط، ركن تجهيز بعد الكلاس، وركن قهوة.</span></p></div>
+ <div class="studio">
+  <figure class="s1"><img src="hall.jpg" alt="" loading="lazy"><figcaption><span class="en">Reformer room</span><span class="ar">الريفورمر</span></figcaption></figure>
+  <figure class="s2"><img src="mat2.jpg" alt="" loading="lazy" style="object-position:center 70%"><figcaption><span class="en">Mat room</span><span class="ar">الماط</span></figcaption></figure>
+  <figure class="s3"><img src="niche.jpg" alt="" loading="lazy"><figcaption><span class="en">Coffee corner</span><span class="ar">ركن القهوة</span></figcaption></figure>
+  <figure class="s4"><img src="vanity.jpg" alt="" loading="lazy" style="object-position:center 60%"><figcaption><span class="en">Vanity</span><span class="ar">ركن التجهيز</span></figcaption></figure>
+ </div>
+</div></section>
+
+<section id="visit" style="padding-top:24px"><div class="wrap visit">
+ <div>
+  <h2><span class="en">Find us at Gate 4</span><span class="ar">هتلاقينا عند بوابة 4</span></h2>
+  <dl class="dl">
+   <div><dt><span class="en">Address</span><span class="ar">العنوان</span></dt><dd><span class="en">Walk of Cairo (WOC), Gate 4, Sheikh Zayed</span><span class="ar">ووك أوف كايرو، بوابة 4، الشيخ زايد</span></dd></div>
+   <div><dt><span class="en">Hours</span><span class="ar">المواعيد</span></dt><dd><span class="en">Saturday to Thursday</span><span class="ar">السبت للخميس</span> <span class="ltr num">7:00–22:00</span> · <span class="en">Friday closed</span><span class="ar">الجمعة مقفول</span></dd></div>
+   <div><dt>WhatsApp</dt><dd class="ltr num">010 6540 7521</dd></div>
+   <div><dt><span class="en">Summer</span><span class="ar">الصيف</span></dt><dd><span class="en">Casa Cook, Hacienda White, North Coast</span><span class="ar">كازا كوك، هاسيندا وايت، الساحل</span></dd></div>
+  </dl>
+  <div class="cta"><a class="btn p" href="https://www.google.com/maps/search/?api=1&query=Sync+pilates+eg+Walk+of+Cairo" target="_blank" rel="noopener"><span class="en">Open the map</span><span class="ar">افتح الخريطة</span></a><a class="btn o" href="https://www.instagram.com/sync.pilates.eg/" target="_blank" rel="noopener">Instagram</a></div>
+ </div>
+ <figure class="ph arch"><img src="front.jpg" alt="Sync studio entrance at Walk of Cairo" width="1000" height="1334" loading="lazy"></figure>
+</div></section>
+</main>
+
+<main id="dash"><div class="wrap">
+ <div class="dtop"><h1><span class="en">Today at the studio</span><span class="ar">النهارده في الاستوديو</span></h1><p><span class="en">Bookings from the site land here. Figures are illustrative.</span><span class="ar">الحجوزات من الموقع بتنزل هنا. الأرقام للتوضيح.</span></p></div>
+ <div class="kp" id="kp"></div>
+ <div class="dgrid">
+  <div class="box"><h3><span class="en">Today's classes</span><span class="ar">كلاسات النهارده</span></h3><div id="today"></div></div>
+  <div class="box lst"><h3><span class="en">Packages ending this week</span><span class="ar">باكدجات بتخلص الأسبوع ده</span></h3><div id="exp"></div></div>
+ </div>
+</div></main>
+
+<footer><div class="wrap"><span>sync · سينك — Walk of Cairo</span><span><span class="en">Concept by</span><span class="ar">تصور من</span> <a href="https://otwoslabs.com" target="_blank" rel="noopener">O2S Labs</a></span></div></footer>
+
+<script>
+const WA="201065407521";
+const $=s=>document.querySelector(s);
+const L=()=>document.documentElement.lang;
+const T=(e,a)=>L()==="ar"?a:e;
+const C=[
+ {id:"ref",img:"reformer.jpg",en:"Reformer",ar:"ريفورمر",den:"Full-body work on the reformer, springs and straps set for your level.",dar:"تمرين للجسم كله على الريفورمر، والسوست مظبوطة على مستواك.",ten:"All levels",tar:"كل المستويات"},
+ {id:"beg",img:"reformer2.jpg",en:"Beginner reformer",ar:"ريفورمر مبتدئين",den:"Your first classes: how the machine works, the basics, slower pace.",dar:"أول كلاسات ليك: إزاي الجهاز بيشتغل، الأساسيات، وبإيقاع أهدى.",ten:"New to reformer",tar:"لأول مرة"},
+ {id:"mat",img:"matlogo.jpg",en:"Mat",ar:"ماط",den:"Mat work with small props: music on, a good burn, lots of control.",dar:"ماط بأدوات صغيرة: مزيكا، مجهود حلو، وتحكم كتير.",ten:"All levels",tar:"كل المستويات"}
+];
+const D=[["Sat","السبت"],["Sun","الأحد"],["Mon","الاتنين"],["Tue","التلات"],["Wed","الأربع"],["Thu","الخميس"],["Fri","الجمعة"]];
+// illustrative timetable: [time, class, spots taken, capacity]
+const S={0:[["8:00","ref",6,8],["10:00","beg",3,6],["18:00","mat",9,12],["19:30","ref",8,8]],
+1:[["7:00","ref",7,8],["12:00","mat",5,12],["18:00","beg",4,6],["20:00","ref",5,8]],
+2:[["8:00","mat",6,12],["10:00","ref",8,8],["19:00","ref",6,8],["20:30","beg",2,6]],
+3:[["7:00","ref",4,8],["11:00","beg",5,6],["18:30","mat",11,12],["20:00","ref",7,8]],
+4:[["8:00","ref",8,8],["10:00","mat",4,12],["18:00","ref",6,8],["19:30","beg",3,6]],
+5:[["9:00","ref",5,8],["11:00","mat",7,12],["17:00","beg",2,6],["18:30","ref",6,8]]};
+const PK=[["single","Single class","كلاس واحد"],["pack","Class pack","باكدج كلاسات"],["month","Monthly","شهري"],["ask","Not sure yet","لسه مش متأكد"]];
+const st={c:"ref",day:0,sel:null,x:"no",bc:"beg"};
+function cname(id){const c=C.find(x=>x.id===id);return T(c.en,c.ar)}
+function clsDraw(){
+ $("#clist").innerHTML=C.map(c=>`<button data-c="${c.id}" aria-pressed="${st.c===c.id}"><b>${T(c.en,c.ar)}</b><i>${T(c.ten,c.tar)}</i><small>${T(c.den,c.dar)}</small></button>`).join("");
+ $("#cimg").src=C.find(c=>c.id===st.c).img;
+}
+function ttDraw(){
+ $("#days").innerHTML=D.map((d,i)=>`<button role="tab" data-d="${i}" aria-pressed="${st.day===i}" ${i===6?"disabled":""}>${T(d[0],d[1])}${i===6?" · "+T("closed","مقفول"):""}</button>`).join("");
+ $("#slots").innerHTML=(S[st.day]||[]).map((s,i)=>{const full=s[2]>=s[3],left=s[3]-s[2];return `<div class="slot"><time class="ltr num">${s[0]}</time><div><b>${cname(s[1])}</b><small>${T(C.find(c=>c.id===s[1]).ten,C.find(c=>c.id===s[1]).tar)}</small></div><div class="cw"><div class="cap" aria-hidden="true">${[...Array(s[3])].map((_,j)=>`<i class="${j<s[2]?"":"o"}"></i>`).join("")}</div><small>${full?T("Full · join the waitlist","كامل · ادخل قايمة الانتظار"):T(left+" of "+s[3]+" spots left","فاضي "+left+" من "+s[3])}</small></div><button data-s="${i}">${full?T("Waitlist","انتظار"):T("Book","احجز")}</button></div>`}).join("");
+}
+function bDraw(){
+ $("#bc").innerHTML=C.map(c=>`<button data-bc="${c.id}" aria-pressed="${st.bc===c.id}">${T(c.en,c.ar)}</button>`).join("");
+ const dv=$("#bd").value;$("#bd").innerHTML=D.slice(0,6).map((d,i)=>`<option value="${i}">${T(d[0],d[1])}</option>`).join("");$("#bd").value=dv||String(st.day);
+ const ts=(S[+$("#bd").value]||[]).filter(s=>s[1]===st.bc);
+ $("#bt").innerHTML=ts.length?ts.map(s=>`<option value="${s[0]}">${s[0]}${s[2]>=s[3]?" · "+T("waitlist","انتظار"):""}</option>`).join(""):`<option value="">${T("No class that day — we'll suggest one","مفيش الكلاس ده اليوم ده — هنقترح ميعاد")}</option>`;
+ if(st.sel&&ts.some(s=>s[0]===st.sel))$("#bt").value=st.sel;
+ $("#bx").innerHTML=[["no","First time","أول مرة"],["yes","Yes, I have","أيوه جربت"]].map(o=>`<button data-x="${o[0]}" aria-pressed="${st.x===o[0]}">${T(o[1],o[2])}</button>`).join("");
+ const pv=$("#bp").value;$("#bp").innerHTML=PK.map(p=>`<option value="${p[0]}">${T(p[1],p[2])}</option>`).join("");if(pv)$("#bp").value=pv;
+ sum();
+}
+function sum(){
+ const d=D[+$("#bd").value||0],t=$("#bt").value;
+ $("#sum").innerHTML=T(`<b>${cname(st.bc)}</b> on <b>${d[0]}</b>${t?` at <b class="ltr num">${t}</b>`:""}. The studio confirms on WhatsApp.`,`<b>${cname(st.bc)}</b> يوم <b>${d[1]}</b>${t?` الساعة <b class="ltr num">${t}</b>`:""}. الاستوديو بيأكد معاك على واتساب.`);
+}
+const TD=[["8:00","ref",6,8,1],["10:00","beg",3,6,0],["18:00","mat",9,12,0],["19:30","ref",8,8,3]];
+const EX=[["M. A.","Class pack · 1 left","باكدج · فاضل 1","Sun","الأحد"],["N. S.","Monthly","شهري","Tue","التلات"],["H. K.","Class pack · 2 left","باكدج · فاضل 2","Thu","الخميس"]];
+function dash(){
+ const booked=TD.reduce((a,b)=>a+b[2],0),cap=TD.reduce((a,b)=>a+b[3],0);
+ $("#kp").innerHTML=[[T("Booked today","محجوز النهارده"),booked+"/"+cap,T("across 4 classes","في 4 كلاسات")],[T("From the site","من الموقع"),"7",T("this week","الأسبوع ده")],[T("First-timers","أول مرة"),"3",T("this week","الأسبوع ده")],[T("On waitlists","في الانتظار"),String(TD.reduce((a,b)=>a+b[4],0)),T("today","النهارده")]].map(k=>`<div><span>${k[0]}</span><b class="ltr num">${k[1]}</b><small>${k[2]}</small></div>`).join("");
+ $("#today").innerHTML=TD.map((t,i)=>`<div class="drow"><span class="ltr num">${t[0]}</span><span>${cname(t[1])} <em class="ltr num">${t[2]}/${t[3]}</em></span><div class="bar2"><i style="width:${t[2]/t[3]*100}%"></i></div><div class="wl">${t[4]?`<button data-wl="${i}">${T("Waitlist "+t[4]+" · offer spot","انتظار "+t[4]+" · اعرض مكان")}</button>`:""}</div></div>`).join("");
+ $("#exp").innerHTML=EX.map(e=>`<p><span class="ltr">${e[0]}</span><b style="font-weight:400">${T(e[1],e[2])}</b><span>${T(e[3],e[4])}</span></p>`).join("");
+}
+function all(){clsDraw();ttDraw();bDraw();dash()}
+function wa(t){window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(t),"_blank","noopener")}
+document.addEventListener("click",e=>{
+ const b=e.target.closest("button");if(!b)return;const d=b.dataset;
+ if(d.c){st.c=d.c;clsDraw()}
+ else if(d.d){st.day=+d.d;ttDraw()}
+ else if(d.s!==undefined){const s=S[st.day][+d.s];st.bc=s[1];st.sel=s[0];$("#bd").value=String(st.day);bDraw();$("#book").scrollIntoView()}
+ else if(d.bc){st.bc=d.bc;st.sel=null;bDraw()}
+ else if(d.x){st.x=d.x;bDraw()}
+ else if(d.wl!==undefined){const t=TD[+d.wl];if(t[4]>0){t[4]--;t[2]=Math.min(t[2],t[3])}dash()}
+});
+["#bd","#bt","#bp"].forEach(s=>$(s).addEventListener("change",()=>{if(s==="#bd")bDraw();else sum()}));
+$("#send").onclick=()=>{
+ const n=$("#bn").value.trim();if(!n){$("#err").textContent=T("Add your name so the studio can confirm","اكتب اسمك عشان الاستوديو يأكد معاك");$("#bn").focus();return}
+ $("#err").textContent="";const d=D[+$("#bd").value||0],t=$("#bt").value,p=PK.find(x=>x[0]===$("#bp").value);
+ wa(T(`Hello Sync, I'd like to book a class from the site.\nClass: ${cname(st.bc)}\nDay: ${d[0]}${t?"\nTime: "+t:""}\nReformer before: ${st.x==="yes"?"Yes":"First time"}\nPackage: ${p[1]}\nName: ${n}`,`أهلاً سينك، عايز أحجز كلاس من الموقع.\nالكلاس: ${cname(st.bc)}\nاليوم: ${d[1]}${t?"\nالميعاد: "+t:""}\nجربت ريفورمر: ${st.x==="yes"?"أيوه":"أول مرة"}\nالباكدج: ${p[2]}\nالاسم: ${n}`));
+};
+$("#tsend").onclick=()=>wa(T("Hello Sync, I'd like to know about your next instructor training course or workshop.","أهلاً سينك، عايز أعرف عن كورس تدريب المدربين أو الورشة الجاية."));
+document.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>{const v=b.dataset.view==="dash";document.body.classList.toggle("dash",v);document.querySelectorAll("[data-view]").forEach(x=>x.setAttribute("aria-pressed",x===b));window.scrollTo(0,0)});
+$("#lang").onclick=()=>{const h=document.documentElement,ar=h.lang!=="ar";h.lang=ar?"ar":"en";h.dir=ar?"rtl":"ltr";$("#lang").textContent=ar?"EN":"ع";all()};
+all();
+</script>
+<!-- o2s-beacon --><script>(function(){try{if(/[?&]team=1/.test(location.search))localStorage.setItem("o2s_team","1");if(localStorage.getItem("o2s_team")||navigator.webdriver||/Headless/i.test(navigator.userAgent)||location.protocol==="file:"||/^(localhost|127\.)/.test(location.hostname))return;navigator.sendBeacon("https://o2s-hooks.otwoslabs.workers.dev/t",JSON.stringify({d:"sync-pilates-eg",p:location.pathname,r:document.referrer}))}catch(e){}})();</script></body>
+</html>
